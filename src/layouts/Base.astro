@@ -1,0 +1,72 @@
+---
+import '@fontsource-variable/bricolage-grotesque';
+import '@fontsource-variable/instrument-sans';
+import '../styles/global.css';
+import { site } from '../config';
+import { ui, homePath, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang; title?: string; description?: string; paths?: Record<Lang, string>; image?: string }
+const { lang, title = ui[lang].title, description = ui[lang].description, paths = { pt: '/', en: '/en/' }, image = `/og/og-${lang}.png` } = Astro.props;
+const t = ui[lang];
+const other: Lang = lang === 'pt' ? 'en' : 'pt';
+const absolute = (path: string) => new URL(path, site.url).href;
+const person = { '@context': 'https://schema.org', '@type': 'Person', name: site.name, url: site.url, jobTitle: t.hero.title, sameAs: [site.github, site.linkedin, site.instagram] };
+const links = [['#projetos', t.nav.projects], ['#github', t.nav.github], ['#sobre', t.nav.about], ['#contato', t.nav.contact]];
+const home = homePath(lang);
+---
+<!doctype html>
+<html lang={t.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#0e1116" />
+    <link rel="icon" href="/ico.ico" />
+    <link rel="canonical" href={absolute(paths[lang])} />
+    <link rel="alternate" hreflang="pt-BR" href={absolute(paths.pt)} />
+    <link rel="alternate" hreflang="en" href={absolute(paths.en)} />
+    <link rel="alternate" hreflang="x-default" href={absolute(paths.pt)} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={absolute(paths[lang])} />
+    <meta property="og:image" content={absolute(image)} />
+    <meta property="og:locale" content={t.htmlLang.replace('-', '_')} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(person)} />
+  </head>
+  <body>
+    <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 button bg-ink">{t.nav.skip}</a>
+    <header class="sticky top-0 z-40 border-b border-line bg-ink/90 backdrop-blur">
+      <nav class="wrap flex min-h-16 items-center justify-between gap-4">
+        <a href={home} class="font-display text-xl font-bold">rafiweb</a>
+        <div class="flex items-center gap-4">
+          <ul class="hidden gap-6 sm:flex">
+            {links.map(([hash, label]) => <li><a class="hover:text-lamp" href={home + hash}>{label}</a></li>)}
+          </ul>
+          <a class="chip hover:text-paper" href={paths[other]} hreflang={ui[other].htmlLang} data-lang-switch>{t.nav.other}</a>
+          <details class="relative sm:hidden">
+            <summary class="button list-none">{t.nav.menu}</summary>
+            <ul class="absolute right-0 mt-2 grid w-48 gap-1 rounded-xl border border-line bg-desk p-2">
+              {links.map(([hash, label]) => <li><a class="block px-3 py-2" href={home + hash} onclick="this.closest('details').open = false">{label}</a></li>)}
+            </ul>
+          </details>
+        </div>
+      </nav>
+    </header>
+    <main id="conteudo"><slot /></main>
+    <footer class="border-t border-line py-10">
+      <div class="wrap flex flex-wrap items-center justify-between gap-4 text-muted">
+        <p>© {new Date().getFullYear()} {site.name}</p>
+        <ul class="flex flex-wrap gap-5">
+          <li><a class="hover:text-paper" href={site.github} rel="noopener">GitHub</a></li>
+          {site.linkedin && <li><a class="hover:text-paper" href={site.linkedin} rel="noopener">LinkedIn</a></li>}
+          <li><a class="hover:text-paper" href={site.instagram} rel="noopener">Instagram</a></li>
+          <li><a class="hover:text-paper" href={site.source} rel="noopener">{t.footer.source}</a></li>
+        </ul>
+      </div>
+    </footer>
+    <script>import '../scripts/motion.ts';</script>
+  </body>
+</html>

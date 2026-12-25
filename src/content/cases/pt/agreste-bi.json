@@ -1,0 +1,33 @@
+{
+  "slug": "agreste-bi",
+  "order": 3,
+  "size": "large",
+  "title": "Agreste BI",
+  "stack": [
+    "Node.js",
+    "React",
+    "PostgreSQL",
+    "Docker"
+  ],
+  "coverImage": "PENDENTE",
+  "gallery": [],
+  "isPrivateRepo": true,
+  "githubRepo": null,
+  "liveUrl": null,
+  "tagline": "Inteligência comercial a partir de uma planilha",
+  "category": "Painel de BI",
+  "period": "Desde novembro de 2026",
+  "role": "Autor",
+  "summary": "A planilha de blocos e desmonte vira um painel com filtros e permissões por perfil.",
+  "challenge": "Os números comerciais estavam em uma planilha.",
+  "solution": "Importa a planilha, publica versões e mostra visão geral, clientes, carregamentos, estoque e frentes de lavra.",
+  "architectureHighlights": [
+    "Permissões por perfil, com ajustes por pessoa."
+  ],
+  "metrics": [
+    {
+      "label": "Perfis de acesso",
+      "value": "4"
+    }
+  ]
+}

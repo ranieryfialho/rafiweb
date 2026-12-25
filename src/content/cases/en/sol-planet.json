@@ -1,0 +1,41 @@
+{
+  "slug": "sol-planet",
+  "order": 2,
+  "size": "large",
+  "title": "Sol Planet",
+  "stack": [
+    "TypeScript",
+    "Next.js",
+    "React",
+    "PostgreSQL",
+    "Drizzle",
+    "Three.js",
+    "Docker"
+  ],
+  "coverImage": "PENDENTE",
+  "gallery": [],
+  "isPrivateRepo": true,
+  "githubRepo": null,
+  "liveUrl": null,
+  "tagline": "Solar plant monitoring with WhatsApp alerts",
+  "category": "Personal project in production",
+  "period": "Since October 2026",
+  "role": "Author",
+  "summary": "Dashboard, alerts, a daily report and a chat that answers with charts about energy generation.",
+  "challenge": "Understanding generation meant going through several screens in the vendor app.",
+  "solution": "Collects data from the Solplanet and Livoltek apps, shows energy flow, history and savings, and sends WhatsApp alerts.",
+  "architectureHighlights": [
+    "Business rules kept apart from database and network, tested on their own.",
+    "The chat queries the database with read-only access, limited to the signed-in account."
+  ],
+  "metrics": [
+    {
+      "label": "Test coverage (domain and API)",
+      "value": "~90%"
+    },
+    {
+      "label": "p95 in a local load test",
+      "value": "24 ms"
+    }
+  ]
+}

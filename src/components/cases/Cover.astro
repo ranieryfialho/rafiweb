@@ -1,0 +1,10 @@
+---
+import { PENDING } from '../../lib/cases';
+interface Props { src: string; alt: string; class?: string; eager?: boolean }
+const { src, alt, class: className = '', eager = false } = Astro.props;
+---
+{src === PENDING ? (
+  <div class={`grid aspect-video place-items-center rounded-xl border border-dashed border-lamp text-lamp ${className}`}>{PENDING}: {alt}</div>
+) : (
+  <img src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" class={`aspect-video w-full rounded-xl border border-line object-cover object-left-top ${className}`} />
+)}

@@ -1,35 +1,22 @@
-# Rafiweb - Portfólio Pessoal com React e WordPress
+# rafiweb
 
-Este é o repositório do meu portfólio pessoal, desenvolvido como uma Single Page Application (SPA) moderna e totalmente animada. O projeto utiliza React e Vite para o front-end e é integrado a um back-end WordPress através de um plugin personalizado, que também **gerencia** o envio do formulário de **contato**.
+Portfólio em Astro, com ilhas React, TypeScript e Tailwind. Site estático em português (`/`) e inglês (`/en`), publicado na VPS por GitHub Actions.
 
-## ✨ Funcionalidades
+## Comandos
 
-* **Single Page Application (SPA):** Navegação fluida e instantânea sem recarregar a página.
-* **Design Moderno:** Interface com efeito "Glassmorphism", gradientes e um layout limpo.
-* **Animações Ricas:** Transições suaves e animações de entrada em todos os elementos, com tecnologia Framer Motion.
-* **Tema Claro e Escuro:** Seletor de tema que altera a paleta de cores de todo o site.
-* **Fundo Interativo:** Background com partículas e gradientes animados que reagem sutilmente ao movimento do mouse.
-* **Integração com WordPress:** O front-end React é servido através de um plugin WordPress, utilizando um shortcode para renderizar a aplicação em qualquer página.
-* **Formulário de Contato Funcional:** O formulário de contato utiliza a API REST do WordPress para enviar e-mails de forma segura através do back-end.
-* **Portfólio Dinâmico:** Seção de projetos com animação de "scroll" na imagem ao passar o mouse.
+Precisa de Node 24.
 
-## 🚀 Tecnologias Utilizadas
+    npm install
+    npm run dev           # desenvolvimento
+    npm test              # critérios de aceite
+    npm run build:draft   # gera o site mesmo com conteúdo pendente
+    npm run build         # publicação: falha se algum case estiver incompleto
+    npm run sync:github   # atualiza o retrato dos repositórios
 
-### Front-end:
+## Onde editar
 
-* React (com Hooks)
-* Vite como ferramenta de build
-* Tailwind CSS para estilização
-* Framer Motion para as animações
-* Lucide React para os ícones
-
-### Back-end:
-
-* WordPress (servindo como back-end "headless")
-* Plugin WordPress Personalizado para enfileirar os scripts e gerenciar a API do formulário.
-
-## 📋 Pré-requisitos
-
-* Node.js (versão 18 ou superior)
-* NPM ou Yarn
-* Um ambiente de desenvolvimento WordPress local (ex: LocalWP, XAMPP, etc.)
+- Cases: `src/content/cases/{pt,en}/`
+- Textos: `src/i18n/ui.ts`
+- Contatos: `src/config.ts`
+- Curadoria do GitHub: `src/data/featured-overrides.ts`
+- Formulário de contato: [server/contact](server/contact/README.md)

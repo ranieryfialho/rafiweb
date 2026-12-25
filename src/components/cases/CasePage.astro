@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+import Cover from './Cover.astro';
+import { getCases } from '../../data/cases';
+import { codeUrl, PENDING } from '../../lib/cases';
+import { ui, casePath, homePath, type Lang } from '../../i18n/ui';
+const { lang, slug } = Astro.props as { lang: Lang; slug: string };
+const t = ui[lang].cases;
+const cases = getCases(lang);
+const index = cases.findIndex((c) => c.slug === slug);
+const item = cases[index]!;
+const next = cases[(index + 1) % cases.length]!;
+const code = codeUrl(item);
+---
+<Base lang={lang} title={`${item.title} · ${ui[lang].title.split(' · ')[0]}`} description={item.summary}
+  paths={{ pt: casePath('pt', slug), en: casePath('en', slug) }}
+  image={item.coverImage === PENDING ? undefined : item.coverImage}>
+  <article class="wrap py-14 sm:py-20">
+    <a class="link" href={`${homePath(lang)}#projetos`}>{t.back}</a>
+    <h1 class="mt-6 text-4xl font-bold sm:text-6xl">{item.title}</h1>
+    <p class="mt-4 max-w-2xl text-xl">{item.tagline}</p>
+    <p class="mt-2 text-muted">{item.role}. {item.period}. {item.category}.</p>
+    <dl class="mt-10 flex flex-wrap gap-x-12 gap-y-4 border-y border-line py-6" data-block="impact">
+      {item.metrics.map((metric) => <div><dt class="text-sm text-muted">{metric.label}</dt><dd class="font-display text-3xl text-lamp">{metric.value}</dd></div>)}
+    </dl>
+    <p class="mt-10 max-w-2xl text-lg">{item.summary}</p>
+    <div class="mt-12 grid max-w-2xl gap-10">
+      <section data-block="challenge"><h2 class="text-2xl font-semibold">{t.challenge}</h2><p class="mt-3 text-muted">{item.challenge}</p></section>
+      <section data-block="solution"><h2 class="text-2xl font-semibold">{t.solution}</h2><p class="mt-3 text-muted">{item.solution}</p></section>
+      {item.architectureHighlights.length > 0 && (
+        <section><h2 class="text-2xl font-semibold">{t.decisions}</h2><ul class="mt-3 list-disc pl-5 text-muted">{item.architectureHighlights.map((line) => <li>{line}</li>)}</ul></section>
+      )}
+      <section data-block="stack"><h2 class="text-2xl font-semibold">{t.stack}</h2><ul class="mt-4 flex flex-wrap gap-2">{item.stack.map((tech) => <li class="chip">{tech}</li>)}</ul></section>
+    </div>
+    <section data-block="gallery" class="mt-14">
+      <h2 class="text-2xl font-semibold">{t.gallery}</h2>
+      <div class="mt-5 grid gap-5 sm:grid-cols-2">
+        {(item.gallery.length ? item.gallery : [item.coverImage]).map((src, i) => <Cover src={src} alt={`${t.screenshot} ${i + 1}: ${item.title}`} />)}
+      </div>
+    </section>
+    <section data-block="links" class="mt-14">
+      <h2 class="text-2xl font-semibold">{t.links}</h2>
+      <div class="mt-4 flex flex-wrap items-center gap-3">
+        {item.liveUrl && <a class="button button-primary" href={item.liveUrl} rel="noopener">{t.live}</a>}
+        {code && <a class="button" href={code} rel="noopener" data-code-link>{t.code}</a>}
+        {item.isPrivateRepo && <span class="chip">{t.private}</span>}
+      </div>
+    </section>
+    <p class="mt-16 border-t border-line pt-8"><a class="link text-lg" href={casePath(lang, next.slug)}>{t.next}: {next.title}</a></p>
+  </article>
+</Base>

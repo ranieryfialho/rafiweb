@@ -1,0 +1,107 @@
+{
+  "feature": "portfolio-fase-1",
+  "timestamp": "2026-12-25T20:29:48.080Z",
+  "gitRev": "88da344",
+  "command": "npx vitest run --reporter=json --outputFile=.spec/verification/raw.json",
+  "reporter": "vitest-json",
+  "exitCode": 0,
+  "testsParsed": 19,
+  "results": {
+    "AC-001": {
+      "status": "pass",
+      "testName": "AC-001: Cada página existe nos dois idiomas @spec:AC-001 AC-001: Cada página existe nos dois idiomas @spec:AC-001",
+      "method": "vitest-json"
+    },
+    "AC-002": {
+      "status": "pass",
+      "testName": "AC-002: O site é sempre escuro @spec:AC-002 AC-002: O site é sempre escuro @spec:AC-002",
+      "method": "vitest-json"
+    },
+    "AC-003": {
+      "status": "pass",
+      "testName": "AC-003: A primeira dobra apresenta a proposta sem 3D @spec:AC-003 AC-003: A primeira dobra apresenta a proposta sem 3D @spec:AC-003",
+      "method": "vitest-json"
+    },
+    "AC-004": {
+      "status": "pass",
+      "testName": "AC-004: Quem pede menos movimento não vê animações de rolagem @spec:AC-004 AC-004: Quem pede menos movimento não vê animações de rolagem @spec:AC-004",
+      "method": "vitest-json"
+    },
+    "AC-005": {
+      "status": "pass",
+      "testName": "AC-005: Os cases vêm antes dos repositórios @spec:AC-005 AC-005: Os cases vêm antes dos repositórios @spec:AC-005",
+      "method": "vitest-json"
+    },
+    "AC-006": {
+      "status": "pass",
+      "testName": "AC-006: Cada case tem página própria @spec:AC-006 AC-006: Cada case tem página própria @spec:AC-006",
+      "method": "vitest-json"
+    },
+    "AC-007": {
+      "status": "pass",
+      "testName": "AC-007: Código privado não vira link quebrado @spec:AC-007 AC-007: Código privado não vira link quebrado @spec:AC-007",
+      "method": "vitest-json"
+    },
+    "AC-008": {
+      "status": "pass",
+      "testName": "AC-008: Case incompleto não vai para produção @spec:AC-008 AC-008: Case incompleto não vai para produção @spec:AC-008",
+      "method": "vitest-json"
+    },
+    "AC-009": {
+      "status": "pass",
+      "testName": "AC-009: Repositórios irrelevantes não aparecem @spec:AC-009 AC-009: Repositórios irrelevantes não aparecem @spec:AC-009",
+      "method": "vitest-json"
+    },
+    "AC-010": {
+      "status": "pass",
+      "testName": "AC-010: A lista é ordenada por relevância @spec:AC-010 AC-010: A lista é ordenada por relevância @spec:AC-010",
+      "method": "vitest-json"
+    },
+    "AC-011": {
+      "status": "pass",
+      "testName": "AC-011: Falha do GitHub não derruba o site @spec:AC-011 AC-011: Falha do GitHub não derruba o site @spec:AC-011",
+      "method": "vitest-json"
+    },
+    "AC-012": {
+      "status": "pass",
+      "testName": "AC-012: Mensagem válida é enviada @spec:AC-012 AC-012: Mensagem válida é enviada @spec:AC-012",
+      "method": "vitest-json"
+    },
+    "AC-013": {
+      "status": "pass",
+      "testName": "AC-013: Envio inválido ou de robô não gera e-mail @spec:AC-013 AC-013: Envio inválido ou de robô não gera e-mail @spec:AC-013",
+      "method": "vitest-json"
+    },
+    "AC-014": {
+      "status": "pass",
+      "testName": "AC-014: Excesso de envios é barrado @spec:AC-014 AC-014: Excesso de envios é barrado @spec:AC-014",
+      "method": "vitest-json"
+    },
+    "AC-015": {
+      "status": "pass",
+      "testName": "AC-015: Falha no envio é avisada sem perder o texto @spec:AC-015 AC-015: Falha no envio é avisada sem perder o texto @spec:AC-015",
+      "method": "vitest-json"
+    },
+    "AC-016": {
+      "status": "pass",
+      "testName": "AC-016: O serviço escolhido já vai no assunto @spec:AC-016 AC-016: O serviço escolhido já vai no assunto @spec:AC-016",
+      "method": "vitest-json"
+    },
+    "AC-017": {
+      "status": "pass",
+      "testName": "AC-017: Nada provisório no ar @spec:AC-017 AC-017: Nada provisório no ar @spec:AC-017",
+      "method": "vitest-json"
+    },
+    "AC-018": {
+      "status": "pass",
+      "testName": "AC-018: Páginas se apresentam bem na busca e no compartilhamento @spec:AC-018 AC-018: Páginas se apresentam bem na busca e no compartilhamento @spec:AC-018",
+      "method": "vitest-json"
+    },
+    "AC-019": {
+      "status": "pass",
+      "testName": "AC-019: Projetos antigos continuam acessíveis sem links quebrados @spec:AC-019 AC-019: Projetos antigos continuam acessíveis sem links quebrados @spec:AC-019",
+      "method": "vitest-json"
+    }
+  },
+  "principles": {}
+}

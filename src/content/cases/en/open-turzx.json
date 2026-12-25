@@ -1,0 +1,34 @@
+{
+  "slug": "open-turzx",
+  "order": 8,
+  "size": "compact",
+  "title": "open-turzx",
+  "stack": [
+    "Rust",
+    "Slint"
+  ],
+  "coverImage": "/projects/cases/open-turzx-1.webp",
+  "gallery": [
+    "/projects/cases/open-turzx-1.webp",
+    "/projects/cases/open-turzx-2.webp"
+  ],
+  "isPrivateRepo": false,
+  "githubRepo": "ranieryfialho/open-turzx",
+  "liveUrl": null,
+  "tagline": "TURZX USB monitoring screens",
+  "category": "Open source app, work in progress",
+  "period": "Since November 2026",
+  "role": "Author",
+  "summary": "Live computer sensors on the screen, with a theme editor.",
+  "challenge": "PENDENTE",
+  "solution": "Draws sensors, AI usage and peripheral battery on TURZX / Turing Smart Screen displays.",
+  "architectureHighlights": [
+    "Only the blocks that changed are sent to the screen again."
+  ],
+  "metrics": [
+    {
+      "label": "Systems with packages",
+      "value": "3"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "concord",
+  "order": 5,
+  "size": "compact",
+  "title": "Concord",
+  "stack": [
+    "Node.js",
+    "Express",
+    "WebSocket",
+    "SQLite",
+    "React",
+    "WebRTC",
+    "Electron"
+  ],
+  "coverImage": "PENDENTE",
+  "gallery": [],
+  "isPrivateRepo": true,
+  "githubRepo": null,
+  "liveUrl": null,
+  "tagline": "Chat em tempo real com voz e vídeo",
+  "category": "Aplicativo web e desktop",
+  "period": "Desde outubro de 2026",
+  "role": "Autor",
+  "summary": "Servidores, canais, mensagens diretas, chamadas e compartilhamento de tela.",
+  "challenge": "PENDENTE",
+  "solution": "Servidores com cargos, canais de texto e voz, chamadas de vídeo e app desktop.",
+  "architectureHighlights": [
+    "Voz em P2P por padrão, com servidor de mídia opcional para salas grandes."
+  ],
+  "metrics": [
+    {
+      "label": "Permissões configuráveis",
+      "value": "16"
+    }
+  ]
+}

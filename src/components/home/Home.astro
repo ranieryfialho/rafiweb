@@ -1,0 +1,68 @@
+---
+import Base from '../../layouts/Base.astro';
+import Cases from '../cases/Cases.astro';
+import GitHubSection from '../github/GitHubSection.astro';
+import ContactForm from '../contact/ContactForm';
+import { previousProjects } from '../../data/previous-projects';
+import { site } from '../../config';
+import { ui, type Lang } from '../../i18n/ui';
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang];
+---
+<Base lang={lang}>
+  <section class="desk-light border-b border-line" data-hero>
+    <div class="wrap grid min-h-[78svh] content-center py-20">
+      <h1 class="max-w-4xl text-5xl font-bold sm:text-7xl lg:text-8xl">{t.hero.title}</h1>
+      <p class="mt-6 max-w-xl text-xl text-muted">{t.hero.text}</p>
+      <p class="mt-6 text-lg"><strong class="text-lamp">{t.hero.doctors}</strong> · <strong class="text-lamp">{t.hero.patients}</strong> {t.hero.proof}</p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a class="button button-primary" href="#projetos">{t.hero.cases}</a>
+        <a class="button" href="#contato">{t.hero.talk}</a>
+      </div>
+    </div>
+  </section>
+  <Cases lang={lang} />
+  <GitHubSection lang={lang} />
+  <section id="servicos" class="border-y border-line bg-desk">
+    <div class="wrap block-space">
+      <h2 class="h2">{t.services.title}</h2>
+      <ul class="mt-10 grid gap-x-12 sm:grid-cols-2">
+        {t.services.items.map((service) => (
+          <li data-reveal class="border-t border-line py-7">
+            <h3 class="text-2xl font-semibold">{service.name}</h3>
+            <p class="mt-2 text-muted">{service.text}</p>
+            <a class="link mt-3 inline-block" href="#contato" data-subject={service.name}>{t.services.ask}<span class="sr-only">: {service.name}</span></a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <section id="sobre" class="wrap block-space grid gap-10 lg:grid-cols-2">
+    <div>
+      <h2 class="h2">{t.about.title}</h2>
+      {t.about.text.map((paragraph) => <p class="mt-5 max-w-xl text-lg">{paragraph}</p>)}
+    </div>
+    <dl class="grid content-end gap-5">
+      {t.about.stack.map(([layer, techs]) => <div class="border-t border-line pt-4"><dt class="font-display text-xl">{layer}</dt><dd class="text-muted">{techs}</dd></div>)}
+    </dl>
+  </section>
+  <section class="wrap pb-20" data-previous>
+    <h2 class="text-2xl font-semibold">{t.previous.title}</h2>
+    <ul class="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-5">
+      {previousProjects.map((project) => (
+        <li>
+          <a href={project.url} rel="noopener" class="group block">
+            <img src={project.image} alt="" loading="lazy" class="aspect-video w-full rounded-lg border border-line object-cover object-top" />
+            <span class="mt-2 block group-hover:text-lamp">{project.title}<span class="sr-only">: {t.previous.demo}</span></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+  <section id="contato" class="desk-light border-t border-line">
+    <div class="wrap block-space grid gap-10 lg:grid-cols-[2fr_3fr]">
+      <div><h2 class="h2">{t.contact.title}</h2><p class="mt-4 text-muted">{t.contact.intro}</p></div>
+      <ContactForm client:load lang={lang} email={site.email} />
+    </div>
+  </section>
+</Base>

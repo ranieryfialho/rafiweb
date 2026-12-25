@@ -1,0 +1,28 @@
+---
+import snapshot from '../../data/github-snapshot.json';
+import type { GitHubSnapshot } from '../../lib/github';
+import { ui, type Lang } from '../../i18n/ui';
+const { lang } = Astro.props as { lang: Lang };
+const t = ui[lang].github;
+const { projects, lastSyncedAt } = snapshot as GitHubSnapshot;
+const date = new Intl.DateTimeFormat(ui[lang].htmlLang, { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'America/Fortaleza' });
+---
+<section id="github" class="wrap block-space">
+  <h2 class="h2">{t.title}</h2>
+  <p class="mt-3 text-muted">{t.intro} {t.updated} {date.format(new Date(lastSyncedAt))}.</p>
+  <ul class="mt-10">
+    {projects.map((repo) => (
+      <li class="grid gap-2 border-t border-line py-6 sm:grid-cols-[1fr_auto] sm:items-center">
+        <div>
+          <h3 class="text-xl font-semibold">{repo.displayTitle ?? repo.name}</h3>
+          <p class="max-w-2xl text-muted">{repo.highlightNote ?? repo.description}</p>
+          <p class="mt-1 text-sm">{[repo.language, repo.stars > 0 && `★ ${repo.stars}`, repo.forks > 0 && `${repo.forks} forks`, date.format(new Date(repo.pushedAt)), ...repo.topics.slice(0, 4)].filter(Boolean).join(' · ')}</p>
+        </div>
+        <div class="flex gap-2">
+          {repo.homepage && <a class="button" href={repo.homepage} rel="noopener">{t.demo}<span class="sr-only">: {repo.name}</span></a>}
+          <a class="button" href={repo.htmlUrl} rel="noopener">{t.repo}<span class="sr-only">: {repo.name}</span></a>
+        </div>
+      </li>
+    ))}
+  </ul>
+</section>

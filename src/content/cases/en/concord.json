@@ -1,0 +1,36 @@
+{
+  "slug": "concord",
+  "order": 5,
+  "size": "compact",
+  "title": "Concord",
+  "stack": [
+    "Node.js",
+    "Express",
+    "WebSocket",
+    "SQLite",
+    "React",
+    "WebRTC",
+    "Electron"
+  ],
+  "coverImage": "PENDENTE",
+  "gallery": [],
+  "isPrivateRepo": true,
+  "githubRepo": null,
+  "liveUrl": null,
+  "tagline": "Real-time chat with voice and video",
+  "category": "Web and desktop app",
+  "period": "Since October 2026",
+  "role": "Author",
+  "summary": "Servers, channels, direct messages, calls and screen sharing.",
+  "challenge": "PENDENTE",
+  "solution": "Servers with roles, text and voice channels, video calls and a desktop app.",
+  "architectureHighlights": [
+    "Peer-to-peer voice by default, with an optional media server for large rooms."
+  ],
+  "metrics": [
+    {
+      "label": "Configurable permissions",
+      "value": "16"
+    }
+  ]
+}

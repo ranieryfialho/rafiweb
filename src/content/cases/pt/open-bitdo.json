@@ -1,0 +1,34 @@
+{
+  "slug": "open-bitdo",
+  "order": 7,
+  "size": "compact",
+  "title": "Open BitDo",
+  "stack": [
+    "Rust"
+  ],
+  "coverImage": "/projects/cases/open-bitdo-1.webp",
+  "gallery": [
+    "/projects/cases/open-bitdo-1.webp",
+    "/projects/cases/open-bitdo-2.webp",
+    "/projects/cases/open-bitdo-3.webp"
+  ],
+  "isPrivateRepo": false,
+  "githubRepo": "ranieryfialho/open-bitdo",
+  "liveUrl": null,
+  "tagline": "Configuração de controles 8BitDo no Linux",
+  "category": "Projeto open source, sem vínculo com a 8BitDo",
+  "period": "Desde dezembro de 2026",
+  "role": "Autor",
+  "summary": "Perfis, mapeamento, macros, iluminação e giroscópio.",
+  "challenge": "O software oficial de configuração só existe para Windows.",
+  "solution": "Aplicativo que lê e grava os perfis no próprio controle.",
+  "architectureHighlights": [
+    "Guarda uma cópia antes de gravar e desfaz se a leitura não conferir."
+  ],
+  "metrics": [
+    {
+      "label": "Controle testado",
+      "value": "8BitDo Ultimate 2 Wireless"
+    }
+  ]
+}

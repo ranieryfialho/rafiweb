@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #0e1116;
+  --color-desk: #171c25;
+  --color-line: #2a3240;
+  --color-paper: #ebe8e1;
+  --color-muted: #9ea7b6;
+  --color-lamp: #f2a65a;
+  --color-screen: #7aa8f7;
+  --font-display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --font-sans: 'Instrument Sans Variable', system-ui, sans-serif;
+}
+
+:root { color-scheme: dark; }
+body { background: var(--color-ink); color: var(--color-paper); font-family: var(--font-sans); line-height: 1.65; }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.08; text-wrap: balance; }
+:focus-visible { outline: 2px solid var(--color-screen); outline-offset: 3px; }
+section[id] { scroll-margin-top: 5rem; }
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .block-space { @apply py-20 sm:py-28; }
+  .h2 { @apply text-3xl font-semibold sm:text-5xl; }
+  .button { @apply inline-flex min-h-11 cursor-pointer items-center rounded-full border border-line px-5 font-medium transition-colors hover:border-paper; }
+  .button-primary { @apply border-lamp bg-lamp text-ink hover:border-paper hover:bg-paper; }
+  .link { @apply text-screen underline underline-offset-4; }
+  .field { @apply w-full rounded-lg border border-line bg-desk px-4 py-3 aria-invalid:border-lamp; }
+  .chip { @apply rounded-full border border-line px-3 py-1 text-sm text-muted; }
+}
+
+/* luz do abajur e do monitor, lugar reservado para a cena 3D da Fase 2 */
+.desk-light {
+  background:
+    radial-gradient(40rem 30rem at 82% 20%, rgb(242 166 90 / 0.2), transparent 65%),
+    radial-gradient(36rem 28rem at 8% 95%, rgb(122 168 247 / 0.14), transparent 65%);
+}

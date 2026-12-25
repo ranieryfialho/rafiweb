@@ -1,0 +1,11 @@
+services:
+  contact:
+    build: .
+    container_name: rafiweb-contact
+    restart: unless-stopped
+    env_file: .env          # fica só na VPS
+    networks: [proxy]       # sem "ports": só o Nginx alcança
+networks:
+  proxy:
+    external: true
+    name: ${PROXY_NETWORK:?informe a rede Docker do Nginx}

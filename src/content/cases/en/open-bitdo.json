@@ -1,0 +1,34 @@
+{
+  "slug": "open-bitdo",
+  "order": 7,
+  "size": "compact",
+  "title": "Open BitDo",
+  "stack": [
+    "Rust"
+  ],
+  "coverImage": "/projects/cases/open-bitdo-1.webp",
+  "gallery": [
+    "/projects/cases/open-bitdo-1.webp",
+    "/projects/cases/open-bitdo-2.webp",
+    "/projects/cases/open-bitdo-3.webp"
+  ],
+  "isPrivateRepo": false,
+  "githubRepo": "ranieryfialho/open-bitdo",
+  "liveUrl": null,
+  "tagline": "Configuring 8BitDo controllers on Linux",
+  "category": "Open source project, not affiliated with 8BitDo",
+  "period": "Since December 2026",
+  "role": "Author",
+  "summary": "Profiles, mapping, macros, lighting and gyroscope.",
+  "challenge": "The official configuration software only runs on Windows.",
+  "solution": "An app that reads and writes profiles on the controller itself.",
+  "architectureHighlights": [
+    "Backs up before writing and rolls back if the read-back does not match."
+  ],
+  "metrics": [
+    {
+      "label": "Tested controller",
+      "value": "8BitDo Ultimate 2 Wireless"
+    }
+  ]
+}

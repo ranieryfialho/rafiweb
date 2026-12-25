@@ -1,0 +1,101 @@
+{
+  "username": "ranieryfialho",
+  "lastSyncedAt": "2026-12-25T20:26:55.957Z",
+  "projects": [
+    {
+      "id": 1037638784,
+      "name": "rafiweb",
+      "fullName": "ranieryfialho/rafiweb",
+      "description": "Este é o repositório do meu portfólio pessoal, desenvolvido como uma Single Page Application (SPA) moderna e totalmente animada. O projeto utiliza React e Vite para o front-end e é integrado a um back-end WordPress através de um plugin personalizado, que também gerencia o envio do formulário de contato.",
+      "homepage": "https://rafiweb.com.br/",
+      "htmlUrl": "https://github.com/ranieryfialho/rafiweb",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "isPinned": false,
+      "pushedAt": "2026-04-25T19:14:32Z",
+      "score": 28
+    },
+    {
+      "id": 1046526232,
+      "name": "the-classic-dungeon-app",
+      "fullName": "ranieryfialho/the-classic-dungeon-app",
+      "description": "The Classic Dungeon é uma aplicação web que recria a experiência de um jogo de tabuleiro de masmorra em um ambiente digital e multiplayer. Os jogadores podem criar ou entrar em salas, selecionar uma classe de personagem com habilidades únicas e acompanhar o progresso de toda a equipe em tempo real.",
+      "homepage": "https://the-classic-dungeon.web.app/",
+      "htmlUrl": "https://github.com/ranieryfialho/the-classic-dungeon-app",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "isPinned": false,
+      "pushedAt": "2025-09-26T20:30:07Z",
+      "score": 20
+    },
+    {
+      "id": 1099286332,
+      "name": "plug-and-play",
+      "fullName": "ranieryfialho/plug-and-play",
+      "description": "O Plug & Play é um portal moderno de notícias, reviews e análises de tecnologia. O projeto utiliza uma arquitetura Headless, onde o WordPress atua como o sistema de gestão de conteúdos (CMS) e o Next.js como o motor de renderização de alto desempenho.",
+      "homepage": null,
+      "htmlUrl": "https://github.com/ranieryfialho/plug-and-play",
+      "language": "TypeScript",
+      "topics": [
+        "graphql",
+        "nextjs",
+        "python",
+        "typescript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "isPinned": false,
+      "pushedAt": "2026-04-14T19:57:53Z",
+      "score": 18
+    },
+    {
+      "id": 1402168872,
+      "name": "flow-gateway-go",
+      "fullName": "ranieryfialho/flow-gateway-go",
+      "description": "Gateway de mensageria em tempo real e proxy de alta concorrência para OpenRouter com servidor MCP nativo em Go",
+      "homepage": null,
+      "htmlUrl": "https://github.com/ranieryfialho/flow-gateway-go",
+      "language": "Go",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "isPinned": false,
+      "pushedAt": "2026-10-05T14:04:25Z",
+      "score": 15
+    },
+    {
+      "id": 1402168914,
+      "name": "brain-router-py",
+      "fullName": "ranieryfialho/brain-router-py",
+      "description": "RAG híbrido dual (pgvector + tsvector com RRF) e roteamento de modelos OpenRouter via servidor MCP em Python",
+      "homepage": null,
+      "htmlUrl": "https://github.com/ranieryfialho/brain-router-py",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "isPinned": false,
+      "pushedAt": "2026-10-05T14:03:00Z",
+      "score": 15
+    },
+    {
+      "id": 1402168753,
+      "name": "agent-studio-ts",
+      "fullName": "ranieryfialho/agent-studio-ts",
+      "description": "Console web, canvas visual de fluxos de agentes e host orquestrador MCP em TypeScript",
+      "homepage": null,
+      "htmlUrl": "https://github.com/ranieryfialho/agent-studio-ts",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "isPinned": false,
+      "pushedAt": "2026-10-05T14:02:17Z",
+      "score": 15
+    }
+  ]
+}

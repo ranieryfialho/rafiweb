@@ -1,0 +1,34 @@
+{
+  "slug": "status-monitor",
+  "order": 4,
+  "size": "compact",
+  "title": "Status Monitor",
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "Prisma",
+    "PostgreSQL",
+    "Tailwind CSS"
+  ],
+  "coverImage": "PENDENTE",
+  "gallery": [],
+  "isPrivateRepo": true,
+  "githubRepo": null,
+  "liveUrl": null,
+  "tagline": "Monitoring client websites",
+  "category": "SaaS for agencies",
+  "period": "Since November 2025",
+  "role": "Author",
+  "summary": "Uptime, technical health, PDF reports and billing, with an area for each client.",
+  "challenge": "Agencies need to watch many client websites in one place.",
+  "solution": "Monitors through a WordPress plugin or plain HTTP checks, with nothing to install on the site.",
+  "architectureHighlights": [
+    "Two monitoring modes: WordPress plugin and passive checks."
+  ],
+  "metrics": [
+    {
+      "label": "Sites monitored",
+      "value": "13"
+    }
+  ]
+}

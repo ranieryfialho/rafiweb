@@ -1,0 +1,42 @@
+{
+  "slug": "medguia",
+  "order": 1,
+  "size": "large",
+  "title": "MedGuia",
+  "stack": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Supabase"
+  ],
+  "coverImage": "/projects/cases/medguia-1.webp",
+  "gallery": [
+    "/projects/cases/medguia-1.webp",
+    "/projects/cases/medguia-2.webp",
+    "/projects/cases/medguia-3.webp"
+  ],
+  "isPrivateRepo": true,
+  "githubRepo": null,
+  "liveUrl": "https://www.medguia.com.br",
+  "tagline": "Gestão para consultórios médicos, com IA",
+  "category": "SaaS para saúde",
+  "period": "Desde fevereiro de 2026",
+  "role": "Desenvolvedor full stack",
+  "summary": "Prontuário, CRM, transcrição de consultas, receitas digitais e follow-up em uma só plataforma.",
+  "challenge": "Dados do consultório espalhados entre sistemas, tempo gasto documentando consultas e retornos de pacientes esquecidos.",
+  "solution": "Uma plataforma que reúne prontuário com CRM, transcrição por IA, receitas com assinatura ICP-Brasil, follow-up, WhatsApp e dashboards. Atuo em todos os projetos do MedGuia, incluindo o Hub de gestão interna e o Scrumboard de leads.",
+  "architectureHighlights": [
+    "Hub: painel interno de pacientes, agenda, vendas, contratos e follow-up (Next.js e Supabase).",
+    "Scrumboard: CRM de leads em kanban com campanhas de e-mail (Next.js, Supabase e Google Sheets)."
+  ],
+  "metrics": [
+    {
+      "label": "Médicos",
+      "value": "150+"
+    },
+    {
+      "label": "Pacientes",
+      "value": "50 mil+"
+    }
+  ]
+}

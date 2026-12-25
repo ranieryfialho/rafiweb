@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+.astro
+.test-dist
+.env*
+.spec/verification/raw.json
+
+server/contact/node_modules

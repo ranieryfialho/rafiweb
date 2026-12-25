@@ -1,0 +1,34 @@
+{
+  "slug": "status-monitor",
+  "order": 4,
+  "size": "compact",
+  "title": "Status Monitor",
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "Prisma",
+    "PostgreSQL",
+    "Tailwind CSS"
+  ],
+  "coverImage": "PENDENTE",
+  "gallery": [],
+  "isPrivateRepo": true,
+  "githubRepo": null,
+  "liveUrl": null,
+  "tagline": "Acompanhamento de sites de clientes",
+  "category": "SaaS para agências",
+  "period": "Desde novembro de 2025",
+  "role": "Autor",
+  "summary": "Uptime, saúde técnica, relatórios em PDF e cobranças, com área para cada cliente.",
+  "challenge": "Agências precisam acompanhar os sites de vários clientes em um só lugar.",
+  "solution": "Monitora por plugin no WordPress ou por requisições HTTP, sem instalar nada no site.",
+  "architectureHighlights": [
+    "Dois modos de monitoramento: plugin WordPress e verificação passiva."
+  ],
+  "metrics": [
+    {
+      "label": "Sites monitorados",
+      "value": "13"
+    }
+  ]
+}

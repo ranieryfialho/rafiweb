@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "large": true,
+  "documentationContract": "onp-docs-v1",
+  "domains": [
+    "contato",
+    "github",
+    "portfolio"
+  ],
+  "clientRequest": "Crie um prd para que consigamos mudar esse projeto. (...) No restante da página, o foco tem que ser destacar seus projetos reais com impacto concreto — MedGuia (150+ médicos e 50 mil+ pacientes), FinTrack e Sol Planet. Quero fazer uma integração com o github tambem para linear os projetos mais impressionaveis no portfólio.",
+  "review": {
+    "summary": "Relidos PRD-001 e documentos da feature após o cliente confirmar o papel no MedGuia e incluir Agreste, Concord e Status Monitor. Não há outras features.",
+    "reviewer": "Claude Code, sessão de 2026-12-25",
+    "conflicts": [
+      {
+        "id": "cases-ancora",
+        "summary": "O PRD-001 define MedGuia, FinTrack e Sol Planet como cases; o cliente retirou o FinTrack e incluiu outros seis projetos, num total de oito cases.",
+        "rule": "docs/prds/001-portfolio-3d-redesign.md (seções 2 e 6)"
+      }
+    ],
+    "fingerprint": "20d78fa2c23ee7acffae1e5214ebb4ca1dc3b36c952c6475218bcfe0cb5d636c",
+    "ownFingerprint": "20d78fa2c23ee7acffae1e5214ebb4ca1dc3b36c952c6475218bcfe0cb5d636c",
+    "reviewedAt": "2026-12-25T20:29:42.505Z",
+    "documents": [
+      ".spec/features/portfolio-fase-1/prd.md",
+      ".spec/features/portfolio-fase-1/adr.md",
+      ".spec/features/portfolio-fase-1/design.md",
+      ".spec/features/portfolio-fase-1/spec.md",
+      ".spec/features/portfolio-fase-1/tasks.md",
+      ".spec/features/portfolio-fase-1/research.md",
+      ".spec/constituicao.md",
+      "onpspec.config.json"
+    ]
+  },
+  "decisions": [
+    {
+      "conflictId": "link-codigo-fintrack",
+      "choice": "prosseguir",
+      "answer": "Ocultar o link (Recomendado)",
+      "source": "AskUserQuestion, pergunta 'Links código', 2026-12-25",
+      "fingerprint": "c1d68dd42b4d60b56f2646a7fa9b64cdbecb2fc17c34b9863a1f0613153ee179",
+      "ownFingerprint": "c1d68dd42b4d60b56f2646a7fa9b64cdbecb2fc17c34b9863a1f0613153ee179",
+      "conflictFingerprint": "77eae4b0a9d459945560fb19dc8a336c35209165a5ce57f60443b25f10806663",
+      "answeredAt": "2026-12-25T19:51:50.100Z"
+    },
+    {
+      "conflictId": "cases-ancora",
+      "choice": "prosseguir",
+      "answer": "fintrack voce pode deixar de fora. Existem outro projetos que podem entrar nesse fluxo / AI Notch (Recomendado), Open BitDo (Recomendado), open-turzx",
+      "source": "Mensagem do cliente e AskUserQuestion 'Novos cases', 2026-12-25",
+      "fingerprint": "44fbd33f78cd8b3ca482dd409fbf7099ddbc71eba639f0d1d64ae7f19d8e8b9d",
+      "ownFingerprint": "44fbd33f78cd8b3ca482dd409fbf7099ddbc71eba639f0d1d64ae7f19d8e8b9d",
+      "conflictFingerprint": "d1ec808dc09e607cb0df8589b855073885e254eef91c32a8cc81acba1ded66ee",
+      "answeredAt": "2026-12-25T20:16:44.895Z"
+    },
+    {
+      "conflictId": "cases-ancora",
+      "choice": "prosseguir",
+      "answer": "fintrack voce pode deixar de fora. (...) / Podem incluir todos",
+      "source": "Mensagens do cliente, 2026-12-25",
+      "fingerprint": "0daf3e6cff5def92976af69e7b879e226bbed93716076c51b9a69c62fbd5cd80",
+      "ownFingerprint": "0daf3e6cff5def92976af69e7b879e226bbed93716076c51b9a69c62fbd5cd80",
+      "conflictFingerprint": "a87fe41cf34df3f932098507a114408de1da4cbda0cde37ebf561f146fcceb9a",
+      "answeredAt": "2026-12-25T20:21:24.388Z"
+    },
+    {
+      "conflictId": "cases-ancora",
+      "choice": "prosseguir",
+      "answer": "fintrack voce pode deixar de fora. (...) / Podem incluir todos",
+      "source": "Mensagens do cliente, 2026-12-25",
+      "fingerprint": "ed3f2e4d9548292561102d3ef299f0d0030fbc56fdae12fb83d319b8f92f927d",
+      "ownFingerprint": "ed3f2e4d9548292561102d3ef299f0d0030fbc56fdae12fb83d319b8f92f927d",
+      "conflictFingerprint": "a87fe41cf34df3f932098507a114408de1da4cbda0cde37ebf561f146fcceb9a",
+      "answeredAt": "2026-12-25T20:23:39.094Z"
+    },
+    {
+      "conflictId": "cases-ancora",
+      "choice": "prosseguir",
+      "answer": "fintrack voce pode deixar de fora. (...) / Podem incluir todos",
+      "source": "Mensagens do cliente, 2026-12-25",
+      "fingerprint": "82ccdc4ec9886748eceeed338ada25a30c6769b0cf0ea916b309aee33a275fe2",
+      "ownFingerprint": "82ccdc4ec9886748eceeed338ada25a30c6769b0cf0ea916b309aee33a275fe2",
+      "conflictFingerprint": "a87fe41cf34df3f932098507a114408de1da4cbda0cde37ebf561f146fcceb9a",
+      "answeredAt": "2026-12-25T20:29:19.752Z"
+    },
+    {
+      "conflictId": "cases-ancora",
+      "choice": "prosseguir",
+      "answer": "fintrack voce pode deixar de fora. (...) / Podem incluir todos",
+      "source": "Mensagens do cliente, 2026-12-25",
+      "fingerprint": "20d78fa2c23ee7acffae1e5214ebb4ca1dc3b36c952c6475218bcfe0cb5d636c",
+      "ownFingerprint": "20d78fa2c23ee7acffae1e5214ebb4ca1dc3b36c952c6475218bcfe0cb5d636c",
+      "conflictFingerprint": "a87fe41cf34df3f932098507a114408de1da4cbda0cde37ebf561f146fcceb9a",
+      "answeredAt": "2026-12-25T20:29:42.609Z"
+    }
+  ]
+}

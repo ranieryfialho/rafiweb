@@ -1,0 +1,31 @@
+{
+  "slug": "ai-notch",
+  "order": 6,
+  "size": "compact",
+  "title": "AI Notch",
+  "stack": [
+    "Tauri 2",
+    "React",
+    "TypeScript",
+    "Rust"
+  ],
+  "coverImage": "PENDENTE",
+  "gallery": [],
+  "isPrivateRepo": false,
+  "githubRepo": "ranieryfialho/ai-notch",
+  "liveUrl": null,
+  "tagline": "A panel on the edge of your screen",
+  "category": "Open source desktop app",
+  "period": "Since October 2026",
+  "role": "Author",
+  "summary": "Music, pomodoro, tasks, AI usage, voice dictation and peripheral battery.",
+  "challenge": "PENDENTE",
+  "solution": "Inspired by Nusa and rewritten from scratch for Windows, macOS and Linux.",
+  "architectureHighlights": [],
+  "metrics": [
+    {
+      "label": "Systems with installers",
+      "value": "3"
+    }
+  ]
+}

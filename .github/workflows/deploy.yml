@@ -1,33 +1,44 @@
-name: Deploy Portfolio React
+name: Deploy Portfolio
 
 on:
   push:
-    branches:
-      - main 
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 3 * * *' # atualiza a lista do GitHub
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: 1. Puxando o código
-        uses: actions/checkout@v4
-
-      - name: 2. Preparando o Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: 18
-
-      - name: 3. Instalando dependências e Gerando o Build
-        run: |
-          npm install
-          npm run build
-
-      - name: 4. Enviando arquivos para a VPS Hostinger
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm ci --prefix server/contact
+      - run: npm run lint
+      - run: npm run check
+      - run: npm test
+      - name: Atualizar repositórios do GitHub
+        run: npm run sync:github
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build de publicação
+        if: github.event_name != 'pull_request'
+        run: npm run build
+      - name: Enviar para a VPS Hostinger
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: appleboy/scp-action@v0.1.7
         with:
           host: ${{ secrets.VPS_HOST }}
           username: ${{ secrets.VPS_USER }}
           key: ${{ secrets.VPS_SSH_KEY }}
-          source: "dist/*"
-          target: "/root/rafiweb/html"
+          source: 'dist/*'
+          target: '/root/rafiweb/html'
           strip_components: 1

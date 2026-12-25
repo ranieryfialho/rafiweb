@@ -1,0 +1,1283 @@
+{
+  "schema": 1,
+  "sinais": {
+    "DOCUMENTO_RASCUNHO::portfolio-fase-1::.spec/features/portfolio-fase-1/governance.json": {
+      "codigo": "DOCUMENTO_RASCUNHO",
+      "feature": "portfolio-fase-1",
+      "ref": ".spec/features/portfolio-fase-1/governance.json",
+      "ocorrencias": 20,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:21:24.572Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_INEXISTENTE::portfolio-fase-1::T-001": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "portfolio-fase-1",
+      "ref": "T-001",
+      "ocorrencias": 48,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_INEXISTENTE::portfolio-fase-1::T-002": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "portfolio-fase-1",
+      "ref": "T-002",
+      "ocorrencias": 18,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_INEXISTENTE::portfolio-fase-1::T-003": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "portfolio-fase-1",
+      "ref": "T-003",
+      "ocorrencias": 24,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_INEXISTENTE::portfolio-fase-1::T-004": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "portfolio-fase-1",
+      "ref": "T-004",
+      "ocorrencias": 18,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_INEXISTENTE::portfolio-fase-1::T-005": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "portfolio-fase-1",
+      "ref": "T-005",
+      "ocorrencias": 18,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_INEXISTENTE::portfolio-fase-1::T-006": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "portfolio-fase-1",
+      "ref": "T-006",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_INEXISTENTE::portfolio-fase-1::T-007": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "portfolio-fase-1",
+      "ref": "T-007",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_INEXISTENTE::portfolio-fase-1::T-008": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "portfolio-fase-1",
+      "ref": "T-008",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_INEXISTENTE::portfolio-fase-1::T-009": {
+      "codigo": "ARQUIVO_INEXISTENTE",
+      "feature": "portfolio-fase-1",
+      "ref": "T-009",
+      "ocorrencias": 18,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-001": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-001",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-002": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-002",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-003": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-003",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-004": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-004",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-005": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-005",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-006": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-006",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-007": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-007",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-008": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-008",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-009": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-009",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-010": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-010",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-011": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-011",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-012": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-012",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-013": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-013",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-014": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-014",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-015": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-015",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-016": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-016",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-017": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-017",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-018": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-018",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "AC_SEM_PROVA::portfolio-fase-1::AC-019": {
+      "codigo": "AC_SEM_PROVA",
+      "feature": "portfolio-fase-1",
+      "ref": "AC-019",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/App.css": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/App.css",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/assets/react.svg": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/assets/react.svg",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/AnimatedBackground.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/AnimatedBackground.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/Footer.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/Footer.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/GlassCard.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/GlassCard.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/Navigation.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/Navigation.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/ThemeToggle.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/ThemeToggle.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/sections/AboutSection.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/sections/AboutSection.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.365Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/sections/ContactSection.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/sections/ContactSection.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.366Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/sections/HeroSection.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/sections/HeroSection.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.366Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/sections/ProjectsSection.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/sections/ProjectsSection.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.366Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/sections/ServicesSection.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/sections/ServicesSection.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.366Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/sections/SkillsSection.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/sections/SkillsSection.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.366Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/ui/badge.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/ui/badge.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.366Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/ui/button.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/ui/button.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.366Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/contexts/ThemeContext.jsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/contexts/ThemeContext.jsx",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.366Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/index.css": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/index.css",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.366Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/lib/hooks/useMediaQuery.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/lib/hooks/useMediaQuery.js",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.366Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/lib/utils.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/lib/utils.js",
+      "ocorrencias": 6,
+      "primeiraVez": "2026-12-25T19:51:50.366Z",
+      "ultimaVez": "2026-12-25T20:23:39.286Z",
+      "gitRev": "88da344"
+    },
+    "REVISAO_IMPACTO_PENDENTE::portfolio-fase-1::.spec/features/portfolio-fase-1/governance.json": {
+      "codigo": "REVISAO_IMPACTO_PENDENTE",
+      "feature": "portfolio-fase-1",
+      "ref": ".spec/features/portfolio-fase-1/governance.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:05:31.400Z",
+      "ultimaVez": "2026-12-25T20:05:31.400Z",
+      "gitRev": "88da344"
+    },
+    "DECISAO_CLIENTE_PENDENTE::portfolio-fase-1::.spec/features/portfolio-fase-1/governance.json": {
+      "codigo": "DECISAO_CLIENTE_PENDENTE",
+      "feature": "portfolio-fase-1",
+      "ref": ".spec/features/portfolio-fase-1/governance.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:05:34.867Z",
+      "ultimaVez": "2026-12-25T20:05:34.867Z",
+      "gitRev": "88da344"
+    },
+    "Q_ABERTA::portfolio-fase-1::Q-003": {
+      "codigo": "Q_ABERTA",
+      "feature": "portfolio-fase-1",
+      "ref": "Q-003",
+      "ocorrencias": 3,
+      "primeiraVez": "2026-12-25T20:23:39.285Z",
+      "ultimaVez": "2026-12-25T20:29:48.201Z",
+      "gitRev": "88da344"
+    },
+    "Q_ABERTA::portfolio-fase-1::Q-004": {
+      "codigo": "Q_ABERTA",
+      "feature": "portfolio-fase-1",
+      "ref": "Q-004",
+      "ocorrencias": 3,
+      "primeiraVez": "2026-12-25T20:23:39.286Z",
+      "ultimaVez": "2026-12-25T20:29:48.202Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/Dockerfile": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/Dockerfile",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/README.md": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/README.md",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/docker-compose.yml": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/docker-compose.yml",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/handler.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/handler.ts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/.package-lock.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/.package-lock.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/LICENSE": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/LICENSE",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/base64.bench.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/base64.bench.ts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/base64.test.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/base64.test.ts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/base64.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/base64.ts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/lib/base64.bench.d.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/lib/base64.bench.d.ts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/lib/base64.bench.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/lib/base64.bench.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/lib/base64.bench.js.map": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/lib/base64.bench.js.map",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/lib/base64.d.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/lib/base64.d.ts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/lib/base64.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/lib/base64.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/lib/base64.js.map": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/lib/base64.js.map",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/lib/base64.test.d.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/lib/base64.test.d.ts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/lib/base64.test.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/lib/base64.test.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/lib/base64.test.js.map": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/lib/base64.test.js.map",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.048Z",
+      "ultimaVez": "2026-12-25T20:29:33.048Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/package.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/package.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/@stablelib/base64/tsconfig.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/@stablelib/base64/tsconfig.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/fast-sha256/LICENSE": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/fast-sha256/LICENSE",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/fast-sha256/README.md": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/fast-sha256/README.md",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/fast-sha256/package.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/fast-sha256/package.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/fast-sha256/sha256.d.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/fast-sha256/sha256.d.ts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/fast-sha256/sha256.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/fast-sha256/sha256.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/fast-sha256/sha256.min.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/fast-sha256/sha256.min.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/CHANGELOG.md": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/CHANGELOG.md",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/LICENSE.txt": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/LICENSE.txt",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/README.md": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/README.md",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/dist/address-parser.cjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/dist/address-parser.cjs",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/dist/base64-decoder.cjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/dist/base64-decoder.cjs",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/dist/base64-encoder.cjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/dist/base64-encoder.cjs",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/dist/decode-strings.cjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/dist/decode-strings.cjs",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/dist/html-entities.cjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/dist/html-entities.cjs",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/dist/mime-node.cjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/dist/mime-node.cjs",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/dist/pass-through-decoder.cjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/dist/pass-through-decoder.cjs",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/dist/postal-mime.cjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/dist/postal-mime.cjs",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/dist/qp-decoder.cjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/dist/qp-decoder.cjs",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/dist/text-format.cjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/dist/text-format.cjs",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/package.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/package.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/postal-mime.d.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/postal-mime.d.ts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/src/address-parser.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/src/address-parser.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/src/base64-decoder.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/src/base64-decoder.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/src/base64-encoder.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/src/base64-encoder.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/src/decode-strings.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/src/decode-strings.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/src/html-entities.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/src/html-entities.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/src/mime-node.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/src/mime-node.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/src/package.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/src/package.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/src/pass-through-decoder.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/src/pass-through-decoder.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/src/postal-mime.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/src/postal-mime.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/src/qp-decoder.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/src/qp-decoder.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/postal-mime/src/text-format.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/postal-mime/src/text-format.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/resend/LICENSE": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/resend/LICENSE",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/resend/dist/index.cjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/resend/dist/index.cjs",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/resend/dist/index.d.cts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/resend/dist/index.d.cts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/resend/dist/index.d.mts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/resend/dist/index.d.mts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/resend/dist/index.mjs": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/resend/dist/index.mjs",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/resend/package.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/resend/package.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/resend/readme.md": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/resend/readme.md",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/standardwebhooks/README.md": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/standardwebhooks/README.md",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/standardwebhooks/dist/index.d.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/standardwebhooks/dist/index.d.ts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/standardwebhooks/dist/index.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/standardwebhooks/dist/index.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/standardwebhooks/dist/index.js.map": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/standardwebhooks/dist/index.js.map",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/standardwebhooks/dist/timing_safe_equal.d.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/standardwebhooks/dist/timing_safe_equal.d.ts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/standardwebhooks/dist/timing_safe_equal.js": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/standardwebhooks/dist/timing_safe_equal.js",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/standardwebhooks/dist/timing_safe_equal.js.map": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/standardwebhooks/dist/timing_safe_equal.js.map",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/node_modules/standardwebhooks/package.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/node_modules/standardwebhooks/package.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/package-lock.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/package-lock.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/package.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/package.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::server/contact/server.ts": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "server/contact/server.ts",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/cases/CasePage.astro": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/cases/CasePage.astro",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/cases/Cases.astro": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/cases/Cases.astro",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/components/cases/Cover.astro": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/cases/Cover.astro",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/en/agreste-bi.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/en/agreste-bi.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/en/ai-notch.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/en/ai-notch.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/en/concord.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/en/concord.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/en/medguia.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/en/medguia.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/en/open-bitdo.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/en/open-bitdo.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/en/open-turzx.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/en/open-turzx.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/en/sol-planet.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/en/sol-planet.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/en/status-monitor.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/en/status-monitor.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/pt/agreste-bi.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/pt/agreste-bi.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/pt/ai-notch.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/pt/ai-notch.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/pt/concord.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/pt/concord.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/pt/medguia.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/pt/medguia.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/pt/open-bitdo.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/pt/open-bitdo.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/pt/open-turzx.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/pt/open-turzx.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/pt/sol-planet.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/pt/sol-planet.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/pt/status-monitor.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/pt/status-monitor.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    },
+    "GLOB_SEM_ARQUIVOS::—::P-002": {
+      "codigo": "GLOB_SEM_ARQUIVOS",
+      "feature": "—",
+      "ref": "P-002",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:29:33.049Z",
+      "ultimaVez": "2026-12-25T20:29:33.049Z",
+      "gitRev": "88da344"
+    }
+  }
+}

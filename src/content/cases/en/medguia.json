@@ -1,0 +1,42 @@
+{
+  "slug": "medguia",
+  "order": 1,
+  "size": "large",
+  "title": "MedGuia",
+  "stack": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Supabase"
+  ],
+  "coverImage": "/projects/cases/medguia-1.webp",
+  "gallery": [
+    "/projects/cases/medguia-1.webp",
+    "/projects/cases/medguia-2.webp",
+    "/projects/cases/medguia-3.webp"
+  ],
+  "isPrivateRepo": true,
+  "githubRepo": null,
+  "liveUrl": "https://www.medguia.com.br",
+  "tagline": "Practice management for doctors, with AI",
+  "category": "Healthcare SaaS",
+  "period": "Since February 2026",
+  "role": "Full stack developer",
+  "summary": "Medical records, CRM, visit transcription, digital prescriptions and follow-up on one platform.",
+  "challenge": "Practice data scattered across systems, time lost documenting visits and patient returns forgotten.",
+  "solution": "One platform bringing together records with CRM, AI transcription, ICP-Brasil signed prescriptions, follow-up, WhatsApp and dashboards. I work across all MedGuia projects, including the internal management Hub and the lead Scrumboard.",
+  "architectureHighlights": [
+    "Hub: internal panel for patients, scheduling, sales, contracts and follow-up (Next.js and Supabase).",
+    "Scrumboard: kanban lead CRM with email campaigns (Next.js, Supabase and Google Sheets)."
+  ],
+  "metrics": [
+    {
+      "label": "Doctors",
+      "value": "150+"
+    },
+    {
+      "label": "Patients",
+      "value": "50k+"
+    }
+  ]
+}

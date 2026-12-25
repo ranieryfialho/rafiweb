@@ -1,0 +1,34 @@
+{
+  "slug": "open-turzx",
+  "order": 8,
+  "size": "compact",
+  "title": "open-turzx",
+  "stack": [
+    "Rust",
+    "Slint"
+  ],
+  "coverImage": "/projects/cases/open-turzx-1.webp",
+  "gallery": [
+    "/projects/cases/open-turzx-1.webp",
+    "/projects/cases/open-turzx-2.webp"
+  ],
+  "isPrivateRepo": false,
+  "githubRepo": "ranieryfialho/open-turzx",
+  "liveUrl": null,
+  "tagline": "Telas USB de monitoramento TURZX",
+  "category": "App open source em desenvolvimento",
+  "period": "Desde novembro de 2026",
+  "role": "Autor",
+  "summary": "Sensores do computador ao vivo na tela, com editor de temas.",
+  "challenge": "PENDENTE",
+  "solution": "Desenha sensores, uso das IAs e bateria dos periféricos em telas TURZX / Turing Smart Screen.",
+  "architectureHighlights": [
+    "Reenvia para a tela só os blocos que mudaram."
+  ],
+  "metrics": [
+    {
+      "label": "Sistemas com pacote",
+      "value": "3"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "contact-service",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.ts" },
+  "dependencies": { "resend": "^6" }
+}
