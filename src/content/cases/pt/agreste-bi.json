@@ -9,8 +9,8 @@
     "PostgreSQL",
     "Docker"
   ],
-  "coverImage": "PENDENTE",
-  "gallery": [],
+  "coverImage": "/projects/cases/agreste-bi-1.webp",
+  "gallery": ["/projects/cases/agreste-bi-1.webp", "/projects/cases/agreste-bi-2.webp", "/projects/cases/agreste-bi-3.webp"],
   "isPrivateRepo": true,
   "githubRepo": null,
   "liveUrl": null,

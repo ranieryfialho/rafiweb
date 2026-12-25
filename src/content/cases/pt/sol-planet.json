@@ -12,8 +12,8 @@
     "Three.js",
     "Docker"
   ],
-  "coverImage": "PENDENTE",
-  "gallery": [],
+  "coverImage": "/projects/cases/sol-planet-1.webp",
+  "gallery": ["/projects/cases/sol-planet-1.webp", "/projects/cases/sol-planet-2.webp", "/projects/cases/sol-planet-3.webp", "/projects/cases/sol-planet-4.webp"],
   "isPrivateRepo": true,
   "githubRepo": null,
   "liveUrl": null,

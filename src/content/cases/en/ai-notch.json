@@ -9,8 +9,8 @@
     "TypeScript",
     "Rust"
   ],
-  "coverImage": "PENDENTE",
-  "gallery": [],
+  "coverImage": "/projects/cases/ai-notch-1.webp",
+  "gallery": ["/projects/cases/ai-notch-1.webp", "/projects/cases/ai-notch-2.webp", "/projects/cases/ai-notch-3.webp", "/projects/cases/ai-notch-4.webp"],
   "isPrivateRepo": false,
   "githubRepo": "ranieryfialho/ai-notch",
   "liveUrl": null,

@@ -455,19 +455,19 @@
       "codigo": "Q_ABERTA",
       "feature": "portfolio-fase-1",
       "ref": "Q-003",
-      "ocorrencias": 3,
+      "ocorrencias": 5,
       "primeiraVez": "2026-12-25T20:23:39.285Z",
-      "ultimaVez": "2026-12-25T20:29:48.201Z",
-      "gitRev": "88da344"
+      "ultimaVez": "2026-12-25T20:44:59.334Z",
+      "gitRev": "142c6b8"
     },
     "Q_ABERTA::portfolio-fase-1::Q-004": {
       "codigo": "Q_ABERTA",
       "feature": "portfolio-fase-1",
       "ref": "Q-004",
-      "ocorrencias": 3,
+      "ocorrencias": 5,
       "primeiraVez": "2026-12-25T20:23:39.286Z",
-      "ultimaVez": "2026-12-25T20:29:48.202Z",
-      "gitRev": "88da344"
+      "ultimaVez": "2026-12-25T20:44:59.334Z",
+      "gitRev": "142c6b8"
     },
     "ARQUIVO_ORFAO::—::server/contact/Dockerfile": {
       "codigo": "ARQUIVO_ORFAO",
@@ -1278,6 +1278,15 @@
       "primeiraVez": "2026-12-25T20:29:33.049Z",
       "ultimaVez": "2026-12-25T20:29:33.049Z",
       "gitRev": "88da344"
+    },
+    "VERIFY_OBSOLETO::portfolio-fase-1::—": {
+      "codigo": "VERIFY_OBSOLETO",
+      "feature": "portfolio-fase-1",
+      "ref": "—",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T20:44:47.261Z",
+      "ultimaVez": "2026-12-25T20:44:47.261Z",
+      "gitRev": "142c6b8"
     }
   }
 }

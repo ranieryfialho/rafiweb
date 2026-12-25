@@ -10,8 +10,8 @@
     "PostgreSQL",
     "Tailwind CSS"
   ],
-  "coverImage": "PENDENTE",
-  "gallery": [],
+  "coverImage": "/projects/cases/status-monitor-1.webp",
+  "gallery": ["/projects/cases/status-monitor-1.webp", "/projects/cases/status-monitor-2.webp"],
   "isPrivateRepo": true,
   "githubRepo": null,
   "liveUrl": null,

@@ -12,8 +12,8 @@
     "WebRTC",
     "Electron"
   ],
-  "coverImage": "PENDENTE",
-  "gallery": [],
+  "coverImage": "/projects/cases/concord-1.webp",
+  "gallery": ["/projects/cases/concord-1.webp"],
   "isPrivateRepo": true,
   "githubRepo": null,
   "liveUrl": null,
