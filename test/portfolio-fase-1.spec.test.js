@@ -39,11 +39,18 @@ test('AC-002: O site é sempre escuro @spec:AC-002', () => {
   for (const file of pages()) expect(read(file)).not.toMatch(/theme-toggle|Alternar tema|Toggle theme/i);
 });
 
-test('AC-003: A primeira dobra apresenta a proposta sem 3D @spec:AC-003', () => {
+test('AC-003: A primeira dobra apresenta a proposta sem depender do 3D @spec:AC-003', () => {
   const hero = page('index.html').querySelector('[data-hero]');
   for (const text of ['Desenvolvedor full stack', '150+ médicos', '50 mil+ pacientes', 'Ver Cases', 'Fale Comigo']) expect(hero.textContent).toContain(text);
-  const scripts = readdirSync(`${OUT}/_astro`).filter((f) => f.endsWith('.js')).map((f) => read(`_astro/${f}`)).join('');
-  expect(scripts).not.toMatch(/WebGLRenderer/);
+  // O motor 3D fica em arquivo próprio, usado só pelas cenas da página inicial.
+  const heavy = readdirSync(`${OUT}/_astro`).filter((f) => f.endsWith('.js') && read(`_astro/${f}`).includes('WebGLRenderer'));
+  expect(heavy).toHaveLength(1);
+  for (const scene of ['HeroScene', 'AvatarScene']) {
+    const file = readdirSync(`${OUT}/_astro`).find((f) => f.startsWith(`${scene}.`));
+    expect(read(`_astro/${file}`)).toContain(heavy[0]);
+    expect(read('index.html')).toContain(file);
+    expect(read('projetos/medguia/index.html')).not.toContain(file);
+  }
 });
 
 test('AC-004: Quem pede menos movimento não vê animações de rolagem @spec:AC-004', async () => {
@@ -77,7 +84,7 @@ test('AC-006: Cada case tem página própria @spec:AC-006', () => {
   for (const [lang, base] of [['pt', 'projetos'], ['en', 'en/projects']]) {
     SLUGS.forEach((slug, index) => {
       const doc = page(`${base}/${slug}/index.html`);
-      for (const block of ['impact', 'challenge', 'solution', 'stack', 'gallery', 'links']) expect(doc.querySelector(`[data-block="${block}"]`), `${lang} ${slug} ${block}`).not.toBeNull();
+      for (const block of ['impact', 'challenge', 'solution', 'features', 'stack', 'gallery', 'links']) expect(doc.querySelector(`[data-block="${block}"]`), `${lang} ${slug} ${block}`).not.toBeNull();
       expect(doc.querySelector(`a[href="/${base}/${SLUGS[(index + 1) % SLUGS.length]}"]`)).not.toBeNull();
     });
   }
@@ -106,7 +113,9 @@ test('AC-008: Case incompleto não vai para produção @spec:AC-008', () => {
   rmSync(dir, { recursive: true });
   expect(output).toContain('case medguia [en]: falta "solution"');
   expect(JSON.parse(readFileSync('package.json', 'utf8')).scripts.build).toMatch(/^node scripts\/check-content\.ts && /);
-  expect(read('projetos/concord/index.html')).toContain('PENDENTE'); // rascunho continua e mostra o marcador
+  // o rascunho não passa pelo gate, e a página mostra o campo como está no arquivo, inclusive o marcador
+  expect(JSON.parse(readFileSync('package.json', 'utf8')).scripts['build:draft']).toBe('astro build');
+  expect(page('projetos/concord/index.html').querySelector('[data-block="challenge"] p').textContent).toBe(caseData('pt', 'concord').challenge);
 });
 
 // US-003
@@ -244,11 +253,12 @@ test('AC-018: Páginas se apresentam bem na busca e no compartilhamento @spec:AC
   expect(read('robots.txt')).toContain('Sitemap:');
 });
 
-test('AC-019: Projetos antigos continuam acessíveis sem links quebrados @spec:AC-019', () => {
-  const links = [...page('index.html').querySelectorAll('[data-previous] a')];
-  expect(links.length).toBe(5);
-  for (const link of links) {
-    expect(link.href).toMatch(/^https:\/\//);
-    expect(link.href).not.toMatch(/github\.com|backup-db-firebase|financial-dashboard/);
+test('AC-019: Projetos antigos ficam de fora e os links internos abrem @spec:AC-019', () => {
+  for (const file of ['index.html', 'en/index.html']) {
+    const doc = page(file);
+    expect(doc.body.textContent).not.toMatch(/Projetos anteriores|Earlier projects|Gráfica Eleal/);
+    const links = [...doc.querySelectorAll('a[href^="/"]')].map((a) => a.getAttribute('href').split('#')[0]);
+    expect(links.length).toBeGreaterThan(8);
+    for (const link of links) expect(existsSync(`${OUT}${link.replace(/\/$/, '')}/index.html`), link).toBe(true);
   }
 });

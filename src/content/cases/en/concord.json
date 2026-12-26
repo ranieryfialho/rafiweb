@@ -9,11 +9,15 @@
     "WebSocket",
     "SQLite",
     "React",
+    "Zustand",
     "WebRTC",
-    "Electron"
+    "Electron",
+    "Docker"
   ],
   "coverImage": "/projects/cases/concord-1.webp",
-  "gallery": ["/projects/cases/concord-1.webp"],
+  "gallery": [
+    "/projects/cases/concord-1.webp"
+  ],
   "isPrivateRepo": true,
   "githubRepo": null,
   "liveUrl": null,
@@ -21,16 +25,54 @@
   "category": "Web and desktop app",
   "period": "Since October 2026",
   "role": "Author",
-  "summary": "Servers, channels, direct messages, calls and screen sharing.",
-  "challenge": "PENDENTE",
-  "solution": "Servers with roles, text and voice channels, video calls and a desktop app.",
+  "summary": "Chat with servers, channels, direct messages and voice and video calls, in the browser or on the desktop. It is self-hosted and has AI noise suppression.",
+  "challenge": "Group conversation over text, voice, video and screen usually depends on another company’s service. The challenge was to offer all of it on a self-hosted server, with stable calls and control over who sees what.",
+  "solution": "The same web app runs in the browser and inside the desktop app. Messages arrive instantly over WebSocket, and voice goes straight from one person to another. For large rooms, a media server can be switched on.",
   "architectureHighlights": [
-    "Peer-to-peer voice by default, with an optional media server for large rooms."
+    "Peer-to-peer voice by default, with an optional media server for large rooms.",
+    "The server only sends each person the channels and messages they are allowed to see.",
+    "Link previews block internal addresses on every redirect.",
+    "The desktop app is a thin shell: it loads the app from the server and gets updates along with it."
   ],
   "metrics": [
     {
       "label": "Configurable permissions",
       "value": "16"
+    },
+    {
+      "label": "Screen sharing",
+      "value": "1080p60"
+    }
+  ],
+  "highlights": [
+    "Voice, video and screen with computer audio",
+    "AI noise suppression, on your own device",
+    "Roles and permissions per channel"
+  ],
+  "features": [
+    {
+      "title": "Messages",
+      "text": "Replies, reactions, threads, mentions, search, attachments and link previews."
+    },
+    {
+      "title": "Voice and video",
+      "text": "Voice channels and calls in direct messages and groups."
+    },
+    {
+      "title": "Screen sharing",
+      "text": "Up to 1080p60, with computer audio and no echo from the call."
+    },
+    {
+      "title": "Noise out",
+      "text": "A small neural network removes keyboard and fan noise from the voice."
+    },
+    {
+      "title": "Roles and permissions",
+      "text": "Hierarchy and rules per channel: allow, inherit or deny."
+    },
+    {
+      "title": "Protected account",
+      "text": "Confirmed email and a code when signing in from a new device."
     }
   ]
 }

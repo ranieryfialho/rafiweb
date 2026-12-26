@@ -5,12 +5,18 @@
   "title": "AI Notch",
   "stack": [
     "Tauri 2",
+    "Rust",
     "React",
     "TypeScript",
-    "Rust"
+    "Whisper"
   ],
   "coverImage": "/projects/cases/ai-notch-1.webp",
-  "gallery": ["/projects/cases/ai-notch-1.webp", "/projects/cases/ai-notch-2.webp", "/projects/cases/ai-notch-3.webp", "/projects/cases/ai-notch-4.webp"],
+  "gallery": [
+    "/projects/cases/ai-notch-1.webp",
+    "/projects/cases/ai-notch-2.webp",
+    "/projects/cases/ai-notch-3.webp",
+    "/projects/cases/ai-notch-4.webp"
+  ],
   "isPrivateRepo": false,
   "githubRepo": "ranieryfialho/ai-notch",
   "liveUrl": null,
@@ -18,14 +24,48 @@
   "category": "App desktop open source",
   "period": "Desde outubro de 2026",
   "role": "Autor",
-  "summary": "Música, pomodoro, tarefas, uso das IAs, ditado por voz e bateria de periféricos.",
-  "challenge": "PENDENTE",
-  "solution": "Inspirado no Nusa e reescrito do zero para Windows, macOS e Linux.",
-  "architectureHighlights": [],
+  "summary": "Um painel discreto na borda da tela que abre ao passar o mouse. Reúne música com letra, pomodoro, tarefas, ditado por voz, uso das IAs e bateria dos periféricos.",
+  "challenge": "Música, cronômetro, tarefas, limite de uso das IAs e bateria do mouse ficam em aplicativos diferentes. Cada consulta rápida tira a janela de trabalho da frente.",
+  "solution": "O notch fica recolhido na borda da tela e mostra só o essencial. Ao passar o mouse, ele abre com tudo em um lugar. Foi inspirado no Nusa, do Windows, e reescrito do zero para funcionar também no macOS e no Linux.",
+  "architectureHighlights": [
+    "Tauri em vez de Electron: a interface é React, e a integração com o sistema é feita em Rust.",
+    "A transcrição roda no próprio computador ou em um serviço na nuvem, à escolha da pessoa.",
+    "No GNOME, uma extensão coloca o notch na barra superior, no lugar do relógio."
+  ],
   "metrics": [
     {
       "label": "Sistemas com instalador",
       "value": "3"
+    }
+  ],
+  "highlights": [
+    "Ditado por voz em qualquer app",
+    "Letra da música sincronizada"
+  ],
+  "features": [
+    {
+      "title": "Música",
+      "text": "Capa, controles e letra sincronizada do que estiver tocando."
+    },
+    {
+      "title": "Ditado por voz",
+      "text": "Segure o atalho, fale e solte: o texto aparece onde está o cursor. Pode funcionar sem internet."
+    },
+    {
+      "title": "Foco e água",
+      "text": "Pomodoro, meta diária de água e lembretes."
+    },
+    {
+      "title": "Uso das IAs",
+      "text": "Quanto resta das cotas do Claude Code e do Google Antigravity."
+    },
+    {
+      "title": "Prateleira",
+      "text": "Solte arquivos no notch e arraste depois para qualquer lugar."
+    },
+    {
+      "title": "Bateria dos periféricos",
+      "text": "Mouse, teclado, fone e controle, com aviso de carga baixa."
     }
   ]
 }

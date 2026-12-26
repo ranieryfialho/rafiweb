@@ -6,11 +6,19 @@
   "stack": [
     "Node.js",
     "React",
+    "TypeScript",
+    "Hono",
     "PostgreSQL",
+    "Drizzle",
+    "Tailwind CSS",
     "Docker"
   ],
   "coverImage": "/projects/cases/agreste-bi-1.webp",
-  "gallery": ["/projects/cases/agreste-bi-1.webp", "/projects/cases/agreste-bi-2.webp", "/projects/cases/agreste-bi-3.webp"],
+  "gallery": [
+    "/projects/cases/agreste-bi-1.webp",
+    "/projects/cases/agreste-bi-2.webp",
+    "/projects/cases/agreste-bi-3.webp"
+  ],
   "isPrivateRepo": true,
   "githubRepo": null,
   "liveUrl": null,
@@ -18,16 +26,54 @@
   "category": "Painel de BI",
   "period": "Desde novembro de 2026",
   "role": "Autor",
-  "summary": "A planilha de blocos e desmonte vira um painel com filtros e permissões por perfil.",
-  "challenge": "Os números comerciais estavam em uma planilha.",
-  "solution": "Importa a planilha, publica versões e mostra visão geral, clientes, carregamentos, estoque e frentes de lavra.",
+  "summary": "Painel comercial para uma mineradora de rochas. A planilha do mês entra, é conferida e vira telas com filtros de clientes, carregamentos, estoque e frentes de lavra.",
+  "challenge": "Os números de produção e venda viviam em uma planilha extensa. Responder a uma pergunta simples exigia abrir o arquivo e filtrar na mão, e não havia como mostrar parte dos dados sem mostrar todos.",
+  "solution": "A equipe continua usando a planilha que já conhece. O sistema lê e valida o arquivo, publica uma versão, e todos passam a ver os mesmos números. Cada pessoa enxerga apenas o que o seu perfil permite.",
   "architectureHighlights": [
-    "Permissões por perfil, com ajustes por pessoa."
+    "As métricas são definidas uma única vez, em um pacote próprio, para que todas as telas mostrem o mesmo número.",
+    "As permissões valem na API. Quem não pode ver clientes não os recebe nem pela busca.",
+    "Permissões por perfil, com ajustes para cada pessoa.",
+    "Cada publicação faz uma cópia do banco antes de atualizar."
   ],
   "metrics": [
     {
       "label": "Perfis de acesso",
       "value": "4"
+    },
+    {
+      "label": "Telas de análise",
+      "value": "5"
+    }
+  ],
+  "highlights": [
+    "A planilha do mês vira painel depois de uma conferência",
+    "Meta do mês com farol verde, amarelo ou vermelho",
+    "Cada perfil vê só os dados que pode ver"
+  ],
+  "features": [
+    {
+      "title": "Importação com conferência",
+      "text": "O arquivo é validado antes de virar uma versão publicada."
+    },
+    {
+      "title": "Visão geral",
+      "text": "Ritmo do mês, projeção e farol em relação à meta."
+    },
+    {
+      "title": "Clientes e carregamentos",
+      "text": "Quem comprou, quanto saiu e quando."
+    },
+    {
+      "title": "Estoque e frentes de lavra",
+      "text": "O que está no pátio e de onde veio cada bloco."
+    },
+    {
+      "title": "Filtro por período",
+      "text": "Mês, trimestre, semestre, ano ou datas livres, valendo em todas as telas."
+    },
+    {
+      "title": "Busca geral",
+      "text": "Encontra blocos, clientes e frentes e abre a tela já filtrada."
     }
   ]
 }

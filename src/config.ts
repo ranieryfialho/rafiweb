@@ -4,6 +4,6 @@ export const site = {
   email: 'ranieryfialho@gmail.com',
   github: 'https://github.com/ranieryfialho',
   linkedin: 'https://www.linkedin.com/in/ranieryfialho',
-  instagram: 'https://www.instagram.com/rafi.web/',
+  instagram: 'https://www.instagram.com/ranieryfialho/',
   source: 'https://github.com/ranieryfialho/rafiweb',
 };

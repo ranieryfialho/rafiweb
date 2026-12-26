@@ -6,12 +6,17 @@
   "stack": [
     "Next.js",
     "TypeScript",
+    "React",
     "Prisma",
     "PostgreSQL",
-    "Tailwind CSS"
+    "Tailwind CSS",
+    "Docker"
   ],
   "coverImage": "/projects/cases/status-monitor-1.webp",
-  "gallery": ["/projects/cases/status-monitor-1.webp", "/projects/cases/status-monitor-2.webp"],
+  "gallery": [
+    "/projects/cases/status-monitor-1.webp",
+    "/projects/cases/status-monitor-2.webp"
+  ],
   "isPrivateRepo": true,
   "githubRepo": null,
   "liveUrl": null,
@@ -19,16 +24,53 @@
   "category": "SaaS para agências",
   "period": "Desde novembro de 2025",
   "role": "Autor",
-  "summary": "Uptime, saúde técnica, relatórios em PDF e cobranças, com área para cada cliente.",
-  "challenge": "Agências precisam acompanhar os sites de vários clientes em um só lugar.",
-  "solution": "Monitora por plugin no WordPress ou por requisições HTTP, sem instalar nada no site.",
+  "summary": "Painel para quem cuida de sites de clientes. Avisa quando um site cai, acompanha certificado, domínio e desempenho, gera relatórios e organiza as cobranças.",
+  "challenge": "Quem mantém sites de vários clientes precisa descobrir uma queda antes que o cliente reclame. Na prática, isso significa abrir painel por painel, lembrar vencimentos de domínio e controlar cobranças em outro lugar.",
+  "solution": "Um só painel verifica os sites a cada 5 minutos e avisa pelo WhatsApp na queda e na volta. Em sites WordPress, um plugin traz detalhes de atualizações e backups. Nos demais, a verificação é feita de fora, sem instalar nada. Cada cliente tem a própria área.",
   "architectureHighlights": [
-    "Dois modos de monitoramento: plugin WordPress e verificação passiva."
+    "Dois modos de monitoramento atrás da mesma interface: plugin WordPress e verificação por HTTP.",
+    "As verificações públicas bloqueiam endereços internos, para o servidor não ser usado para varrer a própria rede.",
+    "Tarefas agendadas cuidam de coleta, cobranças recorrentes e lembretes, separadas das telas."
   ],
   "metrics": [
     {
       "label": "Sites monitorados",
       "value": "13"
+    },
+    {
+      "label": "Entre verificações",
+      "value": "5 min"
+    }
+  ],
+  "highlights": [
+    "Avisa no WhatsApp quando um site cai e quando volta",
+    "Vigia certificado SSL, domínio e velocidade",
+    "Relatórios em PDF e cobranças no mesmo painel"
+  ],
+  "features": [
+    {
+      "title": "Disponibilidade",
+      "text": "Histórico de cada site, com alerta para uma pessoa ou grupo do WhatsApp."
+    },
+    {
+      "title": "Saúde técnica",
+      "text": "Certificado SSL, vencimento do domínio e nota do PageSpeed."
+    },
+    {
+      "title": "WordPress",
+      "text": "Lista de plugins, atualizações à distância e backups."
+    },
+    {
+      "title": "Área do cliente",
+      "text": "O cliente acompanha os próprios sites, relatórios e cobranças."
+    },
+    {
+      "title": "Financeiro",
+      "text": "Cobranças avulsas e recorrentes, link de pagamento e lembretes."
+    },
+    {
+      "title": "Rotina da agência",
+      "text": "Notas por cliente e atividade dos repositórios do GitHub."
     }
   ]
 }

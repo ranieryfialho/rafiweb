@@ -1,5 +1,4 @@
 // Gera as imagens otimizadas. Rodar uma vez, quando as fontes mudarem.
-import { Buffer } from 'node:buffer';
 import sharp from 'sharp';
 
 const cases = {
@@ -15,7 +14,4 @@ const cases = {
 for (const [name, src] of Object.entries(cases)) {
   await sharp(src).resize({ width: 1600, withoutEnlargement: true }).webp({ quality: 80 }).toFile(`public/projects/cases/${name}.webp`);
 }
-for (const [lang, line] of [['pt', 'Desenvolvedor full stack'], ['en', 'Full stack developer']]) {
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="#0e1116"/><circle cx="1050" cy="90" r="320" fill="#f2a65a" opacity=".12"/><text x="90" y="300" font-family="sans-serif" font-size="92" font-weight="700" fill="#ebe8e1">Raniery Fialho</text><text x="90" y="390" font-family="sans-serif" font-size="46" fill="#f2a65a">${line}</text></svg>`;
-  await sharp(Buffer.from(svg)).png().toFile(`public/og/og-${lang}.png`);
-}
+// public/ilha e public/og são capturas da própria ilha 3D, não saem deste script.

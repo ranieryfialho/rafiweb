@@ -7,7 +7,11 @@
     "Next.js",
     "React",
     "TypeScript",
-    "Supabase"
+    "Supabase",
+    "PostgreSQL",
+    "Tailwind CSS",
+    "Python",
+    "Google Sheets API"
   ],
   "coverImage": "/projects/cases/medguia-1.webp",
   "gallery": [
@@ -22,12 +26,14 @@
   "category": "Healthcare SaaS",
   "period": "Since February 2026",
   "role": "Full stack developer",
-  "summary": "Medical records, CRM, visit transcription, digital prescriptions and follow-up on one platform.",
-  "challenge": "Practice data scattered across systems, time lost documenting visits and patient returns forgotten.",
-  "solution": "One platform bringing together records with CRM, AI transcription, ICP-Brasil signed prescriptions, follow-up, WhatsApp and dashboards. I work across all MedGuia projects, including the internal management Hub and the lead Scrumboard.",
+  "summary": "A platform that brings together medical records, CRM, AI visit transcription, digital prescriptions and patient follow-up. I work on the product and on the internal tools behind the operation.",
+  "challenge": "In a medical practice, patient data is often scattered across systems. Doctors lose time documenting visits, returns are forgotten and there is no clear view of the business.",
+  "solution": "MedGuia puts the clinical and commercial sides in one place: the visit is transcribed, the record feeds the CRM and the system reminds you who needs to come back. I work full stack across all of the company’s projects, including the Hub, used for internal management, and the Scrumboard, used by the sales team.",
   "architectureHighlights": [
-    "Hub: internal panel for patients, scheduling, sales, contracts and follow-up (Next.js and Supabase).",
-    "Scrumboard: kanban lead CRM with email campaigns (Next.js, Supabase and Google Sheets)."
+    "In the Scrumboard, the Google Sheets the team already used remain the source of leads. Supabase handles sign-in, permissions and the email queue.",
+    "Role-based access: in the Hub, each professional sees their own schedule and management sees the whole team.",
+    "In the Hub, deleting an appointment requires a reason and leaves a record, in a single database transaction.",
+    "Campaigns are sent by a separate Python service, outside the dashboard."
   ],
   "metrics": [
     {
@@ -37,6 +43,37 @@
     {
       "label": "Patients",
       "value": "50k+"
+    }
+  ],
+  "highlights": [
+    "AI transcription of the visit, straight into the record",
+    "Digital prescriptions signed with ICP-Brasil",
+    "Follow-up, WhatsApp and metrics on the same platform"
+  ],
+  "features": [
+    {
+      "title": "Records with CRM",
+      "text": "Clinical history and patient relationship live on the same file."
+    },
+    {
+      "title": "AI transcription",
+      "text": "The conversation in the visit becomes text, so the doctor types less."
+    },
+    {
+      "title": "Digital prescriptions",
+      "text": "Prescriptions signed under ICP-Brasil, the Brazilian digital signature standard."
+    },
+    {
+      "title": "Follow-up",
+      "text": "Tracks procedures and return visits, with contact over WhatsApp."
+    },
+    {
+      "title": "Internal Hub",
+      "text": "Schedule, confirmations, patients, records, sales, team and occupancy reports."
+    },
+    {
+      "title": "Lead Scrumboard",
+      "text": "Kanban funnel, conversion dashboard by specialty and email campaigns that record opens and clicks."
     }
   ]
 }

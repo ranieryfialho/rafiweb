@@ -10,10 +10,17 @@
     "PostgreSQL",
     "Drizzle",
     "Three.js",
-    "Docker"
+    "AI SDK",
+    "Docker",
+    "GitHub Actions"
   ],
   "coverImage": "/projects/cases/sol-planet-1.webp",
-  "gallery": ["/projects/cases/sol-planet-1.webp", "/projects/cases/sol-planet-2.webp", "/projects/cases/sol-planet-3.webp", "/projects/cases/sol-planet-4.webp"],
+  "gallery": [
+    "/projects/cases/sol-planet-1.webp",
+    "/projects/cases/sol-planet-2.webp",
+    "/projects/cases/sol-planet-3.webp",
+    "/projects/cases/sol-planet-4.webp"
+  ],
   "isPrivateRepo": true,
   "githubRepo": null,
   "liveUrl": null,
@@ -21,12 +28,14 @@
   "category": "Projeto pessoal em produção",
   "period": "Desde outubro de 2026",
   "role": "Autor",
-  "summary": "Dashboard, alertas, relatório diário e um chat que responde com gráficos sobre a geração.",
-  "challenge": "Para entender a geração era preciso abrir várias telas do aplicativo do fabricante.",
-  "solution": "Coleta os dados dos apps Solplanet e Livoltek, mostra fluxo de energia, histórico e economia em reais e envia alertas pelo WhatsApp.",
+  "summary": "Sistema que acompanha a usina solar da minha casa. Mostra a geração em tempo real, calcula a economia em reais, avisa no WhatsApp quando algo sai do normal e responde perguntas com gráficos.",
+  "challenge": "O aplicativo do fabricante mostra os dados, mas é preciso abrir várias telas para entender se a usina está gerando bem. E ninguém fica olhando o app o dia inteiro: uma falha pode passar despercebida.",
+  "solution": "Um coletor lê os dados dos apps Solplanet e Livoltek em intervalos regulares, guarda o histórico e aplica as regras de alerta. O painel mostra a casa com o fluxo de energia, e o WhatsApp recebe os avisos e um relatório por dia. Também foi meu projeto final na Geração Tech 4.0.",
   "architectureHighlights": [
-    "Regras de negócio isoladas do banco e da rede, testadas sozinhas.",
-    "O chat consulta o banco com acesso somente de leitura, limitado à conta logada."
+    "As regras de alerta são funções puras, separadas do banco e da rede. Rodam nos testes em milissegundos.",
+    "O chat consulta o banco com um papel só de leitura e isolamento por linha: a IA só alcança a conta de quem está logado.",
+    "Recursos novos entram atrás de feature flags, desligados por padrão.",
+    "O deploy só começa depois de testes, tipos, contrato da API e busca por segredos passarem na integração contínua."
   ],
   "metrics": [
     {
@@ -36,6 +45,37 @@
     {
       "label": "p95 em teste de carga local",
       "value": "24 ms"
+    }
+  ],
+  "highlights": [
+    "Avisa no WhatsApp quando a usina falha ou fica offline",
+    "Relatório diário com geração, pico e economia em reais",
+    "Chat com IA que responde com gráficos dos seus dados"
+  ],
+  "features": [
+    {
+      "title": "Fluxo de energia",
+      "text": "Uma casa em 3D mostra placas, inversor, consumo e rede."
+    },
+    {
+      "title": "Histórico",
+      "text": "Dia, mês, ano e total, com melhor período e comparação com o anterior."
+    },
+    {
+      "title": "Alertas",
+      "text": "Erro, usina offline durante o dia, falha do inversor e volta ao normal."
+    },
+    {
+      "title": "Relatório diário",
+      "text": "Geração, média de 7 dias, pico e economia, no horário escolhido."
+    },
+    {
+      "title": "Chat com gráficos",
+      "text": "Pergunte em português e receba gráficos e cartões montados com os seus dados."
+    },
+    {
+      "title": "Clima e geração esperada",
+      "text": "Usa radiação e chuva para estimar quanto a usina deveria ter gerado."
     }
   ]
 }

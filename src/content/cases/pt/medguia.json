@@ -7,7 +7,11 @@
     "Next.js",
     "React",
     "TypeScript",
-    "Supabase"
+    "Supabase",
+    "PostgreSQL",
+    "Tailwind CSS",
+    "Python",
+    "Google Sheets API"
   ],
   "coverImage": "/projects/cases/medguia-1.webp",
   "gallery": [
@@ -22,12 +26,14 @@
   "category": "SaaS para saúde",
   "period": "Desde fevereiro de 2026",
   "role": "Desenvolvedor full stack",
-  "summary": "Prontuário, CRM, transcrição de consultas, receitas digitais e follow-up em uma só plataforma.",
-  "challenge": "Dados do consultório espalhados entre sistemas, tempo gasto documentando consultas e retornos de pacientes esquecidos.",
-  "solution": "Uma plataforma que reúne prontuário com CRM, transcrição por IA, receitas com assinatura ICP-Brasil, follow-up, WhatsApp e dashboards. Atuo em todos os projetos do MedGuia, incluindo o Hub de gestão interna e o Scrumboard de leads.",
+  "summary": "Plataforma que reúne prontuário, CRM, transcrição de consultas por IA, receitas digitais e retorno de pacientes. Trabalho no produto e nas ferramentas internas que sustentam a operação.",
+  "challenge": "No consultório, os dados do paciente costumam ficar espalhados entre sistemas. O médico perde tempo documentando a consulta, os retornos são esquecidos e falta uma visão clara do negócio.",
+  "solution": "O MedGuia junta a parte clínica e a comercial no mesmo lugar: a consulta é transcrita, o prontuário alimenta o CRM e o sistema lembra quem precisa voltar. Atuo como full stack em todos os projetos da empresa, incluindo o Hub, usado na gestão interna, e o Scrumboard, usado pelo time comercial.",
   "architectureHighlights": [
-    "Hub: painel interno de pacientes, agenda, vendas, contratos e follow-up (Next.js e Supabase).",
-    "Scrumboard: CRM de leads em kanban com campanhas de e-mail (Next.js, Supabase e Google Sheets)."
+    "No Scrumboard, as planilhas do Google que o time já usava continuam como fonte dos leads. O Supabase cuida do login, das permissões e da fila de e-mails.",
+    "Acesso por papel: no Hub, cada profissional vê a própria agenda, e a gestão vê a equipe toda.",
+    "No Hub, excluir um agendamento exige motivo e deixa registro, em uma única transação no banco.",
+    "O envio das campanhas roda em um serviço Python separado, fora do painel."
   ],
   "metrics": [
     {
@@ -37,6 +43,37 @@
     {
       "label": "Pacientes",
       "value": "50 mil+"
+    }
+  ],
+  "highlights": [
+    "Consulta transcrita por IA direto no prontuário",
+    "Receitas digitais com assinatura ICP-Brasil",
+    "Retornos, WhatsApp e indicadores na mesma plataforma"
+  ],
+  "features": [
+    {
+      "title": "Prontuário com CRM",
+      "text": "O histórico clínico e o relacionamento com o paciente ficam na mesma ficha."
+    },
+    {
+      "title": "Transcrição por IA",
+      "text": "A conversa da consulta vira texto, e o médico digita menos."
+    },
+    {
+      "title": "Receita digital",
+      "text": "Prescrições com assinatura no padrão ICP-Brasil."
+    },
+    {
+      "title": "Follow-up",
+      "text": "Acompanhamento de procedimentos e retornos, com contato pelo WhatsApp."
+    },
+    {
+      "title": "Hub interno",
+      "text": "Agenda, confirmações, pacientes, prontuários, vendas, equipe e relatórios de ocupação."
+    },
+    {
+      "title": "Scrumboard de leads",
+      "text": "Funil em kanban, painel de conversão por especialidade e campanhas de e-mail com registro de aberturas e cliques."
     }
   ]
 }

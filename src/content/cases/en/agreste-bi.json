@@ -6,11 +6,19 @@
   "stack": [
     "Node.js",
     "React",
+    "TypeScript",
+    "Hono",
     "PostgreSQL",
+    "Drizzle",
+    "Tailwind CSS",
     "Docker"
   ],
   "coverImage": "/projects/cases/agreste-bi-1.webp",
-  "gallery": ["/projects/cases/agreste-bi-1.webp", "/projects/cases/agreste-bi-2.webp", "/projects/cases/agreste-bi-3.webp"],
+  "gallery": [
+    "/projects/cases/agreste-bi-1.webp",
+    "/projects/cases/agreste-bi-2.webp",
+    "/projects/cases/agreste-bi-3.webp"
+  ],
   "isPrivateRepo": true,
   "githubRepo": null,
   "liveUrl": null,
@@ -18,16 +26,54 @@
   "category": "BI dashboard",
   "period": "Since November 2026",
   "role": "Author",
-  "summary": "A quarry operations spreadsheet becomes a dashboard with filters and role-based permissions.",
-  "challenge": "Sales figures lived in a spreadsheet.",
-  "solution": "Imports the spreadsheet, publishes versions and shows overview, customers, shipments, stock and quarry fronts.",
+  "summary": "Sales dashboard for a stone quarrying company. The monthly spreadsheet goes in, gets checked and becomes filterable screens for customers, shipments, stock and quarry fronts.",
+  "challenge": "Production and sales figures lived in a long spreadsheet. Answering a simple question meant opening the file and filtering by hand, and there was no way to show part of the data without showing all of it.",
+  "solution": "The team keeps using the spreadsheet they already know. The system reads and validates the file, publishes a version, and everyone sees the same numbers. Each person only sees what their profile allows.",
   "architectureHighlights": [
-    "Role-based permissions, with per-person overrides."
+    "Metrics are defined once, in their own package, so every screen shows the same number.",
+    "Permissions are enforced in the API. People who cannot see customers do not get them through search either.",
+    "Role-based permissions, with per-person overrides.",
+    "Every release backs up the database before updating."
   ],
   "metrics": [
     {
       "label": "Access profiles",
       "value": "4"
+    },
+    {
+      "label": "Analysis screens",
+      "value": "5"
+    }
+  ],
+  "highlights": [
+    "The monthly spreadsheet becomes a dashboard once checked",
+    "Monthly target with a green, amber or red light",
+    "Each profile only sees the data it is allowed to"
+  ],
+  "features": [
+    {
+      "title": "Checked import",
+      "text": "The file is validated before it becomes a published version."
+    },
+    {
+      "title": "Overview",
+      "text": "Monthly pace, projection and status against the target."
+    },
+    {
+      "title": "Customers and shipments",
+      "text": "Who bought, how much left and when."
+    },
+    {
+      "title": "Stock and quarry fronts",
+      "text": "What is in the yard and where each block came from."
+    },
+    {
+      "title": "Period filter",
+      "text": "Month, quarter, half-year, year or custom dates, kept across every screen."
+    },
+    {
+      "title": "Global search",
+      "text": "Finds blocks, customers and fronts and opens the screen already filtered."
     }
   ]
 }

@@ -28,12 +28,12 @@ Como visitante, quero ler o portfólio no meu idioma, num visual escuro e claro 
 - **Quando** o visitante abre o site
 - **Então** vê o tema escuro e não há botão de trocar de tema
 
-#### AC-003 — A primeira dobra apresenta a proposta sem 3D
+#### AC-003 — A primeira dobra apresenta a proposta sem depender do 3D
 
 - **Dado** um visitante novo
 - **Quando** abre a página inicial
 - **Então** vê o posicionamento (desenvolvedor full stack), a prova "150+ médicos" e "50 mil+ pacientes" e os botões "Ver Cases" e "Fale Comigo"
-- **E** nenhuma biblioteca 3D é baixada nesta fase
+- **E** esse conteúdo está no HTML, e a biblioteca 3D fica em arquivo próprio, pedido só pela página inicial
 
 #### AC-004 — Quem pede menos movimento não vê animações de rolagem
 
@@ -56,7 +56,7 @@ Como cliente ou recrutador, quero ver o que foi entregue e com qual resultado, p
 
 - **Dado** um dos oito cases
 - **Quando** o visitante o abre
-- **Então** chega a uma URL própria (/projetos/… ou /en/projects/…) com impacto, problema, solução, stack, galeria e links, além do próximo case
+- **Então** chega a uma URL própria (/projetos/… ou /en/projects/…) com impacto, problema, solução, recursos, stack, galeria e links, além do próximo case
 
 #### AC-007 — Código privado não vira link quebrado
 
@@ -144,15 +144,15 @@ Como visitante, quero só links que funcionam e páginas que se apresentam bem e
 - **Quando** é lida por um buscador ou rede social
 - **Então** tem título, descrição e imagem próprios no idioma certo, e o site oferece sitemap, robots e dados de pessoa (Schema.org)
 
-#### AC-019 — Projetos antigos continuam acessíveis sem links quebrados
+#### AC-019 — Projetos antigos ficam de fora e os links internos abrem
 
-- **Dado** os projetos do portfólio atual que não são cases
-- **Quando** o visitante abre a lista de anteriores
-- **Então** vê cada um com o link da demo, sem link para repositório privado
+- **Dado** os projetos do portfólio antigo que não são cases
+- **Quando** o visitante percorre a página inicial
+- **Então** não há lista de projetos anteriores, e todo link interno leva a uma página que existe
 
 ## Fora de escopo
 
-- Cena 3D, vídeo de fallback e hotspots (Fase 2).
+- Vídeo de fallback da cena 3D (Fase 2). A ilha dos projetos no topo entrou por decisão do cliente em 2026-12-25.
 - Auditoria final e lançamento com o Hero definitivo (Fase 3).
 - Tema claro, blog, CMS, áudio e analytics.
 
@@ -162,7 +162,7 @@ Como visitante, quero só links que funcionam e páginas que se apresentam bem e
 |---|---|---|---|
 | ASM-001 | Os textos em inglês são redigidos pela IA e revisados pelo Raniery antes de publicar | confirmada | Aprovação da spec em 2026-12-25 ("Pode começar") |
 | ASM-002 | O token do GitHub Actions consegue ler os repositórios fixados; se não, a lista usa só topics e pontuação | confirmada | Aprovação da spec em 2026-12-25 ("Pode começar") |
-| ASM-003 | Projetos antigos aparecem como lista compacta, sem imagem grande | confirmada | Aprovação da spec em 2026-12-25 ("Pode começar") |
+| ASM-003 | Projetos antigos que não são cases não aparecem no site | confirmada | Pedido do cliente em 2026-12-26 ("pode remover") |
 | ASM-004 | O serviço de contato é instalado manualmente na VPS nesta fase (sem deploy automático) | confirmada | Aprovação da spec em 2026-12-25 ("Pode começar") |
 | ASM-005 | Os limites de envio (5 a cada 10 minutos) e de 6 repositórios são adequados | confirmada | Aprovação da spec em 2026-12-25 ("Pode começar") |
 | ASM-006 | A ordem dos cases é a proposta e projetos com página de case não se repetem na lista do GitHub | confirmada | Aprovação da spec em 2026-12-25 ("Pode começar") |

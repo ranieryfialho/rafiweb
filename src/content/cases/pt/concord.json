@@ -9,11 +9,15 @@
     "WebSocket",
     "SQLite",
     "React",
+    "Zustand",
     "WebRTC",
-    "Electron"
+    "Electron",
+    "Docker"
   ],
   "coverImage": "/projects/cases/concord-1.webp",
-  "gallery": ["/projects/cases/concord-1.webp"],
+  "gallery": [
+    "/projects/cases/concord-1.webp"
+  ],
   "isPrivateRepo": true,
   "githubRepo": null,
   "liveUrl": null,
@@ -21,16 +25,54 @@
   "category": "Aplicativo web e desktop",
   "period": "Desde outubro de 2026",
   "role": "Autor",
-  "summary": "Servidores, canais, mensagens diretas, chamadas e compartilhamento de tela.",
-  "challenge": "PENDENTE",
-  "solution": "Servidores com cargos, canais de texto e voz, chamadas de vídeo e app desktop.",
+  "summary": "Chat com servidores, canais, mensagens diretas e chamadas de voz e vídeo, no navegador ou no desktop. Roda em servidor próprio e tem supressão de ruído por IA.",
+  "challenge": "Conversar em grupo por texto, voz, vídeo e tela costuma depender do serviço de outra empresa. O desafio era oferecer tudo isso em um servidor próprio, com chamadas estáveis e controle de quem vê o quê.",
+  "solution": "O mesmo aplicativo web roda no navegador e dentro do app desktop. As mensagens chegam na hora por WebSocket, e a voz vai direto de uma pessoa para a outra. Para salas grandes, dá para ligar um servidor de mídia.",
   "architectureHighlights": [
-    "Voz em P2P por padrão, com servidor de mídia opcional para salas grandes."
+    "Voz ponto a ponto por padrão, com servidor de mídia opcional para salas grandes.",
+    "O servidor só envia a cada pessoa os canais e as mensagens que ela pode ver.",
+    "A prévia de links bloqueia endereços internos em cada redirecionamento.",
+    "O app desktop é uma casca fina: carrega o app do servidor e recebe as atualizações junto com ele."
   ],
   "metrics": [
     {
       "label": "Permissões configuráveis",
       "value": "16"
+    },
+    {
+      "label": "Transmissão de tela",
+      "value": "1080p60"
+    }
+  ],
+  "highlights": [
+    "Voz, vídeo e tela com o som do computador",
+    "Supressão de ruído por IA, no próprio aparelho",
+    "Cargos e permissões por canal"
+  ],
+  "features": [
+    {
+      "title": "Mensagens",
+      "text": "Respostas, reações, threads, menções, busca, anexos e prévia de links."
+    },
+    {
+      "title": "Voz e vídeo",
+      "text": "Canais de voz e chamadas em conversas diretas e grupos."
+    },
+    {
+      "title": "Compartilhar tela",
+      "text": "Até 1080p60, com o som do computador e sem o eco da chamada."
+    },
+    {
+      "title": "Ruído fora",
+      "text": "Uma rede neural pequena tira teclado e ventilador da voz."
+    },
+    {
+      "title": "Cargos e permissões",
+      "text": "Hierarquia e regras por canal, com permitir, herdar ou negar."
+    },
+    {
+      "title": "Conta protegida",
+      "text": "E-mail confirmado e código ao entrar por um aparelho novo."
     }
   ]
 }

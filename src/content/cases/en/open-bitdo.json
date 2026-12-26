@@ -4,7 +4,10 @@
   "size": "compact",
   "title": "Open BitDo",
   "stack": [
-    "Rust"
+    "Rust",
+    "Slint",
+    "HID",
+    "Flatpak"
   ],
   "coverImage": "/projects/cases/open-bitdo-1.webp",
   "gallery": [
@@ -19,16 +22,52 @@
   "category": "Open source project, not affiliated with 8BitDo",
   "period": "Since December 2026",
   "role": "Author",
-  "summary": "Profiles, mapping, macros, lighting and gyroscope.",
-  "challenge": "The official configuration software only runs on Windows.",
-  "solution": "An app that reads and writes profiles on the controller itself.",
+  "summary": "An app to configure 8BitDo controllers on Linux: buttons, sticks, triggers, vibration, macros, lights and gyroscope, with live preview.",
+  "challenge": "The official configuration software only runs on Windows. On Linux, controller owners cannot remap buttons, create macros or adjust the lights.",
+  "solution": "The app talks directly to the controller, over cable or wireless receiver, and saves the settings to its memory. That way the configuration travels to any computer or console. Over Bluetooth, it shows battery, buttons and motion.",
   "architectureHighlights": [
-    "Backs up before writing and rolls back if the read-back does not match."
+    "It keeps a copy before writing, then reads back what it wrote and rolls back if it does not match.",
+    "The core does not depend on the device: the same code serves the interface and the command line.",
+    "Packages for the main Linux families, with controller access already set up in the native ones."
   ],
   "metrics": [
     {
-      "label": "Tested controller",
-      "value": "8BitDo Ultimate 2 Wireless"
+      "label": "Configuration screens",
+      "value": "8"
+    },
+    {
+      "label": "Package formats",
+      "value": "7"
+    }
+  ],
+  "highlights": [
+    "Buttons, macros, lights and gyroscope",
+    "A backup before every write"
+  ],
+  "features": [
+    {
+      "title": "Profiles",
+      "text": "Read, rename, copy and delete the 3 profiles stored on the controller."
+    },
+    {
+      "title": "Mapping",
+      "text": "What each button does, back buttons included, with combos and turbo."
+    },
+    {
+      "title": "Sticks and triggers",
+      "text": "Start and end of travel on each side, with live response."
+    },
+    {
+      "title": "Macros",
+      "text": "Record from the controller and edit step by step."
+    },
+    {
+      "title": "Lighting",
+      "text": "Mode, colors, intensity and speed."
+    },
+    {
+      "title": "Motion",
+      "text": "Gyroscope as a stick, with a target for testing."
     }
   ]
 }

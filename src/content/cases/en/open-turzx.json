@@ -5,7 +5,9 @@
   "title": "open-turzx",
   "stack": [
     "Rust",
-    "Slint"
+    "Slint",
+    "MangoHud",
+    "GitHub Actions"
   ],
   "coverImage": "/projects/cases/open-turzx-1.webp",
   "gallery": [
@@ -19,16 +21,53 @@
   "category": "Open source app, work in progress",
   "period": "Since November 2026",
   "role": "Author",
-  "summary": "Live computer sensors on the screen, with a theme editor.",
-  "challenge": "PENDENTE",
-  "solution": "Draws sensors, AI usage and peripheral battery on TURZX / Turing Smart Screen displays.",
+  "summary": "An app for the small USB screens that sit next to your monitor. It shows CPU, graphics card, memory, game FPS, AI usage and battery, with themes you can edit.",
+  "challenge": "The original program for these screens is a Windows executable. On Linux or macOS the screen just sits there, and refreshing the whole image takes over a second.",
+  "solution": "An open app that finds the screen on its own, draws the panel and updates only what changed. It keeps running in the system tray when the window is closed.",
   "architectureHighlights": [
-    "Only the blocks that changed are sent to the screen again."
+    "Only the blocks that changed go to the screen: about 220 ms per update, against 1.2 s for the full image.",
+    "AI tokens are kept in the system password vault.",
+    "Panel drawing does not depend on the device and can be checked as an image, without the screen connected.",
+    "Every version builds packages for Linux, Windows and macOS automatically."
   ],
   "metrics": [
     {
       "label": "Systems with packages",
       "value": "3"
+    },
+    {
+      "label": "Per screen update",
+      "value": "~220 ms"
+    }
+  ],
+  "highlights": [
+    "Live PC sensors and game FPS",
+    "Theme editor with preview on the screen"
+  ],
+  "features": [
+    {
+      "title": "Sensors",
+      "text": "CPU, graphics card, memory, disk and network. Hardware is detected automatically."
+    },
+    {
+      "title": "Game FPS",
+      "text": "Frames per second and a stutter graph, on Linux."
+    },
+    {
+      "title": "My AIs",
+      "text": "How much is left of your Claude Code and Google Antigravity quotas."
+    },
+    {
+      "title": "Peripherals",
+      "text": "Battery of mouse, keyboard, headset and controller."
+    },
+    {
+      "title": "Theme editor",
+      "text": "Eight colors per theme, with the result on the screen right away."
+    },
+    {
+      "title": "Pages",
+      "text": "Switches between pages automatically, in portrait or landscape."
     }
   ]
 }

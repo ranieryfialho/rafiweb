@@ -3,32 +3,76 @@ import Base from '../../layouts/Base.astro';
 import Cases from '../cases/Cases.astro';
 import GitHubSection from '../github/GitHubSection.astro';
 import ContactForm from '../contact/ContactForm';
-import { previousProjects } from '../../data/previous-projects';
+import HeroScene from '../hero/HeroScene';
+import AvatarScene from '../hero/AvatarScene';
 import { site } from '../../config';
-import { ui, type Lang } from '../../i18n/ui';
+import { getCases } from '../../data/cases';
+import { ui, casePath, type Lang } from '../../i18n/ui';
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
+const cases = getCases(lang);
+// Cinco projetos têm parada própria na ilha; os três menores dividem a oficina.
+const stops = cases.slice(0, 5);
+const workshop = cases.slice(5);
+const pins = [...stops.map((item) => [item.slug, item.title, casePath(lang, item.slug)]), ['oficina', t.hero.workshop, '#projetos'], ['sobre', t.nav.about, '#sobre']];
 ---
 <Base lang={lang}>
-  <section class="desk-light border-b border-line" data-hero>
-    <div class="wrap grid min-h-[78svh] content-center py-20">
-      <h1 class="max-w-4xl text-5xl font-bold sm:text-7xl lg:text-8xl">{t.hero.title}</h1>
-      <p class="mt-6 max-w-xl text-xl text-muted">{t.hero.text}</p>
-      <p class="mt-6 text-lg"><strong class="text-lamp">{t.hero.doctors}</strong> · <strong class="text-lamp">{t.hero.patients}</strong> {t.hero.proof}</p>
-      <div class="mt-9 flex flex-wrap gap-3">
-        <a class="button button-primary" href="#projetos">{t.hero.cases}</a>
-        <a class="button" href="#contato">{t.hero.talk}</a>
+  <section class="hero" data-hero>
+    <div class="hero-stage">
+      <h1 data-intro class="hero-name">Raniery <span>Fialho</span></h1>
+      <div class="absolute inset-0"><HeroScene client:only="react" /></div>
+      {pins.map(([place, label, href]) => <a data-pin={place} class="hero-pin" href={href}>{label}</a>)}
+      <div data-intro class="hero-copy">
+        <div class="wrap flex flex-wrap items-end justify-between gap-x-10 gap-y-5">
+          <div class="max-w-xl">
+            <p class="font-display text-2xl font-semibold sm:text-4xl">{t.hero.title}</p>
+            <p class="mt-2 text-sm sm:text-base">{t.hero.text}</p>
+            <p class="mt-2 text-sm sm:text-base">{t.hero.now} <strong class="text-lamp">{t.hero.doctors}</strong> {t.hero.and} <strong class="text-lamp">{t.hero.patients}</strong>. <span class="hidden sm:inline">{t.hero.free}</span> <a class="link pointer-events-auto whitespace-nowrap" href="#sobre">{t.hero.more}</a></p>
+          </div>
+          <div class="pointer-events-auto flex flex-wrap gap-3">
+            <a class="button button-primary" href="#projetos">{t.hero.cases}</a>
+            <a class="button bg-ink/60" href="#contato">{t.hero.talk}</a>
+          </div>
+        </div>
+      </div>
+      {stops.map((item) => (
+        <div data-stop class="hero-stop">
+          <div class="wrap">
+            <article class="pointer-events-auto w-full max-w-md">
+              <h2 class="text-4xl font-bold sm:text-6xl">{item.title}</h2>
+              <p class="mt-3 text-lg font-medium">{item.tagline}</p>
+              <p class="mt-3 hidden lg:block">{item.summary}</p>
+              <ul class="hero-list mt-4">{item.highlights.map((line) => <li>{line}</li>)}</ul>
+              <dl class="mt-4 flex flex-wrap gap-x-8 gap-y-2">
+                {item.metrics.map((metric) => <div><dd class="font-display text-3xl text-lamp">{metric.value}</dd><dt class="text-sm">{metric.label}</dt></div>)}
+              </dl>
+              <p class="mt-4 hidden text-sm text-muted lg:block">{item.stack.slice(0, 5).join(' · ')}</p>
+              <a class="button button-primary mt-5" href={casePath(lang, item.slug)}>{t.cases.open}<span class="sr-only">: {item.title}</span></a>
+            </article>
+          </div>
+        </div>
+      ))}
+      <div data-stop class="hero-stop">
+        <div class="wrap">
+          <div class="pointer-events-auto max-w-md">
+            <h2 class="text-4xl font-bold sm:text-6xl">{t.hero.workshop}</h2>
+            <p class="mt-3 text-lg">{t.hero.workshopText}</p>
+            <ul class="mt-4 grid gap-3">
+              {workshop.map((item) => <li><a class="font-display text-xl font-semibold text-lamp underline-offset-4 hover:underline" href={casePath(lang, item.slug)}>{item.title}</a><p class="text-sm lg:hidden">{item.tagline}</p><p class="mt-1 hidden text-sm lg:block">{item.summary}</p></li>)}
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
   </section>
   <Cases lang={lang} />
   <GitHubSection lang={lang} />
-  <section id="servicos" class="border-y border-line bg-desk">
+  <section id="servicos" class="land">
     <div class="wrap block-space">
       <h2 class="h2">{t.services.title}</h2>
       <ul class="mt-10 grid gap-x-12 sm:grid-cols-2">
         {t.services.items.map((service) => (
-          <li data-reveal class="border-t border-line py-7">
+          <li data-reveal class="border-t-2 border-paper/20 py-7">
             <h3 class="text-2xl font-semibold">{service.name}</h3>
             <p class="mt-2 text-muted">{service.text}</p>
             <a class="link mt-3 inline-block" href="#contato" data-subject={service.name}>{t.services.ask}<span class="sr-only">: {service.name}</span></a>
@@ -37,31 +81,22 @@ const t = ui[lang];
       </ul>
     </div>
   </section>
-  <section id="sobre" class="wrap block-space grid gap-10 lg:grid-cols-2">
+  <section id="sobre" class="wrap block-space grid items-center gap-10 lg:grid-cols-2">
     <div>
       <h2 class="h2">{t.about.title}</h2>
       {t.about.text.map((paragraph) => <p class="mt-5 max-w-xl text-lg">{paragraph}</p>)}
     </div>
-    <dl class="grid content-end gap-5">
-      {t.about.stack.map(([layer, techs]) => <div class="border-t border-line pt-4"><dt class="font-display text-xl">{layer}</dt><dd class="text-muted">{techs}</dd></div>)}
+    <div class="relative aspect-4/3 overflow-hidden rounded-lg">
+      <img src="/ilha/avatar.webp" alt={t.about.avatar} width="1200" height="900" loading="lazy" class="size-full object-cover" />
+      <AvatarScene client:visible />
+    </div>
+    <dl class="grid gap-5 lg:col-span-2 lg:grid-cols-3">
+      {t.about.stack.map(([layer, techs]) => <div class="border-t-2 border-line pt-4"><dt class="font-display text-xl font-semibold">{layer}</dt><dd class="text-muted">{techs}</dd></div>)}
     </dl>
   </section>
-  <section class="wrap pb-20" data-previous>
-    <h2 class="text-2xl font-semibold">{t.previous.title}</h2>
-    <ul class="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-5">
-      {previousProjects.map((project) => (
-        <li>
-          <a href={project.url} rel="noopener" class="group block">
-            <img src={project.image} alt="" loading="lazy" class="aspect-video w-full rounded-lg border border-line object-cover object-top" />
-            <span class="mt-2 block group-hover:text-lamp">{project.title}<span class="sr-only">: {t.previous.demo}</span></span>
-          </a>
-        </li>
-      ))}
-    </ul>
-  </section>
-  <section id="contato" class="desk-light border-t border-line">
+  <section id="contato" class="shore">
     <div class="wrap block-space grid gap-10 lg:grid-cols-[2fr_3fr]">
-      <div><h2 class="h2">{t.contact.title}</h2><p class="mt-4 text-muted">{t.contact.intro}</p></div>
+      <div><h2 class="h2">{t.contact.title}</h2><p class="mt-4 text-muted">{t.contact.intro}</p><p class="mt-3">Instagram: <a class="link" href={site.instagram} rel="noopener">@ranieryfialho</a></p></div>
       <ContactForm client:load lang={lang} email={site.email} />
     </div>
   </section>

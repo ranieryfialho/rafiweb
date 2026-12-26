@@ -455,19 +455,19 @@
       "codigo": "Q_ABERTA",
       "feature": "portfolio-fase-1",
       "ref": "Q-003",
-      "ocorrencias": 5,
+      "ocorrencias": 13,
       "primeiraVez": "2026-12-25T20:23:39.285Z",
-      "ultimaVez": "2026-12-25T20:44:59.334Z",
-      "gitRev": "142c6b8"
+      "ultimaVez": "2026-12-26T00:42:53.131Z",
+      "gitRev": "761a311"
     },
     "Q_ABERTA::portfolio-fase-1::Q-004": {
       "codigo": "Q_ABERTA",
       "feature": "portfolio-fase-1",
       "ref": "Q-004",
-      "ocorrencias": 5,
+      "ocorrencias": 13,
       "primeiraVez": "2026-12-25T20:23:39.286Z",
-      "ultimaVez": "2026-12-25T20:44:59.334Z",
-      "gitRev": "142c6b8"
+      "ultimaVez": "2026-12-26T00:42:53.131Z",
+      "gitRev": "761a311"
     },
     "ARQUIVO_ORFAO::—::server/contact/Dockerfile": {
       "codigo": "ARQUIVO_ORFAO",
@@ -1287,6 +1287,33 @@
       "primeiraVez": "2026-12-25T20:44:47.261Z",
       "ultimaVez": "2026-12-25T20:44:47.261Z",
       "gitRev": "142c6b8"
+    },
+    "ARQUIVO_ORFAO::—::src/components/hero/HeroScene.tsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/hero/HeroScene.tsx",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T21:40:24.506Z",
+      "ultimaVez": "2026-12-25T21:40:24.506Z",
+      "gitRev": "761a311"
+    },
+    "ARQUIVO_ORFAO::—::src/components/hero/island.tsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/hero/island.tsx",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T21:40:24.506Z",
+      "ultimaVez": "2026-12-25T21:40:24.506Z",
+      "gitRev": "761a311"
+    },
+    "ARQUIVO_ORFAO::—::src/components/hero/parts.tsx": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/components/hero/parts.tsx",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-25T21:40:24.506Z",
+      "ultimaVez": "2026-12-25T21:40:24.506Z",
+      "gitRev": "761a311"
     }
   }
 }

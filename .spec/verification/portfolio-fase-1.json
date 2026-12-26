@@ -1,7 +1,7 @@
 {
   "feature": "portfolio-fase-1",
-  "timestamp": "2026-12-25T20:44:59.193Z",
-  "gitRev": "142c6b8",
+  "timestamp": "2026-12-26T00:44:59.517Z",
+  "gitRev": "761a311",
   "command": "npx vitest run --reporter=json --outputFile=.spec/verification/raw.json",
   "reporter": "vitest-json",
   "exitCode": 0,
@@ -19,7 +19,7 @@
     },
     "AC-003": {
       "status": "pass",
-      "testName": "AC-003: A primeira dobra apresenta a proposta sem 3D @spec:AC-003 AC-003: A primeira dobra apresenta a proposta sem 3D @spec:AC-003",
+      "testName": "AC-003: A primeira dobra apresenta a proposta sem depender do 3D @spec:AC-003 AC-003: A primeira dobra apresenta a proposta sem depender do 3D @spec:AC-003",
       "method": "vitest-json"
     },
     "AC-004": {
@@ -99,7 +99,7 @@
     },
     "AC-019": {
       "status": "pass",
-      "testName": "AC-019: Projetos antigos continuam acessíveis sem links quebrados @spec:AC-019 AC-019: Projetos antigos continuam acessíveis sem links quebrados @spec:AC-019",
+      "testName": "AC-019: Projetos antigos ficam de fora e os links internos abrem @spec:AC-019 AC-019: Projetos antigos ficam de fora e os links internos abrem @spec:AC-019",
       "method": "vitest-json"
     }
   },

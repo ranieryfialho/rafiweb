@@ -11,6 +11,9 @@ export interface CaseStudy {
   summary: string;
   challenge: string;
   solution: string;
+  /** Frases curtas do cartão na ilha. */
+  highlights: string[];
+  features: Array<{ title: string; text: string }>;
   architectureHighlights: string[];
   stack: string[];
   coverImage: string;
@@ -21,7 +24,7 @@ export interface CaseStudy {
 }
 
 export const PENDING = 'PENDENTE';
-const REQUIRED = ['title', 'tagline', 'role', 'summary', 'challenge', 'solution', 'stack', 'coverImage', 'metrics', 'isPrivateRepo'] as const;
+const REQUIRED = ['title', 'tagline', 'role', 'summary', 'challenge', 'solution', 'highlights', 'features', 'stack', 'coverImage', 'metrics', 'isPrivateRepo'] as const;
 
 /** Campos obrigatórios ausentes, vazios ou ainda marcados como pendentes. */
 export function missingFields(data: Record<string, unknown>): string[] {

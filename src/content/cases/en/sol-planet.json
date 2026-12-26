@@ -10,10 +10,17 @@
     "PostgreSQL",
     "Drizzle",
     "Three.js",
-    "Docker"
+    "AI SDK",
+    "Docker",
+    "GitHub Actions"
   ],
   "coverImage": "/projects/cases/sol-planet-1.webp",
-  "gallery": ["/projects/cases/sol-planet-1.webp", "/projects/cases/sol-planet-2.webp", "/projects/cases/sol-planet-3.webp", "/projects/cases/sol-planet-4.webp"],
+  "gallery": [
+    "/projects/cases/sol-planet-1.webp",
+    "/projects/cases/sol-planet-2.webp",
+    "/projects/cases/sol-planet-3.webp",
+    "/projects/cases/sol-planet-4.webp"
+  ],
   "isPrivateRepo": true,
   "githubRepo": null,
   "liveUrl": null,
@@ -21,12 +28,14 @@
   "category": "Personal project in production",
   "period": "Since October 2026",
   "role": "Author",
-  "summary": "Dashboard, alerts, a daily report and a chat that answers with charts about energy generation.",
-  "challenge": "Understanding generation meant going through several screens in the vendor app.",
-  "solution": "Collects data from the Solplanet and Livoltek apps, shows energy flow, history and savings, and sends WhatsApp alerts.",
+  "summary": "A system that watches the solar plant at my home. It shows generation in real time, works out the savings, warns me on WhatsApp when something is off and answers questions with charts.",
+  "challenge": "The vendor app shows the data, but it takes several screens to understand whether the plant is doing well. And nobody watches an app all day: a failure can go unnoticed.",
+  "solution": "A collector reads data from the Solplanet and Livoltek apps at regular intervals, stores the history and applies the alert rules. The dashboard shows the house with its energy flow, and WhatsApp gets the warnings plus one report a day. It was also my final project at Geração Tech 4.0, a Brazilian training program.",
   "architectureHighlights": [
-    "Business rules kept apart from database and network, tested on their own.",
-    "The chat queries the database with read-only access, limited to the signed-in account."
+    "Alert rules are pure functions, kept apart from database and network. They run in tests in milliseconds.",
+    "The chat queries the database with a read-only role and row-level isolation: the AI only reaches the signed-in account.",
+    "New features ship behind feature flags, off by default.",
+    "Deployment only starts after tests, types, API contract and secret scanning pass in continuous integration."
   ],
   "metrics": [
     {
@@ -36,6 +45,37 @@
     {
       "label": "p95 in a local load test",
       "value": "24 ms"
+    }
+  ],
+  "highlights": [
+    "WhatsApp warning when the plant fails or goes offline",
+    "Daily report with generation, peak and savings",
+    "AI chat that answers with charts of your own data"
+  ],
+  "features": [
+    {
+      "title": "Energy flow",
+      "text": "A 3D house shows panels, inverter, consumption and grid."
+    },
+    {
+      "title": "History",
+      "text": "Day, month, year and total, with best period and comparison with the previous one."
+    },
+    {
+      "title": "Alerts",
+      "text": "Errors, plant offline during the day, inverter faults and recovery."
+    },
+    {
+      "title": "Daily report",
+      "text": "Generation, 7-day average, peak and savings, at the time you choose."
+    },
+    {
+      "title": "Chat with charts",
+      "text": "Ask in plain language and get charts and cards built from your data."
+    },
+    {
+      "title": "Weather and expected output",
+      "text": "Uses radiation and rainfall to estimate how much the plant should have generated."
     }
   ]
 }

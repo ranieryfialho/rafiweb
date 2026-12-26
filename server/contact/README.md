@@ -4,27 +4,30 @@
 
 ## Instalação na VPS
 
-1. No Resend, verifique o domínio `rafiweb.com.br` (registros DNS) e crie uma chave só de envio.
-2. Copie esta pasta para a VPS e crie o arquivo `.env`:
+O proxy é o Nginx Proxy Manager, na rede Docker `wp-network`.
+
+1. No Resend, confirme que `rafiweb.com.br` está verificado e crie uma chave só de envio.
+2. Copie `Dockerfile`, `docker-compose.yml`, `package.json`, `handler.ts` e `server.ts` para `/root/rafiweb/contact` na VPS.
+3. Crie o arquivo `.env` nessa pasta, com permissão 600:
 
        RESEND_API_KEY=
        CONTACT_TO=ranieryfialho@gmail.com
        CONTACT_FROM=Portfólio <contato@rafiweb.com.br>
+       PROXY_NETWORK=wp-network
 
-3. Descubra a rede do Nginx (`docker inspect <contêiner-nginx> -f '{{json .NetworkSettings.Networks}}'`) e suba:
-
-       PROXY_NETWORK=<rede> docker compose up -d --build
-
-4. No bloco `server` do Nginx:
+4. Suba com `docker compose up -d --build`.
+5. No Nginx Proxy Manager, edite o host `rafiweb.com.br` e cole na aba Advanced:
 
        location = /api/contact {
            resolver 127.0.0.11 valid=30s;
            set $contact http://rafiweb-contact:8787;
            proxy_pass $contact;
+           proxy_set_header Host $host;
            proxy_set_header X-Real-IP $remote_addr;
            client_max_body_size 16k;
        }
 
-   Se houver outro proxy ou CDN na frente do Nginx, configure `real_ip` antes; senão o limite de envios vale para todos juntos.
+   Com a variável, o Nginx continua de pé mesmo se este contêiner estiver parado. Não use "Custom locations", que não tem essa proteção.
+   Se houver outro proxy ou CDN na frente, configure `real_ip` antes; senão o limite de envios vale para todos juntos.
 
-5. Recarregue o Nginx e faça um envio de teste pelo site.
+6. Faça um envio de teste pelo site. Falhas do Resend aparecem em `docker logs rafiweb-contact`.

@@ -18,7 +18,10 @@ const deps = {
   },
   send: async ({ idempotencyKey, ...mail }: Parameters<Parameters<typeof handleContact>[1]['send']>[0]) => {
     const { data, error } = await resend.emails.send(mail, { idempotencyKey });
-    if (error) throw new Error(error.message);
+    if (error) {
+      console.error(`${new Date().toISOString()} falha no Resend: ${error.name}: ${error.message}`);
+      throw new Error(error.message);
+    }
     console.log(`${new Date().toISOString()} enviado ${data?.id}`);
   },
 };

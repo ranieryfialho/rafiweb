@@ -4,7 +4,10 @@
   "size": "compact",
   "title": "Open BitDo",
   "stack": [
-    "Rust"
+    "Rust",
+    "Slint",
+    "HID",
+    "Flatpak"
   ],
   "coverImage": "/projects/cases/open-bitdo-1.webp",
   "gallery": [
@@ -19,16 +22,52 @@
   "category": "Projeto open source, sem vínculo com a 8BitDo",
   "period": "Desde dezembro de 2026",
   "role": "Autor",
-  "summary": "Perfis, mapeamento, macros, iluminação e giroscópio.",
-  "challenge": "O software oficial de configuração só existe para Windows.",
-  "solution": "Aplicativo que lê e grava os perfis no próprio controle.",
+  "summary": "Aplicativo para configurar controles 8BitDo no Linux: botões, analógicos, gatilhos, vibração, macros, luzes e giroscópio, com visualização ao vivo.",
+  "challenge": "O software oficial de configuração só existe para Windows. No Linux, quem tem o controle não consegue mudar botões, criar macros nem ajustar as luzes.",
+  "solution": "O aplicativo conversa direto com o controle, por cabo ou receptor sem fio, e grava os ajustes na memória dele. Assim, a configuração vai junto para qualquer computador ou console. Por Bluetooth, mostra bateria, botões e movimento.",
   "architectureHighlights": [
-    "Guarda uma cópia antes de gravar e desfaz se a leitura não conferir."
+    "Antes de gravar, guarda uma cópia. Depois relê o que gravou e desfaz se não conferir.",
+    "O núcleo não depende do aparelho: o mesmo código atende à interface e à linha de comando.",
+    "Pacotes para as principais famílias de Linux, com a permissão de acesso ao controle já configurada nos nativos."
   ],
   "metrics": [
     {
-      "label": "Controle testado",
-      "value": "8BitDo Ultimate 2 Wireless"
+      "label": "Telas de configuração",
+      "value": "8"
+    },
+    {
+      "label": "Formatos de pacote",
+      "value": "7"
+    }
+  ],
+  "highlights": [
+    "Botões, macros, luzes e giroscópio",
+    "Cópia de segurança antes de cada gravação"
+  ],
+  "features": [
+    {
+      "title": "Perfis",
+      "text": "Ler, renomear, copiar e apagar os 3 perfis guardados no controle."
+    },
+    {
+      "title": "Mapeamento",
+      "text": "Função de cada botão, inclusive os traseiros, com combinações e turbo."
+    },
+    {
+      "title": "Analógicos e gatilhos",
+      "text": "Início e fim do curso de cada lado, com resposta ao vivo."
+    },
+    {
+      "title": "Macros",
+      "text": "Grava a partir do controle e permite editar passo a passo."
+    },
+    {
+      "title": "Iluminação",
+      "text": "Modo, cores, intensidade e velocidade."
+    },
+    {
+      "title": "Movimento",
+      "text": "Giroscópio como analógico, com um alvo para testar."
     }
   ]
 }

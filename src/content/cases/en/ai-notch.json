@@ -5,12 +5,18 @@
   "title": "AI Notch",
   "stack": [
     "Tauri 2",
+    "Rust",
     "React",
     "TypeScript",
-    "Rust"
+    "Whisper"
   ],
   "coverImage": "/projects/cases/ai-notch-1.webp",
-  "gallery": ["/projects/cases/ai-notch-1.webp", "/projects/cases/ai-notch-2.webp", "/projects/cases/ai-notch-3.webp", "/projects/cases/ai-notch-4.webp"],
+  "gallery": [
+    "/projects/cases/ai-notch-1.webp",
+    "/projects/cases/ai-notch-2.webp",
+    "/projects/cases/ai-notch-3.webp",
+    "/projects/cases/ai-notch-4.webp"
+  ],
   "isPrivateRepo": false,
   "githubRepo": "ranieryfialho/ai-notch",
   "liveUrl": null,
@@ -18,14 +24,48 @@
   "category": "Open source desktop app",
   "period": "Since October 2026",
   "role": "Author",
-  "summary": "Music, pomodoro, tasks, AI usage, voice dictation and peripheral battery.",
-  "challenge": "PENDENTE",
-  "solution": "Inspired by Nusa and rewritten from scratch for Windows, macOS and Linux.",
-  "architectureHighlights": [],
+  "summary": "A discreet panel on the edge of the screen that opens on hover. It brings together music with lyrics, pomodoro, tasks, voice dictation, AI usage and peripheral battery.",
+  "challenge": "Music, timer, tasks, AI usage limits and mouse battery all live in different apps. Every quick look pushes your work window aside.",
+  "solution": "The notch stays folded on the edge of the screen and shows only the essentials. Hover and it opens with everything in one place. It was inspired by Nusa, for Windows, and rewritten from scratch to also run on macOS and Linux. The interface is in Portuguese.",
+  "architectureHighlights": [
+    "Tauri instead of Electron: the interface is React and system integration is written in Rust.",
+    "Transcription runs on your own computer or on a cloud service, your choice.",
+    "On GNOME, an extension puts the notch in the top bar, in place of the clock."
+  ],
   "metrics": [
     {
       "label": "Systems with installers",
       "value": "3"
+    }
+  ],
+  "highlights": [
+    "Voice dictation in any app",
+    "Synced song lyrics"
+  ],
+  "features": [
+    {
+      "title": "Music",
+      "text": "Cover, controls and synced lyrics for whatever is playing."
+    },
+    {
+      "title": "Voice dictation",
+      "text": "Hold the shortcut, speak and release: the text appears at the cursor. It can work offline."
+    },
+    {
+      "title": "Focus and water",
+      "text": "Pomodoro, daily water goal and reminders."
+    },
+    {
+      "title": "AI usage",
+      "text": "How much is left of your Claude Code and Google Antigravity quotas."
+    },
+    {
+      "title": "Shelf",
+      "text": "Drop files on the notch and drag them anywhere later."
+    },
+    {
+      "title": "Peripheral battery",
+      "text": "Mouse, keyboard, headset and controller, with a low battery warning."
     }
   ]
 }

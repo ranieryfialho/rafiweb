@@ -22,10 +22,10 @@
 - Arquivos: scripts/sync-github.ts, src/lib/github/index.ts, src/data/github-snapshot.json, src/data/featured-overrides.ts, test/portfolio-fase-1.spec.test.js
 - Notas: Depende de T-001.
 
-## T-004 — Página inicial: hero, serviços, sobre, anteriores e rolagem [concluida]
+## T-004 — Página inicial: hero, serviços, sobre e rolagem [concluida]
 
 - Refs: AC-003, AC-004, AC-016, AC-019
-- Arquivos: src/components/home/Home.astro, src/scripts/motion.ts, src/data/previous-projects.ts, public/projects, test/portfolio-fase-1.spec.test.js
+- Arquivos: src/components/home/Home.astro, src/components/hero/HeroScene.tsx, src/components/hero/island.tsx, src/components/hero/parts.tsx, src/components/hero/avatar.tsx, src/components/hero/AvatarScene.tsx, src/scripts/motion.ts, test/portfolio-fase-1.spec.test.js
 - Notas: Depende de T-001.
 
 ## T-005 — Cards e páginas de case [concluida]

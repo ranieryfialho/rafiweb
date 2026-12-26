@@ -15,29 +15,40 @@ const code = codeUrl(item);
 <Base lang={lang} title={`${item.title} · ${ui[lang].title.split(' · ')[0]}`} description={item.summary}
   paths={{ pt: casePath('pt', slug), en: casePath('en', slug) }}
   image={item.coverImage === PENDING ? undefined : item.coverImage}>
-  <article class="wrap py-14 sm:py-20">
-    <a class="link" href={`${homePath(lang)}#projetos`}>{t.back}</a>
-    <h1 class="mt-6 text-4xl font-bold sm:text-6xl">{item.title}</h1>
-    <p class="mt-4 max-w-2xl text-xl">{item.tagline}</p>
-    <p class="mt-2 text-muted">{item.role}. {item.period}. {item.category}.</p>
-    <dl class="mt-10 flex flex-wrap gap-x-12 gap-y-4 border-y border-line py-6" data-block="impact">
-      {item.metrics.map((metric) => <div><dt class="text-sm text-muted">{metric.label}</dt><dd class="font-display text-3xl text-lamp">{metric.value}</dd></div>)}
-    </dl>
+  <header class="postcard">
+    <img src={`/ilha/${index < 5 ? item.slug : 'oficina'}.webp`} alt="" width="1600" height="800" fetchpriority="high" />
+    <div class="wrap relative z-10 flex min-h-[62svh] flex-col justify-center py-14">
+      <a class="link self-start" href={`${homePath(lang)}#projetos`}>{t.back}</a>
+      <h1 class="mt-6 text-5xl font-extrabold tracking-tight sm:text-7xl">{item.title}</h1>
+      <p class="mt-4 max-w-md text-xl">{item.tagline}</p>
+      <p class="mt-2 max-w-md text-muted">{item.role}. {item.period}. {item.category}.</p>
+      <dl class="mt-8 flex max-w-xl flex-wrap gap-x-12 gap-y-4" data-block="impact">
+        {item.metrics.map((metric) => <div><dt class="text-sm">{metric.label}</dt><dd class="font-display text-3xl font-semibold text-lamp">{metric.value}</dd></div>)}
+      </dl>
+    </div>
+  </header>
+  <article class="wrap pb-14 sm:pb-20">
     <p class="mt-10 max-w-2xl text-lg">{item.summary}</p>
-    <div class="mt-12 grid max-w-2xl gap-10">
+    <div class="mt-12 grid gap-x-14 gap-y-10 lg:grid-cols-2">
       <section data-block="challenge"><h2 class="text-2xl font-semibold">{t.challenge}</h2><p class="mt-3 text-muted">{item.challenge}</p></section>
       <section data-block="solution"><h2 class="text-2xl font-semibold">{t.solution}</h2><p class="mt-3 text-muted">{item.solution}</p></section>
-      {item.architectureHighlights.length > 0 && (
-        <section><h2 class="text-2xl font-semibold">{t.decisions}</h2><ul class="mt-3 list-disc pl-5 text-muted">{item.architectureHighlights.map((line) => <li>{line}</li>)}</ul></section>
-      )}
-      <section data-block="stack"><h2 class="text-2xl font-semibold">{t.stack}</h2><ul class="mt-4 flex flex-wrap gap-2">{item.stack.map((tech) => <li class="chip">{tech}</li>)}</ul></section>
     </div>
+    <section data-block="features" class="mt-14">
+      <h2 class="text-2xl font-semibold">{t.features}</h2>
+      <ul class="mt-5 grid gap-x-10 gap-y-7 sm:grid-cols-2 lg:grid-cols-3">
+        {item.features.map((feature) => <li class="border-t-2 border-line pt-4"><h3 class="text-lg font-semibold">{feature.title}</h3><p class="mt-1 text-muted">{feature.text}</p></li>)}
+      </ul>
+    </section>
     <section data-block="gallery" class="mt-14">
       <h2 class="text-2xl font-semibold">{t.gallery}</h2>
       <div class="mt-5 grid gap-5 sm:grid-cols-2">
         {(item.gallery.length ? item.gallery : [item.coverImage]).map((src, i) => <Cover src={src} alt={`${t.screenshot} ${i + 1}: ${item.title}`} />)}
       </div>
     </section>
+    <div class="mt-14 grid gap-x-14 gap-y-10 lg:grid-cols-2">
+      <section><h2 class="text-2xl font-semibold">{t.decisions}</h2><ul class="mt-3 grid list-disc gap-2 pl-5 text-muted">{item.architectureHighlights.map((line) => <li>{line}</li>)}</ul></section>
+      <section data-block="stack"><h2 class="text-2xl font-semibold">{t.stack}</h2><ul class="mt-4 flex flex-wrap gap-2">{item.stack.map((tech) => <li class="chip">{tech}</li>)}</ul></section>
+    </div>
     <section data-block="links" class="mt-14">
       <h2 class="text-2xl font-semibold">{t.links}</h2>
       <div class="mt-4 flex flex-wrap items-center gap-3">

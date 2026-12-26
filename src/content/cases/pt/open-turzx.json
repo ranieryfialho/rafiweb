@@ -5,7 +5,9 @@
   "title": "open-turzx",
   "stack": [
     "Rust",
-    "Slint"
+    "Slint",
+    "MangoHud",
+    "GitHub Actions"
   ],
   "coverImage": "/projects/cases/open-turzx-1.webp",
   "gallery": [
@@ -19,16 +21,53 @@
   "category": "App open source em desenvolvimento",
   "period": "Desde novembro de 2026",
   "role": "Autor",
-  "summary": "Sensores do computador ao vivo na tela, com editor de temas.",
-  "challenge": "PENDENTE",
-  "solution": "Desenha sensores, uso das IAs e bateria dos periféricos em telas TURZX / Turing Smart Screen.",
+  "summary": "Aplicativo para as pequenas telas USB que ficam ao lado do monitor. Mostra processador, placa de vídeo, memória, FPS dos jogos, uso das IAs e bateria, com temas que você edita.",
+  "challenge": "O programa original dessas telas é um executável de Windows. Quem usa Linux ou macOS fica com uma tela parada, e atualizar a imagem inteira leva mais de um segundo.",
+  "solution": "Um aplicativo aberto que reconhece a tela sozinho, desenha o painel e atualiza só o que mudou. Continua funcionando na bandeja do sistema quando a janela é fechada.",
   "architectureHighlights": [
-    "Reenvia para a tela só os blocos que mudaram."
+    "Só os blocos que mudaram vão para a tela: cerca de 220 ms por atualização, contra 1,2 s da imagem inteira.",
+    "Os tokens das IAs ficam no cofre de senhas do sistema.",
+    "O desenho do painel não depende do aparelho e pode ser conferido em imagem, sem a tela conectada.",
+    "Cada versão gera pacotes para Linux, Windows e macOS de forma automática."
   ],
   "metrics": [
     {
       "label": "Sistemas com pacote",
       "value": "3"
+    },
+    {
+      "label": "Por atualização da tela",
+      "value": "~220 ms"
+    }
+  ],
+  "highlights": [
+    "Sensores do PC e FPS dos jogos ao vivo",
+    "Editor de temas com prévia na tela"
+  ],
+  "features": [
+    {
+      "title": "Sensores",
+      "text": "Processador, placa de vídeo, memória, disco e rede. O hardware é identificado sozinho."
+    },
+    {
+      "title": "FPS dos jogos",
+      "text": "Quadros por segundo e gráfico de engasgos, no Linux."
+    },
+    {
+      "title": "Minhas IAs",
+      "text": "Quanto resta das cotas do Claude Code e do Google Antigravity."
+    },
+    {
+      "title": "Periféricos",
+      "text": "Bateria de mouse, teclado, fone e controle."
+    },
+    {
+      "title": "Editor de temas",
+      "text": "Oito cores por tema, com o resultado aparecendo na tela na hora."
+    },
+    {
+      "title": "Páginas",
+      "text": "Troca automática entre páginas, na vertical ou na horizontal."
     }
   ]
 }

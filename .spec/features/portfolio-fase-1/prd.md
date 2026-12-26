@@ -46,7 +46,7 @@ Não há dados de visitas nem de conversão; nenhuma meta de conversão é defin
 
 ## Escopo e exclusões
 
-Os da [spec](spec.md). A cena 3D fica para a Fase 2.
+Os da [spec](spec.md). A cena 3D do topo, a ilha dos projetos, entrou por decisão do cliente em 2026-12-25.
 
 ## Regras de produto e domínios
 

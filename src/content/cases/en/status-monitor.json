@@ -6,12 +6,17 @@
   "stack": [
     "Next.js",
     "TypeScript",
+    "React",
     "Prisma",
     "PostgreSQL",
-    "Tailwind CSS"
+    "Tailwind CSS",
+    "Docker"
   ],
   "coverImage": "/projects/cases/status-monitor-1.webp",
-  "gallery": ["/projects/cases/status-monitor-1.webp", "/projects/cases/status-monitor-2.webp"],
+  "gallery": [
+    "/projects/cases/status-monitor-1.webp",
+    "/projects/cases/status-monitor-2.webp"
+  ],
   "isPrivateRepo": true,
   "githubRepo": null,
   "liveUrl": null,
@@ -19,16 +24,53 @@
   "category": "SaaS for agencies",
   "period": "Since November 2025",
   "role": "Author",
-  "summary": "Uptime, technical health, PDF reports and billing, with an area for each client.",
-  "challenge": "Agencies need to watch many client websites in one place.",
-  "solution": "Monitors through a WordPress plugin or plain HTTP checks, with nothing to install on the site.",
+  "summary": "A dashboard for people who look after client websites. It warns when a site goes down, tracks certificate, domain and performance, generates reports and organizes billing.",
+  "challenge": "If you maintain sites for several clients, you need to spot an outage before the client complains. In practice that means opening panel after panel, remembering domain expiry dates and tracking invoices somewhere else.",
+  "solution": "A single dashboard checks the sites every 5 minutes and sends a WhatsApp message when one goes down and when it recovers. On WordPress sites, a plugin adds details on updates and backups. Others are checked from outside, with nothing to install. Each client has their own area.",
   "architectureHighlights": [
-    "Two monitoring modes: WordPress plugin and passive checks."
+    "Two monitoring modes behind the same interface: WordPress plugin and HTTP checks.",
+    "Public checks block internal addresses, so the server cannot be used to scan its own network.",
+    "Scheduled jobs handle collection, recurring invoices and reminders, apart from the screens."
   ],
   "metrics": [
     {
       "label": "Sites monitored",
       "value": "13"
+    },
+    {
+      "label": "Between checks",
+      "value": "5 min"
+    }
+  ],
+  "highlights": [
+    "WhatsApp message when a site goes down and when it is back",
+    "Watches SSL certificate, domain and speed",
+    "PDF reports and billing on the same dashboard"
+  ],
+  "features": [
+    {
+      "title": "Uptime",
+      "text": "History for each site, with alerts to a person or WhatsApp group."
+    },
+    {
+      "title": "Technical health",
+      "text": "SSL certificate, domain expiry and PageSpeed score."
+    },
+    {
+      "title": "WordPress",
+      "text": "Plugin list, remote updates and backups."
+    },
+    {
+      "title": "Client area",
+      "text": "Clients follow their own sites, reports and invoices."
+    },
+    {
+      "title": "Billing",
+      "text": "One-off and recurring invoices, payment links and reminders."
+    },
+    {
+      "title": "Agency routine",
+      "text": "Notes per client and activity from GitHub repositories."
     }
   ]
 }
