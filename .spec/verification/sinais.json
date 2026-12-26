@@ -455,19 +455,19 @@
       "codigo": "Q_ABERTA",
       "feature": "portfolio-fase-1",
       "ref": "Q-003",
-      "ocorrencias": 13,
+      "ocorrencias": 15,
       "primeiraVez": "2026-12-25T20:23:39.285Z",
-      "ultimaVez": "2026-12-26T00:42:53.131Z",
-      "gitRev": "761a311"
+      "ultimaVez": "2026-12-26T00:58:08.227Z",
+      "gitRev": "7b664af"
     },
     "Q_ABERTA::portfolio-fase-1::Q-004": {
       "codigo": "Q_ABERTA",
       "feature": "portfolio-fase-1",
       "ref": "Q-004",
-      "ocorrencias": 13,
+      "ocorrencias": 15,
       "primeiraVez": "2026-12-25T20:23:39.286Z",
-      "ultimaVez": "2026-12-26T00:42:53.131Z",
-      "gitRev": "761a311"
+      "ultimaVez": "2026-12-26T00:58:08.228Z",
+      "gitRev": "7b664af"
     },
     "ARQUIVO_ORFAO::—::server/contact/Dockerfile": {
       "codigo": "ARQUIVO_ORFAO",
@@ -1283,10 +1283,10 @@
       "codigo": "VERIFY_OBSOLETO",
       "feature": "portfolio-fase-1",
       "ref": "—",
-      "ocorrencias": 1,
+      "ocorrencias": 2,
       "primeiraVez": "2026-12-25T20:44:47.261Z",
-      "ultimaVez": "2026-12-25T20:44:47.261Z",
-      "gitRev": "142c6b8"
+      "ultimaVez": "2026-12-26T00:57:57.195Z",
+      "gitRev": "7b664af"
     },
     "ARQUIVO_ORFAO::—::src/components/hero/HeroScene.tsx": {
       "codigo": "ARQUIVO_ORFAO",
