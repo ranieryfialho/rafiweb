@@ -18,6 +18,8 @@ export interface CaseStudy {
   stack: string[];
   coverImage: string;
   gallery: string[];
+  /** Só para projetos que se instalam por comando no terminal. */
+  install?: { intro: string; commands: Array<{ label: string; command: string }>; note: string };
   liveUrl: string | null;
   githubRepo: string | null;
   isPrivateRepo: boolean;

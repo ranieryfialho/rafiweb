@@ -18,6 +18,20 @@
   ],
   "isPrivateRepo": false,
   "githubRepo": "ranieryfialho/blueprint",
+  "install": {
+    "intro": "Na pasta do seu projeto, rode o comando do programa que você usa.",
+    "commands": [
+      {
+        "label": "Claude Code",
+        "command": "npx skills add ranieryfialho/blueprint -a claude-code --copy"
+      },
+      {
+        "label": "Codex, Cursor, GitHub Copilot, OpenCode, Gemini CLI e Antigravity",
+        "command": "npx skills add ranieryfialho/blueprint -a universal --copy"
+      }
+    ],
+    "note": "Depois, abra uma sessão nova e digite /blueprint (no Codex, $blueprint). Requer Node.js 22.20, Python 3.10 e Git, ou versões mais novas."
+  },
   "liveUrl": null,
   "tagline": "As skills certas para cada projeto de software",
   "category": "Skill open source para agentes de IA",
