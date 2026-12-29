@@ -1,0 +1,78 @@
+{
+  "slug": "jaleco-empreendedor",
+  "order": 3,
+  "size": "large",
+  "title": "Jaleco Empreendedor",
+  "stack": [
+    "Astro",
+    "TypeScript",
+    "GSAP",
+    "Go",
+    "SQLite",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "coverImage": "/projects/cases/jaleco-empreendedor-1.webp",
+  "gallery": [
+    "/projects/cases/jaleco-empreendedor-1.webp",
+    "/projects/cases/jaleco-empreendedor-2.webp",
+    "/projects/cases/jaleco-empreendedor-3.webp",
+    "/projects/cases/jaleco-empreendedor-4.webp"
+  ],
+  "isPrivateRepo": true,
+  "githubRepo": null,
+  "liveUrl": "https://jalecoempreendedor.com.br/",
+  "tagline": "Site e diagnóstico de uma mentoria para médicos",
+  "category": "Site institucional com sistema próprio",
+  "period": "Dezembro de 2026",
+  "role": "Desenvolvedor full stack",
+  "summary": "Site de uma mentoria empresarial para médicos, com dois diagnósticos on-line. O médico responde pelo celular, e a equipe acompanha as respostas em um painel próprio.",
+  "challenge": "A mentoria precisava de uma presença à altura da marca e de um jeito de conhecer o médico antes da primeira reunião. As respostas incluem saúde e qualidade de vida, então não podiam ficar espalhadas em planilhas e formulários soltos.",
+  "solution": "Criei uma abertura cinematográfica, com o título dourado entre os mentores e cacos de vidro em movimento. No mesmo projeto, desenvolvi os diagnósticos, o cálculo dos resultados e o painel da equipe.",
+  "architectureHighlights": [
+    "O site é estático e só as páginas de diagnóstico conversam com a API, para não pesar na página inicial.",
+    "A API é feita em Go com SQLite: um servidor pequeno, simples de manter, que combina com o volume de uma mentoria.",
+    "O cálculo acontece no servidor e tem testes automáticos. As perguntas têm versão, para os resultados antigos continuarem válidos."
+  ],
+  "metrics": [
+    {
+      "label": "Diagnósticos on-line",
+      "value": "2"
+    },
+    {
+      "label": "Perguntas pontuadas no principal",
+      "value": "34"
+    }
+  ],
+  "highlights": [
+    "Abertura animada com a marca",
+    "Diagnóstico com resultado em gráficos",
+    "Painel próprio para a equipe"
+  ],
+  "features": [
+    {
+      "title": "Abertura cinematográfica",
+      "text": "Título, fotos e cacos de vidro em camadas, com botão para pausar o movimento."
+    },
+    {
+      "title": "Diagnóstico empresarial",
+      "text": "Cruza a maturidade do negócio com a qualidade de vida do médico e mostra o resultado em gráficos."
+    },
+    {
+      "title": "Diagnóstico de carreira",
+      "text": "Uma versão curta, de 12 perguntas, para o primeiro contato."
+    },
+    {
+      "title": "Link pessoal",
+      "text": "O médico continua de onde parou e revê os gráficos."
+    },
+    {
+      "title": "Painel da equipe",
+      "text": "Acesso com senha para consultar os cadastros e os resultados."
+    },
+    {
+      "title": "Cuidado com os dados",
+      "text": "Pede consentimento antes de começar e apaga sozinho o que passa do prazo de guarda."
+    }
+  ]
+}

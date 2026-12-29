@@ -1,0 +1,78 @@
+{
+  "slug": "jaleco-empreendedor",
+  "order": 3,
+  "size": "large",
+  "title": "Jaleco Empreendedor",
+  "stack": [
+    "Astro",
+    "TypeScript",
+    "GSAP",
+    "Go",
+    "SQLite",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "coverImage": "/projects/cases/jaleco-empreendedor-1.webp",
+  "gallery": [
+    "/projects/cases/jaleco-empreendedor-1.webp",
+    "/projects/cases/jaleco-empreendedor-2.webp",
+    "/projects/cases/jaleco-empreendedor-3.webp",
+    "/projects/cases/jaleco-empreendedor-4.webp"
+  ],
+  "isPrivateRepo": true,
+  "githubRepo": null,
+  "liveUrl": "https://jalecoempreendedor.com.br/",
+  "tagline": "Website and assessment for a doctors’ mentorship",
+  "category": "Company website with a custom system",
+  "period": "December 2026",
+  "role": "Full stack developer",
+  "summary": "Website for a business mentorship for doctors, with two online assessments. Doctors answer on their phones, and the team follows the responses in its own dashboard.",
+  "challenge": "The mentorship needed a presence that matched the brand and a way to know each doctor before the first meeting. The answers cover health and quality of life, so they could not be scattered across spreadsheets and loose forms.",
+  "solution": "I created a cinematic opening, with the golden title set between the mentors and glass shards in motion. In the same project, I built the assessments, the scoring and the team dashboard.",
+  "architectureHighlights": [
+    "The site is static and only the assessment pages talk to the API, which keeps the home page light.",
+    "The API is written in Go with SQLite: a small server, simple to maintain, that fits the volume of a mentorship.",
+    "Scoring runs on the server and has automated tests. Questions are versioned, so older results stay valid."
+  ],
+  "metrics": [
+    {
+      "label": "Online assessments",
+      "value": "2"
+    },
+    {
+      "label": "Scored questions in the main one",
+      "value": "34"
+    }
+  ],
+  "highlights": [
+    "Animated opening built on the brand",
+    "Assessment with results in charts",
+    "Dedicated team dashboard"
+  ],
+  "features": [
+    {
+      "title": "Cinematic opening",
+      "text": "Layered title, photos and glass shards, with a button to pause the motion."
+    },
+    {
+      "title": "Business assessment",
+      "text": "Crosses business maturity with the doctor’s quality of life and shows the result in charts."
+    },
+    {
+      "title": "Career assessment",
+      "text": "A short version, with 12 questions, for the first contact."
+    },
+    {
+      "title": "Personal link",
+      "text": "Doctors pick up where they left off and review their charts."
+    },
+    {
+      "title": "Team dashboard",
+      "text": "Password-protected access to registrations and results."
+    },
+    {
+      "title": "Care with data",
+      "text": "Asks for consent before starting and automatically deletes whatever passes the retention period."
+    }
+  ]
+}

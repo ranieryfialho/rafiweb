@@ -1,0 +1,70 @@
+{
+  "slug": "blueprint",
+  "order": 7,
+  "size": "compact",
+  "title": "Blueprint",
+  "stack": [
+    "Python",
+    "Agent Skills",
+    "Claude Code",
+    "Git",
+    "Markdown"
+  ],
+  "coverImage": "/projects/cases/blueprint-1.webp",
+  "gallery": [
+    "/projects/cases/blueprint-1.webp",
+    "/projects/cases/blueprint-2.webp",
+    "/projects/cases/blueprint-3.webp"
+  ],
+  "isPrivateRepo": false,
+  "githubRepo": "ranieryfialho/blueprint",
+  "liveUrl": null,
+  "tagline": "The right skills for each software project",
+  "category": "Open source skill for AI agents",
+  "period": "December 2026",
+  "role": "Author",
+  "summary": "A skill that gets new projects ready for working with AI. It interviews you, recommends suitable skills from a reviewed catalog and installs only the ones you approve.",
+  "challenge": "There are many skills for AI agents, and they run with the same permissions as the agent. Choosing by popularity does not guarantee they are safe or right for the project.",
+  "solution": "Blueprint reads the project files and asks only what is missing, as multiple choice. It uses the answers to measure the project size and explains the reason for each recommendation. Before installing, it checks the security audits and shows any alerts.",
+  "architectureHighlights": [
+    "Every skill in the catalog is pinned to a commit: a change in the original repository never reaches the project on its own.",
+    "If there is an alert, or the audit does not respond, installation stops until the person accepts the risk.",
+    "The installer uses only the Python standard library and changes the project only after everything is downloaded and checked."
+  ],
+  "metrics": [
+    {
+      "label": "Skills in the reviewed catalog",
+      "value": "12"
+    }
+  ],
+  "highlights": [
+    "Multiple-choice interview",
+    "Security alerts before installing"
+  ],
+  "features": [
+    {
+      "title": "Interview",
+      "text": "Multiple-choice questions that skip whatever the files already answer."
+    },
+    {
+      "title": "Project size",
+      "text": "Six signals tell whether it is small, medium or large, and you can correct the count."
+    },
+    {
+      "title": "Reasoned recommendations",
+      "text": "Each skill comes with an explanation tied to your answers."
+    },
+    {
+      "title": "Live audit",
+      "text": "Checks the assessments published on skills.sh before installing."
+    },
+    {
+      "title": "Install record",
+      "text": "A file keeps the commit of each skill and the alerts you accepted."
+    },
+    {
+      "title": "Several agents",
+      "text": "Installs on Claude Code, Codex, Cursor, GitHub Copilot, OpenCode and others. Full use has been tested on Claude Code."
+    }
+  ]
+}

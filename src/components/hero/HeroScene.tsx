@@ -7,14 +7,16 @@ import { Island, PLACES } from './island';
 const STOPS = [
   { place: 'medguia', height: 0.75, offset: [2.6, 2.6, 7.2] },
   { place: 'sol-planet', height: 0.6, offset: [2.6, 2.4, 5.6] },
+  { place: 'jaleco-empreendedor', height: 0.95, offset: [1.2, 1.9, 6.6] },
   { place: 'agreste-bi', height: 0.75, offset: [3, 3.1, 6] },
   { place: 'status-monitor', height: 1.25, offset: [2.4, 1.8, 7] },
   { place: 'concord', height: 1.85, offset: [4.6, 1.9, 7.4] },
+  { place: 'blueprint', height: 0.85, offset: [-1.4, 2.8, 7] },
   { place: 'oficina', height: 0.65, offset: [-0.6, 2.7, 5.2] },
   { place: 'sobre', height: 0.6, offset: [1.2, 1.7, 5.2] },
 ] as const;
 const LENGTH = STOPS.length + 0.35; // folga para a última parada respirar
-const PIN_HEIGHT: Record<string, number> = { medguia: 2.6, 'sol-planet': 1.55, 'agreste-bi': 2.7, 'status-monitor': 3.1, concord: 3.5, oficina: 1.9, sobre: 1.3 };
+const PIN_HEIGHT: Record<string, number> = { medguia: 2.6, 'sol-planet': 1.55, 'jaleco-empreendedor': 2, 'agreste-bi': 2.1, 'status-monitor': 3.1, concord: 3.5, blueprint: 1.85, oficina: 1.9, sobre: 1.3 };
 
 const target = (i: number) => new THREE.Vector3(...PLACES[STOPS[i].place]).setY(PLACES[STOPS[i].place][1] + STOPS[i].height);
 
@@ -34,7 +36,7 @@ function Rig({ travel, flight, still, dom }: { travel: { current: number }; flig
     const wide = size.width >= 1024;
     const far = wide ? Math.max(25, 25 / aspect) : Math.max(25, 34 / aspect);
     const near = wide ? 1 : Math.max(1, 0.95 / aspect);
-    const home = { at: new THREE.Vector3(wide ? 0 : 0.9, 0.6, 0.4), from: new THREE.Vector3(0.12, 0.46, 0.9).normalize().multiplyScalar(far), x: 0, y: wide ? -0.115 : -0.03 };
+    const home = { at: new THREE.Vector3(wide ? 0 : 0.4, 0.6, 0.4), from: new THREE.Vector3(0.12, 0.46, 0.9).normalize().multiplyScalar(far), x: 0, y: wide ? -0.115 : -0.03 };
     return [home, ...STOPS.map((stop, i) => ({
       at: target(i), from: new THREE.Vector3(...stop.offset).multiplyScalar(near), x: wide ? -0.23 : 0, y: wide ? -0.02 : 0.17,
     }))];

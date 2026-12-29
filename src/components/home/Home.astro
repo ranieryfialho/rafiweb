@@ -6,14 +6,13 @@ import ContactForm from '../contact/ContactForm';
 import HeroScene from '../hero/HeroScene';
 import AvatarScene from '../hero/AvatarScene';
 import { site } from '../../config';
-import { getCases } from '../../data/cases';
+import { getCases, ISLAND_STOPS } from '../../data/cases';
 import { ui, casePath, type Lang } from '../../i18n/ui';
 const { lang } = Astro.props as { lang: Lang };
 const t = ui[lang];
 const cases = getCases(lang);
-// Cinco projetos têm parada própria na ilha; os três menores dividem a oficina.
-const stops = cases.slice(0, 5);
-const workshop = cases.slice(5);
+const stops = cases.slice(0, ISLAND_STOPS);
+const workshop = cases.slice(ISLAND_STOPS);
 const pins = [...stops.map((item) => [item.slug, item.title, casePath(lang, item.slug)]), ['oficina', t.hero.workshop, '#projetos'], ['sobre', t.nav.about, '#sobre']];
 ---
 <Base lang={lang}>
@@ -21,7 +20,7 @@ const pins = [...stops.map((item) => [item.slug, item.title, casePath(lang, item
     <div class="hero-stage">
       <h1 data-intro class="hero-name">Raniery <span>Fialho</span></h1>
       <div class="absolute inset-0"><HeroScene client:only="react" /></div>
-      {pins.map(([place, label, href]) => <a data-pin={place} class="hero-pin" href={href}>{label}</a>)}
+      {pins.map(([place, label, href]) => <a data-pin={place} class="hero-pin" href={href}>{label.length > 15 ? <>{label.split(' ')[0]}<span class="max-sm:sr-only"> {label.split(' ').slice(1).join(' ')}</span></> : label}</a>)}
       <div data-intro class="hero-copy">
         <div class="wrap flex flex-wrap items-end justify-between gap-x-10 gap-y-5">
           <div class="max-w-xl">

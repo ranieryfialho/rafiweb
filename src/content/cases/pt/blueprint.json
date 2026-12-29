@@ -1,0 +1,70 @@
+{
+  "slug": "blueprint",
+  "order": 7,
+  "size": "compact",
+  "title": "Blueprint",
+  "stack": [
+    "Python",
+    "Agent Skills",
+    "Claude Code",
+    "Git",
+    "Markdown"
+  ],
+  "coverImage": "/projects/cases/blueprint-1.webp",
+  "gallery": [
+    "/projects/cases/blueprint-1.webp",
+    "/projects/cases/blueprint-2.webp",
+    "/projects/cases/blueprint-3.webp"
+  ],
+  "isPrivateRepo": false,
+  "githubRepo": "ranieryfialho/blueprint",
+  "liveUrl": null,
+  "tagline": "As skills certas para cada projeto de software",
+  "category": "Skill open source para agentes de IA",
+  "period": "Dezembro de 2026",
+  "role": "Autor",
+  "summary": "Uma skill que prepara projetos novos para trabalhar com IA. Ela entrevista você, recomenda as skills adequadas de um catálogo revisado e instala somente as que você aprovar.",
+  "challenge": "Existem muitas skills para agentes de IA, e elas rodam com as mesmas permissões do agente. Escolher por popularidade não garante que sejam seguras nem que sirvam para o projeto.",
+  "solution": "A Blueprint lê os arquivos do projeto e pergunta só o que falta, em múltipla escolha. Com as respostas, mede o tamanho do projeto e explica o motivo de cada recomendação. Antes de instalar, consulta as auditorias de segurança e mostra os alertas.",
+  "architectureHighlights": [
+    "Cada skill do catálogo está travada em um commit: uma mudança no repositório original não chega sozinha ao projeto.",
+    "Se há alerta, ou se a auditoria não responde, a instalação para até a pessoa aceitar o risco.",
+    "O instalador usa só a biblioteca padrão do Python e altera o projeto apenas depois de baixar e conferir tudo."
+  ],
+  "metrics": [
+    {
+      "label": "Skills no catálogo revisado",
+      "value": "12"
+    }
+  ],
+  "highlights": [
+    "Entrevista em múltipla escolha",
+    "Alertas de segurança antes de instalar"
+  ],
+  "features": [
+    {
+      "title": "Entrevista",
+      "text": "Perguntas de múltipla escolha, que pulam o que os arquivos já respondem."
+    },
+    {
+      "title": "Tamanho do projeto",
+      "text": "Seis sinais dizem se ele é pequeno, médio ou grande, e a conta aparece para você corrigir."
+    },
+    {
+      "title": "Recomendação com motivo",
+      "text": "Cada skill vem com uma explicação ligada às suas respostas."
+    },
+    {
+      "title": "Auditoria na hora",
+      "text": "Consulta as avaliações publicadas no skills.sh antes de instalar."
+    },
+    {
+      "title": "Registro do que entrou",
+      "text": "Um arquivo guarda o commit de cada skill e os alertas que você aceitou."
+    },
+    {
+      "title": "Vários agentes",
+      "text": "Instala no Claude Code, Codex, Cursor, GitHub Copilot, OpenCode e outros. O uso completo foi testado no Claude Code."
+    }
+  ]
+}

@@ -15,7 +15,7 @@ const OUT = '.test-dist';
 const read = (file) => readFileSync(path.join(OUT, file), 'utf8');
 const page = (file) => new JSDOM(read(file)).window.document;
 const pages = () => readdirSync(OUT, { recursive: true }).filter((file) => file.endsWith('.html'));
-const SLUGS = ['medguia', 'sol-planet', 'agreste-bi', 'status-monitor', 'concord', 'ai-notch', 'open-bitdo', 'open-turzx'];
+const SLUGS = ['medguia', 'sol-planet', 'jaleco-empreendedor', 'agreste-bi', 'status-monitor', 'concord', 'blueprint', 'ai-notch', 'open-bitdo', 'open-turzx'];
 const caseData = (lang, slug) => JSON.parse(readFileSync(`src/content/cases/${lang}/${slug}.json`, 'utf8'));
 
 // US-001

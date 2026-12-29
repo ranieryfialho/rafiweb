@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Cover from './Cover.astro';
-import { getCases } from '../../data/cases';
+import { getCases, ISLAND_STOPS } from '../../data/cases';
 import { codeUrl, PENDING } from '../../lib/cases';
 import { ui, casePath, homePath, type Lang } from '../../i18n/ui';
 const { lang, slug } = Astro.props as { lang: Lang; slug: string };
@@ -16,7 +16,7 @@ const code = codeUrl(item);
   paths={{ pt: casePath('pt', slug), en: casePath('en', slug) }}
   image={item.coverImage === PENDING ? undefined : item.coverImage}>
   <header class="postcard">
-    <img src={`/ilha/${index < 5 ? item.slug : 'oficina'}.webp`} alt="" width="1600" height="800" fetchpriority="high" />
+    <img src={`/ilha/${index < ISLAND_STOPS ? item.slug : 'oficina'}.webp`} alt="" width="1600" height="800" fetchpriority="high" />
     <div class="wrap relative z-10 flex min-h-[62svh] flex-col justify-center py-14">
       <a class="link self-start" href={`${homePath(lang)}#projetos`}>{t.back}</a>
       <h1 class="mt-6 text-5xl font-extrabold tracking-tight sm:text-7xl">{item.title}</h1>

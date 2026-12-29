@@ -437,37 +437,37 @@
       "codigo": "REVISAO_IMPACTO_PENDENTE",
       "feature": "portfolio-fase-1",
       "ref": ".spec/features/portfolio-fase-1/governance.json",
-      "ocorrencias": 1,
+      "ocorrencias": 2,
       "primeiraVez": "2026-12-25T20:05:31.400Z",
-      "ultimaVez": "2026-12-25T20:05:31.400Z",
-      "gitRev": "88da344"
+      "ultimaVez": "2026-12-29T20:06:42.286Z",
+      "gitRev": "a3f7291"
     },
     "DECISAO_CLIENTE_PENDENTE::portfolio-fase-1::.spec/features/portfolio-fase-1/governance.json": {
       "codigo": "DECISAO_CLIENTE_PENDENTE",
       "feature": "portfolio-fase-1",
       "ref": ".spec/features/portfolio-fase-1/governance.json",
-      "ocorrencias": 1,
+      "ocorrencias": 3,
       "primeiraVez": "2026-12-25T20:05:34.867Z",
-      "ultimaVez": "2026-12-25T20:05:34.867Z",
-      "gitRev": "88da344"
+      "ultimaVez": "2026-12-29T20:06:42.286Z",
+      "gitRev": "a3f7291"
     },
     "Q_ABERTA::portfolio-fase-1::Q-003": {
       "codigo": "Q_ABERTA",
       "feature": "portfolio-fase-1",
       "ref": "Q-003",
-      "ocorrencias": 15,
+      "ocorrencias": 16,
       "primeiraVez": "2026-12-25T20:23:39.285Z",
-      "ultimaVez": "2026-12-26T00:58:08.227Z",
-      "gitRev": "7b664af"
+      "ultimaVez": "2026-12-29T20:06:42.286Z",
+      "gitRev": "a3f7291"
     },
     "Q_ABERTA::portfolio-fase-1::Q-004": {
       "codigo": "Q_ABERTA",
       "feature": "portfolio-fase-1",
       "ref": "Q-004",
-      "ocorrencias": 15,
+      "ocorrencias": 16,
       "primeiraVez": "2026-12-25T20:23:39.286Z",
-      "ultimaVez": "2026-12-26T00:58:08.228Z",
-      "gitRev": "7b664af"
+      "ultimaVez": "2026-12-29T20:06:42.286Z",
+      "gitRev": "a3f7291"
     },
     "ARQUIVO_ORFAO::—::server/contact/Dockerfile": {
       "codigo": "ARQUIVO_ORFAO",
@@ -1314,6 +1314,24 @@
       "primeiraVez": "2026-12-25T21:40:24.506Z",
       "ultimaVez": "2026-12-25T21:40:24.506Z",
       "gitRev": "761a311"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/en/blueprint.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/en/blueprint.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-29T20:06:42.286Z",
+      "ultimaVez": "2026-12-29T20:06:42.286Z",
+      "gitRev": "a3f7291"
+    },
+    "ARQUIVO_ORFAO::—::src/content/cases/pt/blueprint.json": {
+      "codigo": "ARQUIVO_ORFAO",
+      "feature": "—",
+      "ref": "src/content/cases/pt/blueprint.json",
+      "ocorrencias": 1,
+      "primeiraVez": "2026-12-29T20:06:42.286Z",
+      "ultimaVez": "2026-12-29T20:06:42.286Z",
+      "gitRev": "a3f7291"
     }
   }
 }

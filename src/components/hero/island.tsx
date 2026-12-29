@@ -7,9 +7,11 @@ import { Beams, Blocks, Drum, Gable, Land, Path, Pulses, coast, random, type Bea
 export const PLACES: Record<string, V3> = {
   medguia: [0, 0.85, -1.5],
   'sol-planet': [4.3, 0.45, 1.7],
+  'jaleco-empreendedor': [8.3, 0.5, 3.4],
   'agreste-bi': [-4.4, 0.45, 1.5],
   'status-monitor': [7.9, 0.5, -4.5],
   concord: [-4, 0.45, -3.4],
+  blueprint: [-8.4, 0.5, -3.5],
   oficina: [4, 0.45, -2.6],
   sobre: [2.3, 0.45, 5],
 };
@@ -86,6 +88,72 @@ function SolarHouse({ still }: { still: boolean }) {
       <Pulses points={CABLE} color="#8dffab" size={0.055} still={still} />
       <pointLight position={[-0.2, 0.5, 1.2]} color={WARM} intensity={2} distance={2.6} />
     </group>
+  );
+}
+
+const GOLD = '#e0b050';
+const NAVY = '#14284a';
+const COAT = '#f7f6f1';
+/** Os oito pilares do método crescem em volta do jaleco. */
+const PILLARS = Array.from({ length: 8 }, (_, i) => {
+  const a = 0.95 - (i / 7) * 4.6;
+  return { x: Math.cos(a) * 1.08, z: Math.sin(a) * 1.08, h: 0.3 + i * 0.2 };
+});
+const COAT_BODY: Block[] = [
+  [0, 0.72, 0, 0.66, 0.62, 0.3, COAT], [0, 0.34, 0, 0.76, 0.4, 0.36, COAT],
+  // Camisa, gravata e a abertura da frente
+  [0, 0.98, 0.145, 0.2, 0.37, 0.03, '#bcd3ee'], [0, 0.96, 0.165, 0.07, 0.36, 0.02, NAVY], [0, 0.34, 0.178, 0.02, 0.6, 0.02, '#b9bcc0'],
+  // Bolsos
+  [-0.21, 0.45, 0.18, 0.2, 0.18, 0.02, '#dcdedd'], [0.21, 0.45, 0.18, 0.2, 0.18, 0.02, '#dcdedd'], [0.2, 0.93, 0.15, 0.14, 0.13, 0.02, '#dcdedd'],
+];
+const COAT_PARTS: Beam[] = [
+  [[-0.36, 1.27, 0], [-0.55, 0.6, 0.06], 0.2, COAT], [[0.36, 1.27, 0], [0.55, 0.6, 0.06], 0.2, COAT],
+  // Lapelas
+  [[-0.14, 1.36, 0.14], [-0.02, 0.9, 0.17], 0.08, '#e3e5e4'], [[0.14, 1.36, 0.14], [0.02, 0.9, 0.17], 0.08, '#e3e5e4'],
+  [[0, 0, 0], [0, 1.5, 0], 0.06, GOLD], [[-0.22, 1.34, 0], [0, 1.5, 0], 0.04, GOLD], [[0.22, 1.34, 0], [0, 1.5, 0], 0.04, GOLD],
+];
+const SHARDS: Array<[position: V3, size: number]> = [[[-1.2, 1.5, 0.5], 0.2], [[1.15, 1.35, 0.35], 0.24], [[0.55, 2.05, -0.3], 0.17], [[-0.5, 2.1, 0.1], 0.21]];
+
+/** Jaleco Empreendedor: o jaleco no centro, os pilares e os cacos de vidro da abertura do site. */
+function CoatPlaza({ still }: { still: boolean }) {
+  const shards = useRef<THREE.Group>(null);
+  useFrame(({ clock }) => {
+    if (still) return;
+    shards.current?.children.forEach((shard, i) => {
+      shard.position.y = SHARDS[i][0][1] + Math.sin(clock.elapsedTime * 0.7 + i * 1.9) * 0.09;
+      shard.rotation.y = Math.sin(clock.elapsedTime * 0.35 + i) * 0.7;
+    });
+  });
+  const [x, , z] = PLACES['jaleco-empreendedor'];
+  return (
+    <>
+      <Land radius={1.6} seed={7} from={-0.4} to={0.5} color="#8b8f8c" x={x} z={z} />
+      <Beams items={[[[6, 0.42, 2.75], [7, 0.46, 3.03], 0.4, '#9a7350']]} />
+      <group position={PLACES['jaleco-empreendedor']} rotation={[0, 0.1, 0]}>
+        <Drum at={[0, 0, 0]} h={0.1} bottom={1.34} top={1.34} color={GOLD} sides={24} />
+        <Drum at={[0, 0.02, 0]} h={0.12} bottom={1.28} top={1.28} color={NAVY} sides={24} />
+        <Drum at={[0, 0.14, 0]} h={0.12} bottom={0.55} top={0.5} color={GOLD} sides={16} />
+        {PILLARS.map((p) => (
+          <group key={p.h} position={[p.x, 0.14, p.z]}>
+            <Drum at={[0, 0, 0]} h={p.h} bottom={0.1} top={0.085} color={GOLD} sides={10} />
+            <Blocks items={[[0, 0, 0, 0.26, 0.06, 0.26, COAT], [0, p.h, 0, 0.26, 0.06, 0.26, COAT]]} />
+          </group>
+        ))}
+        <group position={[0, 0.2, 0]}>
+          <Blocks items={COAT_BODY} />
+          <Beams items={COAT_PARTS} />
+        </group>
+        <group ref={shards}>
+          {SHARDS.map(([position, size], i) => (
+            <group key={i} position={position} rotation={[0, Math.sin(i) * 0.7, i * 0.8]} scale={[size, size * 1.35, size]}>
+              <mesh><circleGeometry args={[0.92, 5]} /><meshBasicMaterial color="#bcdcff" transparent opacity={0.28} side={THREE.DoubleSide} depthWrite={false} /></mesh>
+              <mesh><ringGeometry args={[0.9, 1, 5]} /><meshBasicMaterial color="#ffdf9a" side={THREE.DoubleSide} toneMapped={false} /></mesh>
+            </group>
+          ))}
+        </group>
+        <pointLight position={[0.3, 1.5, 1.4]} color="#ffe2ad" intensity={4} distance={3.5} />
+      </group>
+    </>
   );
 }
 
@@ -208,6 +276,61 @@ function RadioTower({ still }: { still: boolean }) {
   );
 }
 
+const LINE = '#a9dcff';
+/** Planta baixa: a folha azul, a malha e as paredes marcadas. */
+const PLAN: Block[] = [
+  ...Array.from({ length: 9 }, (_, i): Block => [-1 + i * 0.25, 0.07, 0, 0.012, 0.006, 1.7, '#4f8fdc']),
+  ...Array.from({ length: 7 }, (_, i): Block => [0, 0.07, -0.75 + i * 0.25, 2.2, 0.006, 0.012, '#4f8fdc']),
+];
+/** Contorno da casa que ainda vai ser construída. */
+const OUTLINE: Beam[] = (() => {
+  const [w, d, h, top] = [0.66, 0.46, 0.98, 1.5];
+  const base: V3[] = [[-w, 0.08, -d], [w, 0.08, -d], [w, 0.08, d], [-w, 0.08, d]];
+  const eaves = base.map(([x, , z]): V3 => [x, h, z]);
+  const ridge: V3[] = [[-w, top, 0], [w, top, 0]];
+  const pairs: Array<[V3, V3]> = [[ridge[0], ridge[1]]];
+  for (let i = 0; i < 4; i++) pairs.push([base[i], base[(i + 1) % 4]], [base[i], eaves[i]], [eaves[i], eaves[(i + 1) % 4]], [eaves[i], ridge[i === 0 || i === 3 ? 0 : 1]]);
+  return pairs.map(([a, b]): Beam => [a, b, 0.028, LINE]);
+})();
+/** Cada bloco é uma skill: os de baixo já foram instalados. */
+const MODULES = ['#3fe0c5', '#ffc978', '#9d8cff', '#8dffab', '#6fb7ff', '#f3eee2'];
+const PLACED: Block[] = MODULES.map((color, i) => [-0.42 + (i % 3) * 0.42, 0.08, i < 3 ? -0.21 : 0.21, 0.4, 0.4, 0.4, color]);
+const ARRIVING: Array<[number, number, string]> = [[-0.42, 0.21, '#6fb7ff'], [0, -0.21, '#3fe0c5'], [0.42, 0.21, '#ffc978']];
+
+/** Blueprint: a casa sai da planta, bloco por bloco. */
+function BuildSite({ still }: { still: boolean }) {
+  const blocks = useRef<THREE.Group>(null);
+  const place = (t: number) => blocks.current?.children.forEach((block, i) => {
+    // Desce, encaixa, espera e some antes de recomeçar.
+    const p = (t * 0.11 + 1 - i * 0.16) % 1;
+    const drop = 1 - THREE.MathUtils.smootherstep(p, 0.05, 0.35);
+    block.position.y = 0.68 + drop * 1.2;
+    block.rotation.y = drop * 1.6;
+    block.scale.setScalar(Math.max(0.001, THREE.MathUtils.smoothstep(p, 0, 0.08) * (1 - THREE.MathUtils.smoothstep(p, 0.92, 1))));
+  });
+  useFrame(({ clock }) => place(still ? 2.6 : clock.elapsedTime));
+  const [x, , z] = PLACES.blueprint;
+  return (
+    <>
+      <Land radius={1.6} seed={5} from={-0.4} to={0.5} color="#8b8f8c" x={x} z={z} />
+      <Beams items={[[[-6, 0.42, -2.5], [-7.02, 0.46, -2.93], 0.4, '#9a7350']]} />
+      <group position={PLACES.blueprint} rotation={[0, 0.12, 0]}>
+        <Blocks items={[[0, 0, 0, 2.3, 0.07, 1.8, '#1f56b0'], ...PLACED]} />
+        <Blocks items={PLAN} glow />
+        <Beams items={OUTLINE} glow />
+        {/* As pontas da folha ainda enroladas */}
+        {[-1.17, 1.17].map((side) => <mesh key={side} position={[side, 0.1, 0]} rotation-x={Math.PI / 2} castShadow><cylinderGeometry args={[0.1, 0.1, 1.84, 12]} /><meshStandardMaterial color="#e8f1fb" roughness={0.8} /></mesh>)}
+        <group ref={blocks}>
+          {ARRIVING.map(([bx, bz, color]) => <mesh key={color} position={[bx, 0.68, bz]} castShadow><boxGeometry args={[0.4, 0.4, 0.4]} /><meshStandardMaterial color={color} roughness={0.7} /></mesh>)}
+        </group>
+        {/* A skill com alerta espera do lado de fora, até alguém aprovar */}
+        <Blocks items={[[0.92, 0.07, 0.62, 0.26, 0.26, 0.26, RED, 0.5]]} />
+        <pointLight position={[0, 1.2, 1.1]} color={LINE} intensity={4} distance={3.5} />
+      </group>
+    </>
+  );
+}
+
 const BARS = ['#3fe0c5', '#ffc978', '#ff7a5a', '#8dffab', '#9d8cff'];
 
 /** Os três projetos menores: AI Notch, Open BitDo e open-turzx. */
@@ -274,7 +397,7 @@ const PATHS: Array<Array<[number, number]>> = [
 ];
 const LAMPS: Array<[number, number]> = [[0.8, 6.6], [-0.4, 3.4], [2.2, 4.05], [3.6, 3.7], [-2, 4.6], [0.9, 2.2], [6.5, 1.2], [-6.3, -0.2]];
 /** Raio livre de árvores ao redor de cada lugar. */
-const CLEAR: Record<string, number> = { medguia: 2.35, 'sol-planet': 2.35, 'agreste-bi': 2.35, 'status-monitor': 2, concord: 1.6, oficina: 2.6, sobre: 1.6 };
+const CLEAR: Record<string, number> = { medguia: 2.35, 'sol-planet': 2.35, 'jaleco-empreendedor': 2, 'agreste-bi': 2.35, 'status-monitor': 2, concord: 1.6, blueprint: 2, oficina: 2.6, sobre: 1.6 };
 
 function Nature() {
   const { trunks, pines, rounds, rocks } = useMemo(() => {
@@ -385,9 +508,11 @@ export function Island({ still }: { still: boolean }) {
       <Nature />
       <Clinic />
       <SolarHouse still={still} />
+      <CoatPlaza still={still} />
       <Quarry still={still} />
       <Lighthouse still={still} />
       <RadioTower still={still} />
+      <BuildSite still={still} />
       <Workshop still={still} />
       <group position={PLACES.sobre} rotation={[0, -0.15, 0]}><School /></group>
     </>

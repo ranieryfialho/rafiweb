@@ -49,12 +49,12 @@ Como cliente ou recrutador, quero ver o que foi entregue e com qual resultado, p
 
 - **Dado** a página inicial
 - **Quando** o visitante rola além da primeira dobra
-- **Então** vê MedGuia, Sol Planet, Agreste BI, Status Monitor, Concord, AI Notch, Open BitDo e open-turzx, nesta ordem, cada um com resumo de impacto e stack
+- **Então** vê MedGuia, Sol Planet, Jaleco Empreendedor, Agreste BI, Status Monitor, Concord, Blueprint, AI Notch, Open BitDo e open-turzx, nesta ordem, cada um com resumo de impacto e stack
 - **E** eles aparecem antes da seção do GitHub
 
 #### AC-006 — Cada case tem página própria
 
-- **Dado** um dos oito cases
+- **Dado** um dos dez cases
 - **Quando** o visitante o abre
 - **Então** chega a uma URL própria (/projetos/… ou /en/projects/…) com impacto, problema, solução, recursos, stack, galeria e links, além do próximo case
 

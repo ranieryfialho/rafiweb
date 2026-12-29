@@ -1,7 +1,7 @@
 {
   "feature": "portfolio-fase-1",
-  "timestamp": "2026-12-26T00:58:03.071Z",
-  "gitRev": "7b664af",
+  "timestamp": "2026-12-29T20:16:52.739Z",
+  "gitRev": "a3f7291",
   "command": "npx vitest run --reporter=json --outputFile=.spec/verification/raw.json",
   "reporter": "vitest-json",
   "exitCode": 0,

@@ -108,7 +108,7 @@ export function Pulses({ points, color, count = 4, speed = 0.18, size = 0.07, st
 export type Beam = [from: V3, to: V3, width: number, color: string];
 
 /** Barras entre dois pontos, para treliças e postes inclinados. */
-export function Beams({ items, shadow = true }: { items: Beam[]; shadow?: boolean }) {
+export function Beams({ items, shadow = true, glow = false }: { items: Beam[]; shadow?: boolean; glow?: boolean }) {
   const ref = useRef<THREE.InstancedMesh>(null);
   useLayoutEffect(() => {
     const mesh = ref.current!;
@@ -129,8 +129,8 @@ export function Beams({ items, shadow = true }: { items: Beam[]; shadow?: boolea
     mesh.computeBoundingSphere();
   }, [items]);
   return (
-    <instancedMesh ref={ref} args={[cube, undefined, items.length]} castShadow={shadow}>
-      <meshStandardMaterial roughness={0.8} flatShading />
+    <instancedMesh ref={ref} args={[cube, undefined, items.length]} castShadow={shadow && !glow}>
+      {glow ? <meshBasicMaterial toneMapped={false} /> : <meshStandardMaterial roughness={0.8} flatShading />}
     </instancedMesh>
   );
 }

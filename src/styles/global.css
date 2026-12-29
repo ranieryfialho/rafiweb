@@ -37,7 +37,7 @@ section[id] { scroll-margin-top: 5rem; }
 }
 
 /* topo: a ilha fica presa na tela enquanto a câmera voa entre os projetos */
-.hero { height: 818svh; }
+.hero { height: 1013svh; }
 .hero-stage {
   position: sticky; top: 4rem; height: calc(100svh - 4rem); overflow: hidden;
   background: linear-gradient(#0a1722, #123044 45%, #1d5266 75%, #123a4c);
