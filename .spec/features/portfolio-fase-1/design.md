@@ -31,7 +31,7 @@ build (CI): scripts/sync-github.ts -> src/data/github-snapshot.json
 runtime:    formulário -> POST /api/contact -> Nginx -> server/contact -> Resend
 ```
 
-- **Páginas:** `/`, `/projetos/[slug]`, `/en/`, `/en/projects/[slug]`. Slugs: medguia, sol-planet, agreste-bi, status-monitor, concord, ai-notch, open-bitdo, open-turzx. Textos de partida em `docs/conteudo-cases.md`.
+- **Páginas:** `/`, `/projetos/[slug]`, `/en/`, `/en/projects/[slug]`. Slugs: medguia, sol-planet, jaleco-empreendedor, agreste-bi, status-monitor, concord, blueprint, ai-notch, open-bitdo, open-turzx. Textos de partida em `docs/conteudo-cases.md`.
 - **Conteúdo:** um JSON por case e idioma em `src/content/cases/`, com o contrato `CaseStudy` de `src/lib/cases.ts` (baseado no PRD-001, seção 9).
 - **Gate de publicação:** `npm run build` valida os campos obrigatórios e falha se faltar algum ou houver "PENDENTE"; `npm run build:draft` só avisa. Obrigatórios: title, tagline, role, summary, challenge, solution, stack, coverImage, ao menos uma métrica ou resultado, e isPrivateRepo.
 - **GitHub:** funções puras de filtro e pontuação em `src/lib/github/`; o script busca com `GITHUB_TOKEN`, grava o retrato só se a resposta for completa e mantém o anterior em qualquer erro. Curadoria em `src/data/featured-overrides.ts`. Contratos `GitHubProject` e `GitHubSnapshot` do PRD-001.
@@ -42,8 +42,8 @@ runtime:    formulário -> POST /api/contact -> Nginx -> server/contact -> Resen
 
 | Risco | Evidência / hipótese | Probabilidade | Impacto | Mitigação | Responsável |
 |---|---|---|---|---|---|
-| Conteúdo dos cases atrasa | Q-004 aberta | Alta | Alto | Desenvolver com marcadores e coletar já | Raniery |
-| VPS não roda o serviço | Q-003 aberta | Média | Alto | Confirmar antes da T-007; Worker como plano B (novo ADR) | Raniery |
+| Conteúdo dos cases atrasa | Q-004, encerrada em 2026-12-29 | Alta | Alto | Desenvolver com marcadores e coletar já | Raniery |
+| VPS não roda o serviço | Q-003, encerrada em 2026-12-29 | Média | Alto | Confirmar antes da T-007; Worker como plano B (novo ADR) | Raniery |
 | Merge em main publica site incompleto | Deploy automático em push | Média | Alto | Trabalhar em branch; gate de publicação | Claude Code |
 | Vitrine do GitHub fraca | Sem topics de destaque | Alta | Médio | Pin, topics e curadoria | Raniery |
 
@@ -93,7 +93,7 @@ Desenvolver em branch. Ordem: configurar Resend e serviço na VPS → testar `/a
 
 ## 18. Perguntas e suposições
 
-Q-001 a Q-004 e ASM-001 a ASM-005 na [spec](spec.md), todas com o Raniery. Q-003 bloqueia a instalação da T-007; Q-004 bloqueia a publicação.
+Q-001 a Q-004 e ASM-001 a ASM-005 na [spec](spec.md), todas com o Raniery. Todas respondidas em 2026-12-29.
 
 ## 19. Marcos e acompanhamento
 

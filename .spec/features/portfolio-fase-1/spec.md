@@ -173,8 +173,8 @@ Como visitante, quero só links que funcionam e páginas que se apresentam bem e
 |---|---|---|---|
 | Q-001 | Qual a URL do LinkedIn? | respondida | https://www.linkedin.com/in/ranieryfialho (2026-12-25) |
 | Q-002 | Qual e-mail público exibir e para qual endereço o formulário envia? | respondida | ranieryfialho@gmail.com (2026-12-25) |
-| Q-003 | Como o Nginx roda na VPS (no sistema ou em Docker), há Node lá e o DNS de rafiweb.com.br pode ser verificado no Resend? | aberta | Parcial: "docker" (2026-12-25). Faltam a rede dos contêineres e o acesso ao DNS |
-| Q-004 | Conteúdo pendente em docs/conteudo-cases.md (principalmente Sol Planet e papel no MedGuia) | aberta | Parcial: MedGuia pelo site; três projetos pelos READMEs |
+| Q-003 | Como o Nginx roda na VPS (no sistema ou em Docker), há Node lá e o DNS de rafiweb.com.br pode ser verificado no Resend? | respondida | Em Docker, com o Nginx Proxy Manager. O serviço de contato roda em contêiner próprio, na mesma rede, e o cliente confirmou um envio real em 2026-12-26. Encerrada a pedido dele em 2026-12-29 |
+| Q-004 | Conteúdo pendente em docs/conteudo-cases.md (principalmente Sol Planet e papel no MedGuia) | respondida | Os dez cases estão publicados com conteúdo completo. Encerrada a pedido do cliente em 2026-12-29 ("pode enviar e fechar as duas perguntas") |
 
 ## Documentos relacionados
 

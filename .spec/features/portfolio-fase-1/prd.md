@@ -19,6 +19,8 @@ Origem: conversa de 2026-12-25. Pedido desta especificação (mesma data): "Crie
 
 **Nova mudança de 2026-12-25:** "em todos os projetos do medguia desde fevereiro de 2026", "pode" (citar Hub e Scrumboard) e "Podem incluir todos" (Agreste, Concord, Scrumboard e Status Monitor). O Scrumboard entra na página do MedGuia. Os cases passam a ser MedGuia, Sol Planet, Agreste BI, Status Monitor, Concord, AI Notch, Open BitDo e open-turzx.
 
+**Mudança de 2026-12-29:** o cliente pediu a skill Blueprint na ilha ("adicionasse ela nessa ilha") e depois o Jaleco Empreendedor ("já vamos criar essa parte lá na Hero para ele também"). Confirmação literal: "pode registrar que agora são dez cases". Os cases passam a ser MedGuia, Sol Planet, Jaleco Empreendedor, Agreste BI, Status Monitor, Concord, Blueprint, AI Notch, Open BitDo e open-turzx.
+
 ## Problema, público e contexto
 
 Interpretação da equipe a partir do código atual: os 8 projetos são fixos e sem contexto, MedGuia e Sol Planet não aparecem, 7 dos 8 links de código respondem 404 a visitantes e o formulário aponta para um endpoint que hoje responde 404. Público: clientes freelance, recrutadores técnicos e devs (PRD-001, seção 3).
@@ -27,7 +29,7 @@ Interpretação da equipe a partir do código atual: os 8 projetos são fixos e 
 
 | Resultado | Linha de base | Meta | Como medir |
 |---|---|---|---|
-| Cases definidos visíveis | 0 de 8 | 8 de 8 | AC-005 |
+| Cases definidos visíveis | 0 de 10 | 10 de 10 | AC-005 |
 | Links de código que abrem | 1 de 8 | 100% dos exibidos | AC-007, AC-019 |
 | Contato funcional | endpoint responde 404 | mensagem entregue de ponta a ponta | AC-012 e teste manual |
 | Velocidade | não medida | LCP ≤ 2,5 s desktop e ≤ 3,0 s mobile | Lighthouse, 3 execuções |
@@ -54,7 +56,7 @@ Domínios: portfolio, github e contato. Invariantes: segredos nunca no cliente n
 
 ## Dependências, riscos e suposições
 
-GitHub API, Resend, VPS Hostinger e conteúdo dos cases (Q-004), que hoje é o maior risco de atraso. Suposições ASM-001 a ASM-005 na spec.
+GitHub API, Resend, VPS Hostinger e conteúdo dos cases (Q-004, encerrada em 2026-12-29). Suposições ASM-001 a ASM-005 na spec.
 
 ## Validação com o cliente
 

@@ -9,12 +9,12 @@
   ],
   "clientRequest": "Crie um prd para que consigamos mudar esse projeto. (...) No restante da página, o foco tem que ser destacar seus projetos reais com impacto concreto — MedGuia (150+ médicos e 50 mil+ pacientes), FinTrack e Sol Planet. Quero fazer uma integração com o github tambem para linear os projetos mais impressionaveis no portfólio.",
   "review": {
-    "summary": "Relidos PRD-001 e documentos da feature após o cliente aprovar a ilha 3D dos projetos no topo, no lugar da mesa de trabalho noturna.",
-    "reviewer": "Claude Code, sessão de 2026-12-25",
+    "summary": "Relidos PRD-001 e documentos da feature após a entrada de Blueprint e Jaleco Empreendedor como cases com parada própria na ilha. GitHub: Blueprint sai da lista por já ter página. Contato: sem impacto.",
+    "reviewer": "Claude Code, sessão de 2026-12-29",
     "conflicts": [
       {
         "id": "cases-ancora",
-        "summary": "O PRD-001 define MedGuia, FinTrack e Sol Planet como cases; o cliente retirou o FinTrack e incluiu outros seis projetos, num total de oito cases.",
+        "summary": "O PRD-001 define MedGuia, FinTrack e Sol Planet como cases; o cliente retirou o FinTrack e incluiu outros oito projetos, num total de dez cases.",
         "rule": "docs/prds/001-portfolio-3d-redesign.md (seções 2 e 6)"
       },
       {
@@ -23,9 +23,9 @@
         "rule": "docs/prds/001-portfolio-3d-redesign.md (seções 4 e 10)"
       }
     ],
-    "fingerprint": "9ba54948c9de326ab55305b567951d133d2457e65f70c1bf88928f81e380d573",
-    "ownFingerprint": "9ba54948c9de326ab55305b567951d133d2457e65f70c1bf88928f81e380d573",
-    "reviewedAt": "2026-12-26T00:42:45.975Z",
+    "fingerprint": "69d00c65020e1f0504c80b5f3b167ee893bee122e23fd20f10e2b745a49ea678",
+    "ownFingerprint": "69d00c65020e1f0504c80b5f3b167ee893bee122e23fd20f10e2b745a49ea678",
+    "reviewedAt": "2026-12-29T20:21:44.320Z",
     "documents": [
       ".spec/features/portfolio-fase-1/prd.md",
       ".spec/features/portfolio-fase-1/adr.md",
@@ -197,6 +197,46 @@
       "ownFingerprint": "9ba54948c9de326ab55305b567951d133d2457e65f70c1bf88928f81e380d573",
       "conflictFingerprint": "108da6265eb6cf6953b0b79fcdbd28f10a686e122a771ac3bcb711cda8fce458",
       "answeredAt": "2026-12-26T00:42:46.228Z"
+    },
+    {
+      "conflictId": "cases-ancora",
+      "choice": "prosseguir",
+      "answer": "pode registrar que agora são dez cases",
+      "source": "Mensagem do cliente, 2026-12-29",
+      "fingerprint": "edce700b3d5067145872eaafc223eb60b67ff33bc31dc02ba784c5811f931d81",
+      "ownFingerprint": "edce700b3d5067145872eaafc223eb60b67ff33bc31dc02ba784c5811f931d81",
+      "conflictFingerprint": "dbe75f58aa033e83ce065e08ca5777ce2a54f755020da1c35bdf45941c8708d4",
+      "answeredAt": "2026-12-29T20:20:09.035Z"
+    },
+    {
+      "conflictId": "ilha-3d",
+      "choice": "prosseguir",
+      "answer": "Gostei da 1 / Gostei, complete a ilha e leve o estilo pro resto",
+      "source": "Mensagens do cliente, 2026-12-25",
+      "fingerprint": "edce700b3d5067145872eaafc223eb60b67ff33bc31dc02ba784c5811f931d81",
+      "ownFingerprint": "edce700b3d5067145872eaafc223eb60b67ff33bc31dc02ba784c5811f931d81",
+      "conflictFingerprint": "108da6265eb6cf6953b0b79fcdbd28f10a686e122a771ac3bcb711cda8fce458",
+      "answeredAt": "2026-12-29T20:20:09.175Z"
+    },
+    {
+      "conflictId": "cases-ancora",
+      "choice": "prosseguir",
+      "answer": "pode registrar que agora são dez cases",
+      "source": "Mensagem do cliente, 2026-12-29",
+      "fingerprint": "69d00c65020e1f0504c80b5f3b167ee893bee122e23fd20f10e2b745a49ea678",
+      "ownFingerprint": "69d00c65020e1f0504c80b5f3b167ee893bee122e23fd20f10e2b745a49ea678",
+      "conflictFingerprint": "dbe75f58aa033e83ce065e08ca5777ce2a54f755020da1c35bdf45941c8708d4",
+      "answeredAt": "2026-12-29T20:21:44.442Z"
+    },
+    {
+      "conflictId": "ilha-3d",
+      "choice": "prosseguir",
+      "answer": "Gostei da 1 / Gostei, complete a ilha e leve o estilo pro resto",
+      "source": "Mensagens do cliente, 2026-12-25",
+      "fingerprint": "69d00c65020e1f0504c80b5f3b167ee893bee122e23fd20f10e2b745a49ea678",
+      "ownFingerprint": "69d00c65020e1f0504c80b5f3b167ee893bee122e23fd20f10e2b745a49ea678",
+      "conflictFingerprint": "108da6265eb6cf6953b0b79fcdbd28f10a686e122a771ac3bcb711cda8fce458",
+      "answeredAt": "2026-12-29T20:21:44.567Z"
     }
   ]
 }
