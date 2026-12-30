@@ -28,6 +28,8 @@ Ficou a ilha. Cada construção representa um projeto e conta algo sobre ele. Ao
 | Oficina | AI Notch, Open BitDo e open-turzx | Ferramentas para o computador, transformadas em objetos gigantes |
 | Escola | Sobre mim | Os mais de dez anos como educador |
 
+A Blueprint é uma skill de código aberto para agentes de IA. Ela tem integração com o Google Stitch pela API MCP (JSON-RPC): gera telas a partir de uma imagem de referência e guarda as aprovadas no projeto. A chave fica só no computador do usuário. O código está em [ranieryfialho/blueprint](https://github.com/ranieryfialho/blueprint).
+
 ![Parada da câmera no canteiro de obras da Blueprint](docs/readme/blueprint.webp)
 
 ![Parada da câmera na praça do Jaleco Empreendedor](docs/readme/jaleco.webp)

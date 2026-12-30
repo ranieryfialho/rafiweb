@@ -8,6 +8,7 @@
     "Agent Skills",
     "Claude Code",
     "Git",
+    "Google Stitch",
     "Markdown"
   ],
   "coverImage": "/projects/cases/blueprint-1.webp",
@@ -48,7 +49,7 @@
   "metrics": [
     {
       "label": "Skills no catálogo revisado",
-      "value": "12"
+      "value": "13"
     }
   ],
   "highlights": [
@@ -79,6 +80,10 @@
     {
       "title": "Vários agentes",
       "text": "Instala no Claude Code, Codex, Cursor, GitHub Copilot, OpenCode e outros. O uso completo foi testado no Claude Code."
+    },
+    {
+      "title": "Telas no Google Stitch",
+      "text": "Integração com o Google Stitch pela API MCP (JSON-RPC): gera telas a partir de uma imagem de referência e guarda as aprovadas no projeto. A chave fica só no computador do usuário."
     }
   ]
 }
